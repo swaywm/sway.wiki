@@ -119,7 +119,7 @@ $ sudo patch -p0 /usr/bin/i3-dmenu-desktop < 2265.patch
 ### My favorite application isn't displayed right, how can I fix this?
 
 #### X-applications
-* [Debugging wrongly displayed X-applications](https://github.com/SirCmpwn/sway/wiki/Debugging-wrongly-displayed-X-applications)
+* [Debugging improperly displayed X-applications](https://github.com/SirCmpwn/sway/wiki/Debugging-improperly-displayed-X-applications)
 
 
 #### Disabling client-side GTK3 decorations
