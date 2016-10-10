@@ -22,6 +22,12 @@ To install Sway:
 dnf install sway
 ```
 
+When RC releases of Sway are present, they can be installed in Fedora from the updates-testing repository, with the following command:
+
+```
+dnf install sway --enablerepo=updates-testing
+```
+
 ### Gentoo
 
 Both live/-9999 (latest git version) and latest stable version are now [available in Portage](https://packages.gentoo.org/packages/dev-libs/sway):
