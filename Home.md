@@ -200,3 +200,24 @@ urxvt transparency requires "real transparency" settings. Add this to your `.Xre
 URxvt*depth: 32
 URxvt*background: rgba:0000/0000/0200/c800
 ```
+
+### I have a multi-gpu setup (like intel+nvidia or intel+amd) and sway does not start
+
+Unless specified otherwise, `wlc` will choose a card for you and you could have a similar message in sway's log:
+```
+...
+10/11/16 20:05:08 - [main.c:43] [wlc] Activating tty
+10/11/16 20:05:08 - [main.c:41] [wlc] Connector 0 is not connected or has no modes
+10/11/16 20:05:08 - [main.c:41] [wlc] Connector 1 is not connected or has no modes
+10/11/16 20:05:08 - [main.c:43] [wlc] become active
+10/11/16 20:05:08 - [main.c:43] [wlc] Cleanup wlc
+10/11/16 20:05:08 - [handlers.c:911] Compositor is ready, executing cmds in queue
+10/11/16 20:05:08 - [main.c:43] [wlc] Closing Xwayland
+10/11/16 20:05:08 - [main.c:43] [wlc] Closed drm
+10/11/16 20:05:08 - [main.c:43] [wlc] Restoring vt 1 (0x4) (fd 0)
+```
+
+Try with a different default card (listed in `/dev/dri/`), for example:
+```
+WLC_DRM_DEVICE=card1 sway
+```
