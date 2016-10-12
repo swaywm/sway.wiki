@@ -221,3 +221,13 @@ Try with a different default card (listed in `/dev/dri/`), for example:
 ```
 WLC_DRM_DEVICE=card1 sway
 ```
+
+### I'm not using logind but still want DBus/PolKit/power management to work. What can I do?
+
+If you're using ConsoleKit2, launch sway using
+```
+exec ck-launch-session dbus-launch --sh-syntax --exit-with-session sway
+```
+
+Alternatively, you could omit the `ck-launch-session` part.
+
