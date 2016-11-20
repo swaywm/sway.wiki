@@ -201,7 +201,7 @@ URxvt*depth: 32
 URxvt*background: rgba:0000/0000/0200/c800
 ```
 
-Be aware that this configuration will conflict with the `URxvt.reversevideo` and if you enable the reversevideo option, the text will became transparent instead of the background
+Be aware that this configuration will conflict with the `URxvt.reversevideo` and if you enable the reversevideo option, the text will become transparent instead of the background.
 
 ### I have a multi-gpu setup (like intel+nvidia or intel+amd) and sway does not start
 
