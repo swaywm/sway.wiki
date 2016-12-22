@@ -22,7 +22,7 @@ cd wlc
 git submodule update --init --recursive
 mkdir target
 cd target
-cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/ ..
+cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/ -DSOURCE_WLPROTO=ON ..
 make
 sudo make install
 ````
