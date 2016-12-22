@@ -56,7 +56,7 @@ Are you trying to run x applications? You probably don't have [xwayland](https:/
 
 ### Why don't any of my keyboard shortcuts work?
 
-If you running sway on top of X11, with i3 running, i3 will intercept any key presses that would otherwise be sent to sway. If you use the exact same key bindings then sway will never receive them.
+If you're running sway on top of X11, with i3 running, i3 will intercept any key presses that would otherwise be sent to sway. If you use the exact same key bindings then sway will never receive them.
 
 ### Why is my keyboard layout wrong?
 
