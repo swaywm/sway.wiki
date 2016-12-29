@@ -5,8 +5,8 @@ If you run an [Arch Linux based distribution without systemd](https://wiki.parab
 These are the commands, that you need to run as *root* after each sway installation/update:
 
 ```
-setcap cap_sys_tty_config=ep /usr/bin/sway
 chmod +s /usr/bin/sway
+setcap cap_sys_tty_config=ep /usr/bin/sway
 ```
 
 ### automated
