@@ -20,29 +20,45 @@ Read `man 5 sway` for more information about the config.
 
 ### Display configuration
 
-#### xrandr
+Sway manages displays for you, **xrandr** should not be used.
 
-xrandr should not be used for sway. Check the man page for sway.
+Run `swaymsg -t get_outputs` to get a list of output names. Then use the `output` command to arrange your displays.
 
-`man 5 sway` and look for the `output` commands.
+For detailed information, check the manual. Run `man 5 sway` and look for `output`
 
+
+#### Multihead
+
+Managing multiple monitors is simple through the use of multiple `output` commands.
+
+e.g., if we want to have a monitor with \<name\> HDMI1 and a resolution of 1920x1080, and to the right of it a laptop monitor with \<name\> eDP1 and a resolution of 1600x900; the following two commands can be placed in our config file.
+
+```
+output HDMI1 pos 0,0 res 1920x1080
+output eDP1 pos 1920,0 res 1600x900
+```
+
+#### HiDPI
+
+HiDPI can be enabled via `output` and its scale option.
+
+`output <name> scale <I>`
+
+\<I\> is the integer scaling factor (usually 2 for HiDPI screens)
 
 #### Rotate display
 
 Rotation is not currently supported. This needs to be implemented in WLC. See https://github.com/Cloudef/wlc/issues/86.
 
-#### Configure multihead
 
-If you have several displays, you can configure them in your sway config file using the `output` command. `man 5 sway` and look for `output`.
-
-
-### Configure keyboard
+### Configure inputs
 
 #### Keyboard layout
 
-You have to set the keyboard layout before starting sway, e.g. ```XKB_DEFAULT_LAYOUT=de sway```
-It is also possible to set other options known from ```setxkbmap``` with the environment variables ```XKB_DEFAULT_MODEL```, ```XKB_DEFAULT_LAYOUT```, ```XKB_DEFAULT_VARIANT```, ```XKB_DEFAULT_OPTIONS```.
-This example enables switching between the american layout, and the german layout without dead keys with ```Alt-Shift```.
+You have to set the keyboard layout before starting sway, e.g. `XKB_DEFAULT_LAYOUT=de sway`
+It is also possible to set other options known from `setxkbmap` with the environment variables `XKB_DEFAULT_MODEL`, `XKB_DEFAULT_LAYOUT`, `XKB_DEFAULT_VARIANT`, `XKB_DEFAULT_OPTIONS`.
+This example enables switching between the american layout, and the german layout without dead keys with `Alt-Shift`.
+
 ```
 export XKB_DEFAULT_LAYOUT=us,de
 export XKB_DEFAULT_VARIANT=,nodeadkeys
@@ -52,7 +68,7 @@ sway
 
 #### Keyboard repeat delay and rate
 
-Set the environment variables ```WLC_REPEAT_DELAY```/```WLC_REPEAT_RATE``` to the delay/rate in milliseconds before starting sway.
+Set the environment variables `WLC_REPEAT_DELAY`/`WLC_REPEAT_RATE` to the delay/rate in milliseconds before starting sway.
 
 
 #### Configure touchpad (and other input devices)
@@ -68,10 +84,13 @@ input <device name> {
 See `man sway-input` for all available options.
 
 
-### Set Wallpaper
+### Set wallpaper
 
-Feh and similar tools are not needed, sway handles wallpapers.
-See output configuration options in `man 5 sway`. tl;dr: `output HDMI-A-1 bg ~/wallpaper.png stretch`
+Feh and similar tools are not needed, sway handles wallpapers through the `output` command.
+
+e.g., `output HDMI-A-1 bg ~/wallpaper.png stretch`
+
+See output configuration options in `man 5 sway`.
 
 
 ### Configure swaybar
@@ -86,12 +105,12 @@ bar {
 See also: [Configuring i3bar](https://i3wm.org/docs/userguide.html#_configuring_i3bar) and [i3bar compatibility](https://github.com/SirCmpwn/sway/issues/343).
 
 
-## Taking Screenshots
+## Taking screenshots
 
 Read `man swaygrab`.
 
 
-## Build Sway against local wlc
+## Build sway against local wlc
 
 * Build wlc as described [here](https://github.com/Cloudef/wlc#building)
 * Inside your sway source folder, tell `cmake` to build against your local version of wlc.
@@ -141,14 +160,14 @@ Alternatively, you could omit the `ck-launch-session` part.
 
 ## Troubleshooting
 
-### Enable Logging
+### Enable logging
 
     sway -d 2> ~/sway.log
 
 Upload this file to a pastebin and include it in bug reports, requests for support, etc.
 
 
-### I just installed Sway. I can move my mouse cursor but my keyboard does not
+### I just installed sway. I can move my mouse cursor but my keyboard does not
 work.
 
 Are you pressing keys that are bound to do anything? **Read the [config file](https://github.com/SirCmpwn/sway/blob/master/config).** If `$mod+Return` is bound to `exec urxvt` (which it is by default) - do you have Urxvt installed? Try `$mod+2` or `$mod+8` - does it switch workspaces?
@@ -179,10 +198,12 @@ $ sudo patch -p0 /usr/bin/i3-dmenu-desktop < 2265.patch
 ### My favorite application isn't displayed right, how can I fix this?
 
 #### X-applications
+
 * [Debugging improperly displayed X-applications](https://github.com/SirCmpwn/sway/wiki/Debugging-improperly-displayed-X-applications)
 
 
 #### Disabling client-side GTK3 decorations
+
 Try one of the following:
 * Install a patched GTK3 which removes *CSD* by default (check out what your distro offers; [AUR](https://aur.archlinux.org/packages/?K=gtk3%20csd))
 * Patch the application to remove decorations. See [gtk_window_set_decorated](https://developer.gnome.org/gtk3/stable/GtkWindow.html#gtk-window-set-decorated)
