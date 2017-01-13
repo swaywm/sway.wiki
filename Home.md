@@ -190,9 +190,11 @@ See [issue #511](https://github.com/SirCmpwn/sway/issues/521) for more info.
 
 You can still apply the patch manually though:
 
-```bash
+```
+bash
 $ wget 'https://patch-diff.githubusercontent.com/raw/i3/i3/pull/2265.patch'
 $ sudo patch -p0 /usr/bin/i3-dmenu-desktop < 2265.patch
+```
 
 
 ### My favorite application isn't displayed right, how can I fix this?
