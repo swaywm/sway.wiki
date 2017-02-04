@@ -184,7 +184,7 @@ Are you pressing keys that are bound to do anything? **Read the [config file](ht
 
 ### I can't run anything.
 
-Are you trying to run x applications? You probably don't have [xwayland](https://wayland.freedesktop.org/xserver.html) installed. Consult your distribution's documentation for instructions on installing xwayland.
+Check for keyboard shortcuts in the config file to start your launcher. Are you trying to run x applications? You probably don't have [xwayland](https://wayland.freedesktop.org/xserver.html) installed. Consult your distribution's documentation for instructions on installing xwayland.
 
 
 ### My keyboard shortcuts does not work.
