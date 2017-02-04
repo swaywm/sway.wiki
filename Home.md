@@ -1,5 +1,6 @@
 Sway Wiki. Contribute improvements, please.
 
+[Configuration](#configure-sway) &mdash; [FAQ](#faq) &mdash; [Troubleshooting](#troubleshooting)
 
 ## Before installing
 
