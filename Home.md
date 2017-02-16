@@ -166,6 +166,9 @@ exec ck-launch-session dbus-launch --sh-syntax --exit-with-session sway
 
 Alternatively, you could omit the `ck-launch-session` part.
 
+### xbacklight
+
+xbacklight is, of course, a tool for X. You can use brightnessctl instead or just directly manipulate /sys/class/backlight.
 
 
 ## Troubleshooting
