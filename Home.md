@@ -144,6 +144,9 @@ issues](https://github.com/Cloudef/wlc/issues) in wlc. Did you read the man
 pages? We ship detailed man pages, start with `man sway`. Read your config
 file, too. And read the log.
 
+### How do I get rid of title bars on applications?
+
+To set the default border style for new views, use the `new_window` command in your config. The `border` command operates on the currently focused window only.
 
 ### How do I configure urxvt transparency?
 
