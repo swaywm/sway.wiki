@@ -76,8 +76,8 @@ export XKB_DEFAULT_OPTIONS=grp:alt_shift_toggle,
 sway
 ```
 
-* Make caps lock work as escape: `XKB_DEFAULT_OPTIONS=caps:escape`
-* Swap escape and caps lock: `XKB_DEFAULT_OPTIONS=caps:swapescape`
+* Make caps lock work as escape: `export XKB_DEFAULT_OPTIONS=caps:escape`
+* Swap escape and caps lock: `export XKB_DEFAULT_OPTIONS=caps:swapescape`
 
 
 #### Keyboard repeat delay and rate
