@@ -152,6 +152,10 @@ file, too. And read the log.
 
 To set the default border style for new views, use the `new_window` command in your config. The `border` command operates on the currently focused window only.
 
+### Where are my tray icons?
+
+Swaybar does not currently support tray icons. There is a [bounty](https://github.com/SirCmpwn/sway/issues/986) available for implementing this feature.
+
 ### How do I configure urxvt transparency?
 
 urxvt transparency requires "real transparency" settings. Add this to your `.Xresources` and reload via `xrdb ~/.Xresources`:
