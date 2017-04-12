@@ -6,7 +6,7 @@ Sway Wiki. Contribute improvements, please.
 
 ### Nvidia users
 
-You must use the open source [Nouveau](https://nouveau.freedesktop.org/) drivers; Nvidia's proprietary binary drivers are not supported.
+Please use the open source [Nouveau](https://nouveau.freedesktop.org/) drivers; support for the proprietary Nvidia driver is currently experimental. If you would still like to use it, see [Nvidia's release](https://devtalk.nvidia.com/default/topic/925605/linux/nvidia-364-12-release-vulkan-glvnd-drm-kms-and-eglstreams/) for more information. 
 
 
 ## Configure sway
