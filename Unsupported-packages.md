@@ -3,4 +3,4 @@
 [Sway install script](https://gist.github.com/nathanross/c962de32be11a93d0444) for Debian 8 stable (Jessie).   
 [Installation guide](https://github.com/SirCmpwn/sway/wiki/Debian-installation-guide) for Debian 8 testing (Stretch).
 
-[Ubuntu Xenial ppa on launchpad](https://launchpad.net/~n-fit-8/+archive/ubuntu/sway-git)
+[This PPA](https://launchpad.net/~s.noack/+archive/ubuntu/ppa) includes a Sway package for Debian and Ubuntu
