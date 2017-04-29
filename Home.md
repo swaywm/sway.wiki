@@ -155,7 +155,7 @@ file, too. And read the log.
 
 ### How do I get rid of title bars on applications?
 
-To set the default border style for new views, use the `new_window` command in your config. The `border` command operates on the currently focused window only.
+Use the `default_border` command in your config. (This command used to be called `new_window`, but that command has been deprecated and will be removed in the future.) `default_border normal` shows title bars, whereas `none` and `pixel` do not. The `border` command operates on the currently focused window only. `default_border` is a setting, `border` is an action.
 
 ### Where are my tray icons?
 
@@ -184,7 +184,7 @@ Alternatively, you could omit the `ck-launch-session` part.
 
 ### xbacklight
 
-xbacklight is, of course, a tool for X. You can use brightnessctl instead or just directly manipulate /sys/class/backlight.
+xbacklight is, of course, a tool for X. You can use [brightnessctl](https://github.com/Hummer12007/brightnessctl) instead or just directly manipulate /sys/class/backlight.
 
 
 ## Troubleshooting
