@@ -14,15 +14,15 @@ The proprietary Nvidia driver is extremely buggy and support for it is experimen
 
 Some login managers support Wayland, others don't. GDM is also known to have [a bug](https://github.com/SirCmpwn/sway/issues/759) that causes two mouse pointers to appear. It's recommended that you simply login at a getty and run `sway` from the shell, or configure a `.bashrc` or similar to start sway upon logging into the getty.
 
-## Configure sway
+## Configuration
 
 ```shell
 mkdir -p ~/.config/sway
 cp /etc/sway/config ~/.config/sway/
 $EDITOR ~/.config/sway/config
 ```
-Read `man 5 sway` for more information about the config.
 
+Read `man 5 sway` for more information about the config.
 
 ### Display configuration
 
@@ -31,7 +31,6 @@ Sway manages displays for you, **xrandr** should not be used.
 Run `swaymsg -t get_outputs` to get a list of output names. Then use the `output` command to arrange your displays.
 
 For detailed information, check the manual. Run `man 5 sway` and look for `output`
-
 
 #### Multihead
 
@@ -61,12 +60,11 @@ output eDP1 pos 1600,0 res 1920x1080
 ```
 Note that the x-pos of eDP1 is 1600 = 3200/2 .
 
-#### Rotate display
+#### Display rotation
 
 Rotation is not currently supported. This needs to be implemented in WLC. See https://github.com/Cloudef/wlc/issues/86.
 
-
-### Configure inputs
+### Input configuration
 
 #### Keyboard layout
 
@@ -84,13 +82,11 @@ sway
 * Make caps lock work as escape: `export XKB_DEFAULT_OPTIONS=caps:escape`
 * Swap escape and caps lock: `export XKB_DEFAULT_OPTIONS=caps:swapescape`
 
-
 #### Keyboard repeat delay and rate
 
 Set the environment variables `WLC_REPEAT_DELAY`/`WLC_REPEAT_RATE` to the delay/rate in milliseconds before starting sway.
 
-
-#### Configure touchpad (and other input devices)
+#### Input device configuration
 
 Run `swaymsg -t get_inputs` to find the name of the input device that you want to configure, then add an `input` section to your config. Example config:
 ```
@@ -102,17 +98,15 @@ input <device name> {
 ```
 See `man sway-input` for all available options.
 
+### Wallpapers
 
-### Set wallpaper
-
-Feh and similar tools are not needed, sway handles wallpapers through the `output` command.
+Feh and similar tools do not work on Wayland. Use the `output` command:
 
 e.g., `output HDMI-A-1 bg ~/wallpaper.png stretch`
 
 See output configuration options in `man 5 sway`.
 
-
-### Configure swaybar
+### swaybar configuration
 
 Add a `bar` section to your config:
 ```shell
@@ -121,27 +115,12 @@ bar {
 
 }
 ```
-See also: [Configuring i3bar](https://i3wm.org/docs/userguide.html#_configuring_i3bar) and [i3bar compatibility](https://github.com/SirCmpwn/sway/issues/343).
 
+See also: [Configuring i3bar](https://i3wm.org/docs/userguide.html#_configuring_i3bar) and [i3bar compatibility](https://github.com/SirCmpwn/sway/issues/343).
 
 ## Taking screenshots
 
 Read `man swaygrab`.
-
-
-## Build sway against local wlc
-
-* Build wlc as described [here](https://github.com/Cloudef/wlc#building)
-* Inside your sway source folder, tell `cmake` to build against your local version of wlc.
-
-```bash
-# build sway
-$ cmake \
-    -DWLC_LIBRARIES=path/to/wlc/target/src/libwlc.so \
-    -DWLC_INCLUDE_DIRS=path/to/wlc/include .
-$ make
-```
-
 
 ## FAQ
 
