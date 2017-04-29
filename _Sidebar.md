@@ -9,5 +9,5 @@
 </h3>
 
 <h3 align="center">
-  <a href="https://github.com/SirCmpwn/sway/wiki/Running-programs-natively-under-wayland">Running native Wayland programs</a>
+  <a href="https://github.com/SirCmpwn/sway/wiki/Running-programs-natively-under-wayland">Native Wayland programs</a>
 </h3>
