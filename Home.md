@@ -12,7 +12,7 @@ The proprietary Nvidia driver is extremely buggy and support for it is experimen
 
 ### Login managers
 
-Some login managers support Wayland, others don't. GDM is also known to have a bug that causes two mouse pointers to appear when starting Sway. It's recommended that you simply login at a getty and run sway from the shell, or configure a `.bashrc` or similar to start sway upon getty login.
+Some login managers support Wayland, others don't. GDM is also known to have a bug that causes two mouse pointers to appear when starting Sway. It's recommended that you simply login at a getty and run `sway` from the shell, or configure a `.bashrc` or similar to start sway upon logging into the getty.
 
 ## Configure sway
 
