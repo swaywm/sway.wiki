@@ -1,0 +1,1 @@
+<img src="https://sr.ht/JBld.svg" style="width: 100%" />
