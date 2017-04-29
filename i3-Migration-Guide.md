@@ -5,7 +5,7 @@ Sway is *almost* a drop-in replacement for i3, but you may have to make a few ch
 * Use the `input` command to configure input devices
 * Use xkb environment variables to customize your keyboard layout, not setxkb
 * Replace usage of `i3-msg`, `i3-lock`, and so on, with the equivalent sway tools
-* Sway handles quotes slightly differently from i3. If in doubt, sway commands are more like shell commands than i3.
+* Sway handles quotes slightly differently from i3 - sway commands are handled more like shell commands
 
 See also:
 
