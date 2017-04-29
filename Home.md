@@ -173,7 +173,7 @@ We will expect two things from you: your configuration and a debug log. Obtain a
 
     sway -d 2> ~/sway.log
 
-Upload this file, along with your config, to [gist.github.com](https://gist.github.com), and include this in a GitHub issue (or when asking for help on IRC).
+Upload this file, along with your config, to [gist.github.com](https://gist.github.com), and include this in a GitHub issue (or when asking for help on IRC). When preparing a debug log, make it brief - start up sway, do the minimum work necessary to reproduce the error, then close sway. Explain the steps you took in plain English in your GitHub issue as well.
 
 ### I just installed sway. I can move my mouse cursor but my keyboard does not work.
 
