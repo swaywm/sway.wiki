@@ -10,6 +10,10 @@
 
 The proprietary Nvidia driver is extremely buggy and support for it is experimental. The open source [Nouveau](https://nouveau.freedesktop.org/) drivers are **strongly** recommended. Tip: buy your hardware with open source support in mind.
 
+### Login managers
+
+Some login managers support Wayland, others don't. GDM is also known to have a bug that causes two mouse pointers to appear when starting Sway. It's recommended that you simply login at a getty and run sway from the shell, or configure a `.bashrc` or similar to start sway upon getty login.
+
 ## Configure sway
 
 ```shell
