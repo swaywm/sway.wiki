@@ -8,7 +8,7 @@
 
 ### Nvidia users
 
-The proprietary Nvidia driver is extremely buggy and support for it is experimental. The open source [Nouveau](https://nouveau.freedesktop.org/) drivers are strongly recommended. Tip: buy your hardware with open source support in mind.
+The proprietary Nvidia driver is extremely buggy and support for it is experimental. The open source [Nouveau](https://nouveau.freedesktop.org/) drivers are **strongly** recommended. Tip: buy your hardware with open source support in mind.
 
 ## Configure sway
 
