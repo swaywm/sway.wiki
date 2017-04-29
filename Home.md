@@ -1,4 +1,8 @@
-[Configuration](#configure-sway) &mdash; [FAQ](#faq) &mdash; [Troubleshooting](#troubleshooting)
+<p align="center">
+<a href="#configure-sway">Configuration</a> &mdash;
+<a href="#faq">FAQ</a> &mdash;
+<a href="#troubleshooting">Troubleshooting</a>
+</p>
 
 ## Before installing
 
