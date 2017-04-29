@@ -1,13 +1,10 @@
-Sway Wiki. Contribute improvements, please.
-
 [Configuration](#configure-sway) &mdash; [FAQ](#faq) &mdash; [Troubleshooting](#troubleshooting)
 
 ## Before installing
 
 ### Nvidia users
 
-Please use the open source [Nouveau](https://nouveau.freedesktop.org/) drivers; support for the proprietary Nvidia driver is currently experimental. If you would still like to use it, see [Nvidia's release](https://devtalk.nvidia.com/default/topic/925605/linux/nvidia-364-12-release-vulkan-glvnd-drm-kms-and-eglstreams/) for more information. 
-
+The proprietary Nvidia driver is extremely buggy and support for it is experimental. The open source [Nouveau](https://nouveau.freedesktop.org/) drivers are strongly recommended. Tip: buy your hardware with open source support in mind.
 
 ## Configure sway
 
