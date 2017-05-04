@@ -11,7 +11,6 @@ There is an unsupported [PPA](https://launchpad.net/~s.noack/+archive/ubuntu/ppa
 
 ```
 add-apt-repository ppa:s.noack/ppa
-sed -i "s/$(lsb_release -cs)/zesty/g" /etc/apt/sources.list.d/s_noack-ppa-*.list
 apt-get update
 apt-get install sway
 ```
