@@ -7,10 +7,11 @@
 [Installation guide](https://github.com/SirCmpwn/sway/wiki/Debian-installation-guide) for Debian 8 testing (Stretch).
 
 ### Installation from package
-You can install Sway from following unofficial PPA:
+There is a [PPA](https://launchpad.net/~s.noack/+archive/ubuntu/ppa) that includes a `sway` package which is compatible with Debian (stable and testing) and Ubuntu (all versions since including the last LTS release). Run following commands (as root) in order to install Sway from the PPA:
 
 ```
 add-apt-repository ppa:s.noack/ppa
+sed -i "s/$(lsb_release -cs)/zesty/g" /etc/apt/sources.list.d/s_noack-ppa-*.list
 apt-get update
 apt-get install sway
 ```
