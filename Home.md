@@ -1,5 +1,5 @@
 <p align="center">
-<a href="#configure-sway">Configuration</a> &mdash;
+<a href="#configuration">Configuration</a> &mdash;
 <a href="#faq">FAQ</a> &mdash;
 <a href="#troubleshooting">Troubleshooting</a>
 </p>
