@@ -81,6 +81,7 @@ Supported parameters are defined in `/usr/share/X11/xkb/symbols/*`.
 
 * Make caps lock work as escape: `export XKB_DEFAULT_OPTIONS=caps:escape`
 * Swap escape and caps lock: `export XKB_DEFAULT_OPTIONS=caps:swapescape`
+* Make caps lock work as control: `export XKB_DEFAULT_OPTIONS=ctrl:nocaps`
 
 #### Keyboard repeat delay and rate
 
