@@ -12,3 +12,8 @@
 
 - Contact methods: IRC
 - Notify of new releases: yes
+
+**FreeBSD**: johalun
+
+- Contact methods: IRC
+- Notify of new releases: no
