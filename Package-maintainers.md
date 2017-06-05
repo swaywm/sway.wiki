@@ -15,5 +15,5 @@
 
 **FreeBSD**: johalun
 
-- Contact methods: IRC
+- Contact methods: IRC, [email](mailto:yohanesu75@gmail.com)
 - Notify of new releases: no
