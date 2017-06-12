@@ -4,6 +4,8 @@
 <a href="#troubleshooting">Troubleshooting</a>
 </p>
 
+**Sway is NOT an X11 window manager!** It does not work like one. Please read the documentation carefully when configuring it.
+
 ## Before installing
 
 ### Nvidia users
