@@ -53,14 +53,14 @@ HiDPI can be enabled via `output` and its **scale** option.
 
 \<I\> is the integer scaling factor (usually 2 for HiDPI screens)
 
-If scaling is active, this has to be considered for the output positions, e.g. if the scaling factor is 2, the values of the positions of a right-side output have to be divided by 2. See the following example:
+If scaling is active, it has to be considered when defining relative positions. For example, if the scaling factor for the left monitor (HDMI1) is 2, the relative position for the right output has to be divided by 2. This example is illustrated by the configuration below:
 
-```
+```bash
 output HDMI1 scale 2
 output HDMI1 pos 0,0 res 3200x1800
 output eDP1 pos 1600,0 res 1920x1080
 ```
-Note that the x-pos of eDP1 is 1600 = 3200/2 .
+Note that the x-pos of eDP1 is 1600 = 3200/2.
 
 #### Display rotation
 
