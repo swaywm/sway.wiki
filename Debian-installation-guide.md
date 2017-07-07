@@ -37,7 +37,7 @@ Note: libxcb-emwh-dev is not included as a dependency in the install script, but
 Finally, we can install sway itself.
 
 ````
-sudo apt-get install libpcre3 libpcre3-dev libcairo2 libcairo2-dev libpango1.0-0 libpango1.0-dev asciidoc libjson-c2 libjson-c-dev libcap-dev
+sudo apt-get install libpcre3 libpcre3-dev libcairo2 libcairo2-dev libpango1.0-0 libpango1.0-dev asciidoc libjson-c2 libjson-c-dev libcap-dev xsltproc
 git clone https://github.com/SirCmpwn/sway.git
 cd sway/
 mkdir build
