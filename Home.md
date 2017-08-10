@@ -262,3 +262,7 @@ Try with a different default card (listed in `/dev/dri/`), for example:
 ```
 WLC_DRM_DEVICE=card1 sway
 ```
+
+### Can I use Sway with Gnome? 
+
+In the X11 world the windowmanager and desktop environment could be mix and matched. In Wayland it's not as easy to mix different windowmanagers and desktop environments. While some people could use the i3 windowmanager with the gnome desktop, this is not possible with sway.
