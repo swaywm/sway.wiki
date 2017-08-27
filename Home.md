@@ -181,6 +181,10 @@ We will expect three things from you: your sway version, your config file, and a
 
     swaymsg -t get_version
 
+If this doesn't work, use:
+
+    sway -v
+
 Obtain a debug log like so:
 
     sway -d 2> ~/sway.log
