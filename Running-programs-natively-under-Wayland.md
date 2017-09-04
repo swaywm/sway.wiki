@@ -35,5 +35,5 @@ SDL_VIDEODRIVER=wayland
 ## Java
 Some Java AWT applications would not display properly unless you set the following.
 ```
-_JAVA_AWT_WM_NONREPARENTING=1`
+_JAVA_AWT_WM_NONREPARENTING=1
 ```
