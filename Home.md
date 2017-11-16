@@ -179,6 +179,10 @@ You can use either X- or Wayland-native terminal emulator with little difference
 
 [termite](https://github.com/Thestinger/termite) (which is Wayland-native) is a popular recommendation, along with other VTE-based terminals like GNOME Terminal. X-based `urxvt` is another popular option.
 
+### Why am I getting `Error on line XX […] Unknown key`?
+
+In your config, you should replace at line XX `bindsym` by `bindcode`.
+
 ## Troubleshooting
 
 ### How do I report issues?
