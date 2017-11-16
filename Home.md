@@ -171,7 +171,7 @@ Alternatively, you could omit the `ck-launch-session` part.
 
 ### xbacklight
 
-xbacklight is, of course, a tool for X. You can use [brightnessctl](https://github.com/Hummer12007/brightnessctl) instead or just directly manipulate /sys/class/backlight.
+xbacklight is, of course, a tool for X. Instead, you can use [brightnessctl](//github.com/Hummer12007/brightnessctl), [light](//github.com/haikarainen/light) or just directly manipulate /sys/class/backlight.
 
 ### Which terminal emulator can I use?
 
