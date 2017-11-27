@@ -16,7 +16,7 @@ QT_QPA_PLATFORM=wayland-egl
 ```
 Qt5 renders CSD (client-side decorations) under the wayland backend by default. To disable them, set the following.
 ```
-QT_DISABLE_WINDOWDECORATION=1
+QT_WAYLAND_DISABLE_WINDOWDECORATION=1
 ```
 
 ## Elementary/EFL
