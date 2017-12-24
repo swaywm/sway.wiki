@@ -6,7 +6,7 @@ These are the commands, that you need to run as *root* after each sway installat
 
 ```
 chmod +s /usr/bin/sway
-setcap cap_sys_tty_config=ep /usr/bin/sway
+setcap -r /usr/bin/sway
 ```
 
 ### automated
