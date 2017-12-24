@@ -38,5 +38,5 @@ Target = sway-git
 [Action]
 Description = Applying setuid-bit to sway (and stripping filecaps)
 When = PostTransaction
-Exec = /usr/bin/chmod +s /usr/bin/sway && setcap -r /usr/bin/sway
+Exec = /bin/sh -c '/usr/bin/chmod +s /usr/bin/sway && setcap -r /usr/bin/sway'
 ```
