@@ -37,7 +37,7 @@ Note: libxcb-emwh-dev is not included as a dependency in the install script, but
 Finally, we can install sway itself.
 
 ````
-sudo apt-get install libpcre3 libpcre3-dev libcairo2 libcairo2-dev libpango1.0-0 libpango1.0-dev asciidoc libjson-c3 libjson-c-dev libcap-dev xsltproc libpam0g-dev -o APT::Install-Recommends=0 -o APT::Install-Suggests=0
+sudo apt-get install libpcre3 libpcre3-dev libcairo2 libcairo2-dev libpango1.0-0 libpango1.0-dev asciidoc libjson-c3 libjson-c-dev libcap-dev xsltproc libpam0g-dev
 git clone https://github.com/SirCmpwn/sway.git
 cd sway/
 mkdir build
@@ -46,6 +46,7 @@ cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_SYSCONFDIR=/etc ..
 make
 sudo make install
 ````
+Note: If `apt-get install` above tries to use lots of bandwidth and space, try adding ` -o APT::Install-Recommends=0 -o APT::Install-Suggests=0` at the end of the command, to skip downloading optional dependencies.
 
 Now we can run 'sway' inside an active X session to try it out!
 
