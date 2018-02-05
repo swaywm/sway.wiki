@@ -16,6 +16,16 @@ The proprietary Nvidia driver is extremely buggy and support for it is scheduled
 
 Some login managers support Wayland, others don't, and none are supported by Sway. (Discussion related to login managers is not tolerated on support channels.) It's recommended that you simply login at a getty and run `sway` from the shell, or configure a `.bashrc` or similar to start sway upon logging into the getty.
 
+For example. In order to start Sway automatically after logging into tty1, one can place the following into their `.bashrc`:
+
+``` bash
+# If running trom tty1 start sway
+if [ $(tty) == "/dev/tty1" ]; then
+	sway
+	exit 0
+fi
+```
+
 ## Configuration
 
 The suggested location for the sway configuration file is ~/.config/sway/config. To begin configuring sway, create this directory and copy the default config.
