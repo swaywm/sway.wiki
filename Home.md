@@ -14,7 +14,7 @@ The proprietary Nvidia driver is extremely buggy and support for it is scheduled
 
 ### Login managers
 
-Some login managers support Wayland, others don't, and none are supported by Sway. It's recommended that you simply login at a getty and run `sway` from the shell, or configure a `.bashrc` or similar to start sway upon logging into the getty.
+Some login managers support Wayland, others don't, and none are supported by Sway. (Discussion related to login managers is not tolerated on support channels.) It's recommended that you simply login at a getty and run `sway` from the shell, or configure a `.bashrc` or similar to start sway upon logging into the getty.
 
 ## Configuration
 
