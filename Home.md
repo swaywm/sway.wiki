@@ -20,7 +20,7 @@ For example. In order to start Sway automatically after logging into tty1, one c
 
 ``` bash
 # If running trom tty1 start sway
-if [ $(tty) == "/dev/tty1" ]; then
+if [ $(tty) = "/dev/tty1" ]; then
 	sway
 	exit 0
 fi
