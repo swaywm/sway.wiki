@@ -84,7 +84,7 @@ Rotation is not currently supported. This needs to be implemented in WLC. See ht
 
 You have to set the keyboard layout before starting sway, using environmental variables such as `XKB_DEFAULT_LAYOUT=de sway`. It is also possible to set other options known from `setxkbmap` with the environment variables `XKB_DEFAULT_MODEL`, `XKB_DEFAULT_LAYOUT`, `XKB_DEFAULT_VARIANT`, `XKB_DEFAULT_OPTIONS`. To set these options, it is best to launch sway with a script.
 
-In the following example, right before launching sway, this script sets environment variables that enable switching between the american and german layouts, without dead keys, using the hotkey `Alt-Shift`:
+In the following example, right before launching sway, this script sets environment variables that enable switching between the American and German layouts, without dead keys, using the hotkey `Alt-Shift`:
 
 ```bash
 export XKB_DEFAULT_LAYOUT=us,de
@@ -124,7 +124,7 @@ e.g., `output HDMI-A-1 bg ~/wallpaper.png stretch`
 
 See output configuration options in `man 5 sway`.
 
-### swaybar configuration
+### Swaybar configuration
 
 Swaybar follows a very similar configuration to the i3bar. Simply, add a `bar` section to your config:
 ```shell
@@ -156,7 +156,7 @@ Use the `default_border` command in your config. (This command used to be called
 
 ### Where are my tray icons?
 
-Swaybar currently only supports tray icons that impliment the StatusNotifierItem (KDE) specification. The older SystemTray specification that uses Xembed is planned, but currently unsupported. If one still wants to use programs that impliment the older spec, the KDE helper program `xembedsniproxy` can be used to translate between the two protocols. However, this program is buggy and we will not help you use it until xembed is fully supported.
+Swaybar currently only supports tray icons that implement the StatusNotifierItem (KDE) specification. The older SystemTray specification that uses Xembed is planned, but currently unsupported. If one still wants to use programs that implement the older spec, the KDE helper program `xembedsniproxy` can be used to translate between the two protocols. However, this program is buggy and we will not help you use it until xembed is fully supported.
 
 ### How do I configure urxvt transparency?
 
@@ -261,9 +261,11 @@ If you want to use a particular application's built-in window decorations over t
 
     for_window [id="nautilus"] border none
 
-#### Blank window in Java application.
+#### Issues with Java applications
 
 * Try to set `_JAVA_AWT_WM_NONREPARENTING=1` in your environment. [Source](https://github.com/SirCmpwn/sway/issues/595)
+
+This seems to fix blank windows and menus that are drawn at a wrong offset to the selected menu item.
 
 ### I run an [Arch Linux based distribution without systemd.](https://wiki.parabola.nu/OpenRC) and sway does not start.
 
@@ -290,7 +292,7 @@ Try with a different default card (listed in `/dev/dri/`), for example:
 WLC_DRM_DEVICE=card1 sway
 ```
 
-It's likely that you want sway to use the integrated (intel) card, because probably that's the only one directly connected to the laptop monitor. However, the mapping between node names in `/dev/dri/` and actual cards isn't guaranteed to be the same across reboots.
+It's likely that you want sway to use the integrated (Intel) card, because probably that's the only one directly connected to the laptop monitor. However, the mapping between node names in `/dev/dri/` and actual cards isn't guaranteed to be the same across reboots.
 This script detects which is the device path of the integrated card and launches sway accordingly:
 ```
 #! /bin/bash
@@ -302,4 +304,4 @@ eval "$cmd"
 
 ### Can I use Sway with Gnome? 
 
-In the X11 world the windowmanager and desktop environment could be mix and matched. In Wayland it's not as easy to mix different windowmanagers and desktop environments. While some people could use the i3 windowmanager with the gnome desktop, this is not possible with sway.
+In the X11 world the window manager and desktop environment could be mix and matched. In Wayland it's not as easy to mix different window managers and desktop environments. While some people could use the i3 window manager with the gnome desktop, this is not possible with sway.
