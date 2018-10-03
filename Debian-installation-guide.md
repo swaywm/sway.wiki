@@ -1,4 +1,4 @@
-Note: these instructions are community-maintained and not supported by sway.
+Note: these instructions are community-maintained, are not supported by sway, and *are known to be outdated*.
 
 This document will guide you through installing sway on Debian stretch (stable). Please edit this page if you spot inaccuracies or grammar errors.
 
