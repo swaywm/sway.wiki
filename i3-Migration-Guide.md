@@ -10,7 +10,7 @@ Sway is *almost* a drop-in replacement for i3, but you may have to make a few ch
 
  * xbacklight (backlight management) → light / brightnessctl
  * dunst (notification daemon) → mako
- * feh (wallpaper setting) → sway output configuration, see `man 5 sway`
+ * feh (wallpaper setting) → sway output configuration, see `man 5 sway-output`
  * scrot (screenshot) → grim + slurp
  * compton / xcompmgr (compositor) → nothing
  * unclutter (hiding cursor after some time) → interception-hideaway (note: planned feature)
