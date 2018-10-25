@@ -307,3 +307,7 @@ WLR_DRM_DEVICES=card0,card1 sway
 ```
 
 The first card is used for actual rendering, and display buffers are copied to the secondary cards for any displays connected to them.
+
+### My GTK+3 theme isn't working
+
+See [GTK 3 settings on Wayland](./GTK-3-settings-on-Wayland).
