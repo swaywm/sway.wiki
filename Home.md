@@ -214,10 +214,6 @@ You can use either X- or Wayland-native terminal emulator with little difference
 
 In your config, you should replace at line XX `bindsym` by `bindcode`.
 
-### Updating older font configurations?
-
-Sway does not support X logical font description (XLFD) configuration strings. It uses Pango, which does support bitmap fonts, and uses the format `font pango:Gohu GohuFont 10`. Use `pango-list | grep [fontname]` to confirm the correct font name.
-
 ## Troubleshooting
 
 ### How do I report issues?
