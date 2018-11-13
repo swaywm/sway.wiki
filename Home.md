@@ -303,7 +303,7 @@ eval "$cmd"
 You can also configure multiple graphics cards like so:
 
 ```
-WLR_DRM_DEVICES=card0,card1 sway
+WLR_DRM_DEVICES=card0:card1 sway
 ```
 
 The first card is used for actual rendering, and display buffers are copied to the secondary cards for any displays connected to them.
