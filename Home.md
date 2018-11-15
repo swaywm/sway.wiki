@@ -119,8 +119,8 @@ See `man 7 xkeyboard-config` for options you can use with the `xkb_layout`, `xkb
 
 ```
 input <identifier> {
-    repeat_delay 500 # ms
-    repeat_rate 5 # keys per second
+    repeat_delay 500
+    repeat_rate 5
 }
 ```
 
