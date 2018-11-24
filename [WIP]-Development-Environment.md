@@ -16,7 +16,7 @@ pacman -S sway-git wlroots-git
 ```
 
 ### Fedora
-Fedora requires installing all of the dependencies manually. `--releasever=29` is required as dependencies for versions below 29 are outdated.
+Fedora requires installing all of the dependencies one-by-one. `--releasever=29` is required as dependencies for versions below 29 are outdated.
 ```
 dnf install -y --releasever=29 git gcc meson ninja-build wayland-devel wayland-protocols-devel libinput-devel cairo-devel libpcap-devel json-c-devel pam-devel pango-devel pcre-devel gdk-pixbuf2-devel pixman-devel mesa-libEGL-devel mesa-libGLES-devel mesa-libgbm-devel libxkbcommon-devel libudev-devel mesa-dri-drivers
 ```
