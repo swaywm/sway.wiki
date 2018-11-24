@@ -15,7 +15,7 @@ You'll also need the dependencies, which you can find in the [README](https://gi
 Avoid package bundles on distros other than Arch Linux, as they are usually outdated.
 
 # Variables
-_If you're not using bash or don't want to add the paths below to your `.bashrc`, you can paste these lines into your terminal to set the variables for the current terminal session only. _
+_If you're not using bash or don't want to add the paths below to your `.bashrc`, you can paste these lines into your terminal to set the variables for the current terminal session only._
 
 Ensure that `/usr/local/bin` is in your `PATH` by executing `echo $PATH`. If it isn't, open the `.bashrc` file located in your home directory and add:
 
