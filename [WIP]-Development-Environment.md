@@ -37,6 +37,8 @@ export LD_LIBRARY_PATH=/usr/local/lib/:$LD_LIBRARY_PATH
 export LD_LIBRARY_PATH=/usr/local/lib64/:$LD_LIBRARY_PATH
 ```
 
+Execute `source ~/.bashrc` to update the variables for your current terminal session.
+
 # Compiling
 You're now ready to compile wlroots, which is the Wayland compositor library used by Sway. 
 * Clone the [`wlroots`](https://github.com/swaywm/wlroots) repository with git
