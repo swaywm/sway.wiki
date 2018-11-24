@@ -6,7 +6,10 @@ You're going to need the following to get started:
 * [meson](https://mesonbuild.com/)
 * [ninja](https://ninja-build.org/)
 
-You'll also need the dependencies, which you can find in the [README](https://github.com/swaywm/sway/blob/master/README.md). On Debian-based distros, libraries are commonly suffixed by `-dev`. On Fedora/RedHat systems, libraries are commonly suffixed by `-devel`. Conveniently, Arch Linux has the `sway-git` and `wlroots-git` packages, which contain everything you'll need.
+You'll also need the dependencies, which you can find in the [README](https://github.com/swaywm/sway/blob/master/README.md). 
+* On Debian-based distros, library packages are commonly suffixed by `-dev`
+* On Fedora/RedHat systems, library packages are commonly suffixed by `-devel` 
+* On Arch Linux, there are convenient `sway-git` and `wlroots-git` packages, which contain everything you'll need to compile their respective projects
 
 Ensure that `/usr/local/bin` is in your `PATH` by executing `echo $PATH`. If it isn't, open the `.bashrc` file located in your home directory and add:
 
