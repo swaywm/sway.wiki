@@ -9,11 +9,13 @@ You're going to need the following to get started:
 
 You'll also need the dependencies, which you can find in the [README](https://github.com/swaywm/sway/blob/master/README.md). 
 * On Debian-based distros, library packages are commonly suffixed by `-dev`
-* On Fedora/RedHat systems, library packages are commonly suffixed by `-devel` 
-* On Arch Linux, there are convenient `sway-git` and `wlroots-git` packages, which contain everything you'll need to compile their respective projects
+* On Fedora/RHEL, library packages are commonly suffixed by `-devel`
+* On Arch Linux, there are convenient `sway-git` and `wlroots-git` package bundles, which contain everything you'll need to compile their respective projects
+
+Avoid package bundles on distros other than Arch Linux, as they are usually outdated.
 
 # Variables
-If you're not using bash or don't want to add the paths below to your `.bashrc`, you can paste these lines into your terminal to set the variables for the current terminal session only. 
+_If you're not using bash or don't want to add the paths below to your `.bashrc`, you can paste these lines into your terminal to set the variables for the current terminal session only. _
 
 Ensure that `/usr/local/bin` is in your `PATH` by executing `echo $PATH`. If it isn't, open the `.bashrc` file located in your home directory and add:
 
