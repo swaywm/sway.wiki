@@ -51,3 +51,5 @@ Now that wlroots is built and installed, you can build Sway.
 * Execute `meson build`, which will create the `build` directory
 * Execute `sudo ninja -C build install` to build and install wlroots
 * Verify that `/usr/local/bin` contains the `sway`, `swaybar`, `swaylock`, etc. binaries
+
+Since Sway and wlroots development moves quite fast, it's common to have issues compiling Sway if your installed version of wlroots is behind. As a first step of compile error troubleshooting, pull, build, and reinstall wlroots.
