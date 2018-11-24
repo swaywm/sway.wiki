@@ -17,13 +17,13 @@ Avoid package bundles on distros other than Arch Linux, as they are usually outd
 # Variables
 _If you don't want to add the paths below to your `.profile`, you can paste these lines into your terminal to set the variables for the current terminal session only._
 
-Ensure that `/usr/local/bin` is in your `PATH` by executing `echo $PATH`. If it isn't, open the `.profile` file located in your home directory and add:
+Ensure that `/usr/local/bin` is in your `PATH` by executing `echo $PATH`. If it isn't, open `~/.profile` and add:
 
 ```
 export PATH=/usr/local/bin:$PATH
 ```
 
-Ensure that your `PKG_CONFIG_PATH` contains `/usr/local/lib/pkgconfig` and `/usr/local/lib64/pkgconfig` by executing `echo $PKG_CONFIG_PATH`. If it doesn't, open the `.profile` file located in your home directory and add: 
+Ensure that your `PKG_CONFIG_PATH` contains `/usr/local/lib/pkgconfig` and `/usr/local/lib64/pkgconfig` by executing `echo $PKG_CONFIG_PATH`. If it doesn't, open `~/.profile` and add: 
 
 ```
 export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig:$PKG_CONFIG_PATH
