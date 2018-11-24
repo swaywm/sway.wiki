@@ -15,29 +15,29 @@ You'll also need the dependencies, which you can find in the [README](https://gi
 Avoid package bundles on distros other than Arch Linux, as they are usually outdated.
 
 # Variables
-_If you're not using bash or don't want to add the paths below to your `.bashrc`, you can paste these lines into your terminal to set the variables for the current terminal session only._
+_If you don't want to add the paths below to your `.profile`, you can paste these lines into your terminal to set the variables for the current terminal session only._
 
-Ensure that `/usr/local/bin` is in your `PATH` by executing `echo $PATH`. If it isn't, open the `.bashrc` file located in your home directory and add:
+Ensure that `/usr/local/bin` is in your `PATH` by executing `echo $PATH`. If it isn't, open the `.profile` file located in your home directory and add:
 
 ```
 export PATH=/usr/local/bin:$PATH
 ```
 
-Ensure that your `PKG_CONFIG_PATH` contains `/usr/local/lib/pkgconfig` and `/usr/local/lib64/pkgconfig` by executing `echo $PKG_CONFIG_PATH`. If it doesn't, open the `.bashrc` file located in your home directory and add: 
+Ensure that your `PKG_CONFIG_PATH` contains `/usr/local/lib/pkgconfig` and `/usr/local/lib64/pkgconfig` by executing `echo $PKG_CONFIG_PATH`. If it doesn't, open the `.profile` file located in your home directory and add: 
 
 ```
 export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig:$PKG_CONFIG_PATH
 export PKG_CONFIG_PATH=/usr/local/lib64/pkgconfig:$PKG_CONFIG_PATH
 ```
 
-Ensure that your `LD_LIBRARY_PATH` contains `/usr/local/lib/` and `/usr/local/lib64/` by executing `echo $LD_LIBRARY_PATH`. If it doesn't, open the `.bashrc` file located in your home directory and add: 
+Ensure that your `LD_LIBRARY_PATH` contains `/usr/local/lib/` and `/usr/local/lib64/` by executing `echo $LD_LIBRARY_PATH`. If it doesn't, open the `.profile` file located in your home directory and add: 
 
 ```
 export LD_LIBRARY_PATH=/usr/local/lib/:$LD_LIBRARY_PATH
 export LD_LIBRARY_PATH=/usr/local/lib64/:$LD_LIBRARY_PATH
 ```
 
-Execute `source ~/.bashrc` to update the variables for your current terminal session.
+Execute `source ~/.profile` to update the variables for your current terminal session.
 
 # Compiling
 You're now ready to compile wlroots, which is the Wayland compositor library used by Sway. 
