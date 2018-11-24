@@ -1,5 +1,6 @@
 This page is intended as a guide for those who wish to build the HEAD of Sway and wlroots for testing or development purposes. If you are an end-user, this page isn't relevant to you.
 
+# Dependencies
 You're going to need the following to get started:
 * git
 * gcc
@@ -10,6 +11,9 @@ You'll also need the dependencies, which you can find in the [README](https://gi
 * On Debian-based distros, library packages are commonly suffixed by `-dev`
 * On Fedora/RedHat systems, library packages are commonly suffixed by `-devel` 
 * On Arch Linux, there are convenient `sway-git` and `wlroots-git` packages, which contain everything you'll need to compile their respective projects
+
+# Variables
+If you're not using bash or don't want to add the paths below to your `.bashrc`, you can paste these lines into your terminal to set the variables for the current terminal session only. 
 
 Ensure that `/usr/local/bin` is in your `PATH` by executing `echo $PATH`. If it isn't, open the `.bashrc` file located in your home directory and add:
 
@@ -31,6 +35,7 @@ export LD_LIBRARY_PATH=/usr/local/lib/:$LD_LIBRARY_PATH
 export LD_LIBRARY_PATH=/usr/local/lib64/:$LD_LIBRARY_PATH
 ```
 
+# Compiling
 You're now ready to compile wlroots, which is the Wayland compositor library used by Sway. 
 * Clone the [`wlroots`](https://github.com/swaywm/wlroots) repository with git
 * Execute `meson build`, which will create the `build` directory
