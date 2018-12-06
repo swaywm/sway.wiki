@@ -275,9 +275,9 @@ If you want to use a particular application's built-in window decorations over t
 
 This seems to fix blank windows and menus that are drawn at a wrong offset to the selected menu item.
 
-### I run an [Arch Linux based distribution without systemd.](https://wiki.parabola.nu/OpenRC) and sway does not start.
+### I run an Linux distribution without systemd and sway does not start.
 
-Use the hook files provided [here](https://github.com/SirCmpwn/sway/wiki/Sway-without-systemd-on-Arch-Linux).
+See [here](https://github.com/swaywm/sway/wiki/Running-Sway-without-systemd).
 
 ### I have a multi-gpu setup (like intel+nvidia or intel+amd) and sway does not start
 
