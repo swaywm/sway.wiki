@@ -17,12 +17,6 @@ CLUTTER_BACKEND=wayland
 QT_QPA_PLATFORM=wayland-egl
 ```
 
-~~Qt5 renders CSD (client-side decorations) under the Wayland backend by default. To disable them, set the following.~~
-
-```
-QT_WAYLAND_DISABLE_WINDOWDECORATION=1
-```
-
 ## Elementary/EFL
 
 ```
