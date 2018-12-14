@@ -1,6 +1,6 @@
 If your toolkit/library supports this, you can have your apps run natively (without Xwayland) by setting some environment variables (you can add them to your launcher script or a session file if you're using a display manager).
 
-## GTK+ (3.0+)
+## GTK3
 
 Wayland should be selected by default. If not:
 
