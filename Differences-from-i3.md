@@ -1,5 +1,3 @@
-Several [i3](https://i3wm.org/) features [remain to be implemented](https://github.com/SirCmpwn/sway/issues/2).
-
 * Sway is a [Wayland](https://wayland.freedesktop.org/) compositor (duh)
 * You can use your `floating_modifier` to resize and move tiled windows
 * Sway includes the features of the i3-gaps patches
