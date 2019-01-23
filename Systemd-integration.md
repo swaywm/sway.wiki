@@ -45,6 +45,7 @@ and then enable and start it with `systemctl --user enable --now waybar.service`
 
 If you want waybar to start for any graphical session, you could replace the `WantedBy=` directive with `WantedBy=graphical-session.target` before enabling it (although it might not make sense to use waybar with gnome or i3).
 
+
 ### swayidle
 
 ```
@@ -64,6 +65,24 @@ ExecStart=/usr/bin/swayidle \
 [Install]
 WantedBy=sway-session.target
 ```
+
+
+### mako
+
+```
+[Unit]
+Description=A lightweight Wayland notification daemon
+Documentation=man:mako(1)
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/mako
+
+[Install]
+WantedBy=sway-session.target
+```
+
 
 ## End notes
 
