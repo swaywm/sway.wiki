@@ -46,7 +46,7 @@ make
 sudo make install
 ````
 
-Note: Installing libgdk-pixbuf2.0-0 and libgdk-pixbuf2.0-dev helped me get rid of a pixbuf2.0 required but not found error message.
+Note: Installing libgdk-pixbuf2.0-0 and libgdk-pixbuf2.0-dev helped me get rid of a pixbuf2.0 required but not found error message on a fresh install of Debian 9.6.
 
 Now we can run 'sway' inside an active X session to try it out!
 
