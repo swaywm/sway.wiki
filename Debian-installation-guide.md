@@ -30,8 +30,6 @@ Instructions should either be updated to be installed to /usr/local prefix inste
 
 Note: libxcb-emwh-dev is not included as a dependency in the install script, but I found that CMake refused to generate the necessary files without it. On Debian Jessie systems, substitute `libinput10` for `libinput5`.
 
-Note: Installing libgdk-pixbuf2.0-0 and libgdk-pixbuf2.0-dev helped me get rid of a pixbuf2.0 required but not found error message.
-
 Finally, we can install sway itself.
 
 Note: If `apt-get install` tries to use lots of bandwidth and space, please try adding ` -o APT::Install-Recommends=0 -o APT::Install-Suggests=0` at the end of the command, to skip downloading optional dependencies.
@@ -47,6 +45,8 @@ cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_SYSCONFDIR=/etc ..
 make
 sudo make install
 ````
+
+Note: Installing libgdk-pixbuf2.0-0 and libgdk-pixbuf2.0-dev helped me get rid of a pixbuf2.0 required but not found error message.
 
 Now we can run 'sway' inside an active X session to try it out!
 
@@ -100,7 +100,6 @@ The gdm.service is responsible of starting up your current desktop environment (
 ````
 systemctl set-default multi-user.target
 ````
-
 
 
 
