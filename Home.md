@@ -10,7 +10,7 @@
 
 ### Nvidia users
 
-All proprietary graphics drivers are unsupported. This includes the Nvidia proprietary driver - the open source [Nouveau](https://nouveau.freedesktop.org/) drivers required. This is not going to change, don't ask. Tip: buy your hardware with open source support in mind.
+All proprietary graphics drivers are unsupported. This includes the Nvidia proprietary driver; the open source [Nouveau](https://nouveau.freedesktop.org/) driver is required. This is not going to change, don't ask. Tip: buy your hardware with open source support in mind.
 
 ### Login managers
 
