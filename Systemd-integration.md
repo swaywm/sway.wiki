@@ -56,11 +56,11 @@ PartOf=graphical-session.target
 
 [Service]
 Type=simple
-ExecStart=/usr/bin/swayidle \
-        timeout 300 'swaylock -c 000000' \
+ExecStart=/usr/bin/swayidle -w \
+        timeout 300 'swaylock -f -c 000000' \
         timeout 600 'swaymsg "output * dpms off"' \
                 resume 'swaymsg "output * dpms on"' \
-        before-sleep 'swaylock -c 000000'
+        before-sleep 'swaylock -f -c 000000'
 
 [Install]
 WantedBy=sway-session.target
