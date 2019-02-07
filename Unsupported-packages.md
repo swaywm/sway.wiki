@@ -14,3 +14,10 @@ add-apt-repository ppa:s.noack/ppa
 apt-get update
 apt-get install sway
 ```
+Alternative PPA with latest versions of wlroots and Sway (Ubuntu 19.04+):
+
+```
+add-apt-repository ppa:samoilov-lex/sway
+apt-get update
+apt-get install sway
+```
