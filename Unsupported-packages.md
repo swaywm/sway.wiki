@@ -13,8 +13,8 @@ There is an [unsupported PPA `ppa:samoilov-lex/sway`](https://launchpad.net/~sam
 
 ```
 add-apt-repository ppa:samoilov-lex/sway
-apt-get update
-apt-get install sway
+apt update
+apt install sway
 ```
 
 Another [old PPA `ppa:s.noack/ppa`](https://launchpad.net/~s.noack/+archive/ubuntu/ppa) includes a `sway` package which is compatible with Debian (stable and testing) and Ubuntu (all versions since including the last LTS release). **Please don't use it, the sway version there is outdated.**
