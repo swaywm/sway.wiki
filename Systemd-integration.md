@@ -33,9 +33,9 @@ Sway 1.0 supports running as a systemd --user service itself. The unit file is s
 [Unit]
 Description=sway - SirCmpwn's Wayland window manager
 Documentation=man:sway(5)
-Before=graphical-session.service
-Wants=graphical-session-pre.service
-After=graphical-session-pre.service
+BindsTo=graphical-session.target
+Wants=graphical-session-pre.target
+After=graphical-session-pre.target
 
 [Service]
 Type=simple
