@@ -1,4 +1,4 @@
-* Sway is a [Wayland](https://wayland.freedesktop.org/) compositor (duh)
+* Sway is a [Wayland](https://wayland.freedesktop.org/) compositor
 * You can use your `floating_modifier` to resize and move tiled windows
 * Sway includes the features of the i3-gaps patches
 * Sway handles things like output configuration (rather than something like xrandr)
