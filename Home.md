@@ -21,7 +21,7 @@ You can start sway automatically without a login manager, for example, by adding
 ```bash
 # If running from tty1 start sway
 if [ "$(tty)" = "/dev/tty1" ]; then
-	sway
+	exec sway
 fi
 ```
 
