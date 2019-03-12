@@ -11,7 +11,7 @@ GDK_BACKEND=wayland
 CLUTTER_BACKEND=wayland
 ```
 
-Setting ```GDK_BACKEND=wayland``` however can still lead to startup crashes with some applications, e.g. chromium (as of Feb. 2019) and electron. **This this reason `GDK_BACKEND` should not be set globally.**
+Setting ```GDK_BACKEND=wayland``` however can still lead to startup crashes with some applications, e.g. chromium (as of Feb. 2019) and electron. **For this reason `GDK_BACKEND` should not be set globally.**
 
 ## Qt5
 
