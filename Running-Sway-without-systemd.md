@@ -64,22 +64,9 @@ In order to automatically keep the extra privileges after a sway installation/up
 ```
 [Trigger]
 Operation = Install
-Type = Package
-Target = sway
-
-[Trigger]
 Operation = Upgrade
 Type = Package
 Target = sway
-
-[Trigger]
-Operation = Install
-Type = Package
-Target = sway-git
-
-[Trigger]
-Operation = Upgrade
-Type = Package
 Target = sway-git
 
 [Action]
