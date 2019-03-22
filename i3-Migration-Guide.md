@@ -20,7 +20,7 @@ Sway does not support X logical font description (XLFD) configuration strings. I
  * compton / xcompmgr (compositor) → nothing
  * unclutter (hiding cursor after some time) → interception-hideaway (note: planned feature)
  * xclip / xsel (clipboard copy/paste) → wl-clipboard
- * clipster / etc. (clipboard manager) → clipman
+ * clipster / etc. (clipboard manager) → TBD
 
 ## See Also
 
