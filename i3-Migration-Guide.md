@@ -18,7 +18,7 @@ Sway does not support X logical font description (XLFD) configuration strings. I
  * feh (wallpaper setting) → sway output configuration, see `man 5 sway-output`
  * scrot (screenshot) → grim + slurp
  * compton / xcompmgr (compositor) → nothing
- * unclutter (hiding cursor after some time) → interception-hideaway (note: planned feature)
+ * unclutter (hiding cursor after some time) → `seat <name> hide_cursor <timeout>`
  * xclip / xsel (clipboard copy/paste) → wl-clipboard
  * clipster / etc. (clipboard manager) → TBD
 
