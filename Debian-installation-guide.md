@@ -1,4 +1,4 @@
-Preface: These instructions don't currently work, as "this will need libjson-c-dev >= 0.13 which is currently not in debian buster"
+<span color="red">Preface: These instructions don't currently work, as "this will need libjson-c-dev >= 0.13 which is currently not in debian buster"</span>
 
 Note: these instructions are community-maintained, are not supported by sway, and *are known to be outdated*.
 
