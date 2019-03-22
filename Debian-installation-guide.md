@@ -1,3 +1,5 @@
+Preface: These instructions don't currently work, as "this will need libjson-c-dev >= 0.13 which is currently not in debian buster"
+
 Note: these instructions are community-maintained, are not supported by sway, and *are known to be outdated*.
 
 This document will guide you through installing sway on Debian stretch (stable). Please edit this page if you spot inaccuracies or grammar errors.
