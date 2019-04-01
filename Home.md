@@ -82,7 +82,7 @@ Fractional scaling is supported but is not recommended. Your display does not ha
 
 #### Display rotation
 
-`output <name> transform 90` will rotate output `<name>` by 90 degrees clockwise.  Read `man 5 sway` and search for `transform` to see other options, like flipping across an axis.
+`output <name> transform 90` will rotate output `<name>` by 90 degrees clockwise.  Read `man 5 sway-output` and search for `transform` to see other options, like flipping across an axis.
 
 ### Input configuration
 
