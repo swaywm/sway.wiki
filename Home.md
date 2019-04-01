@@ -241,7 +241,7 @@ Are you pressing keys that are bound to do anything? **Read the [config file](ht
 
 Check for keyboard shortcuts in the config file to start your launcher. Are you trying to run x applications? You probably don't have [xwayland](https://wayland.freedesktop.org/xserver.html) installed. Consult your distribution's documentation for instructions on installing xwayland.
 
-### My keyboard shortcuts does not work.
+### My keyboard shortcuts do not work.
 
 If you're running sway on top of X11, with i3 running, i3 will intercept any key presses that would otherwise be sent to sway. If you use the exact same key bindings then sway will never receive them.
 
