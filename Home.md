@@ -274,7 +274,7 @@ If you want to use a particular application's built-in window decorations over t
 
 This seems to fix blank windows and menus that are drawn at a wrong offset to the selected menu item.
 
-### I run an Linux distribution without systemd and sway does not start.
+### I run a Linux distribution without systemd and sway does not start.
 
 See [here](https://github.com/swaywm/sway/wiki/Running-Sway-without-systemd).
 
