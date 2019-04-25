@@ -4,7 +4,7 @@
 <a href="#troubleshooting">Troubleshooting</a>
 </p>
 
-**Sway is NOT an X11 window manager!** It does not work like one. Please read the documentation carefully when configuring it.
+**Sway is NOT an X11 window manager!** It does not work like one, because it uses Wayland instead of Xorg! Please read the documentation carefully when configuring it.
 
 ## Before installing
 
