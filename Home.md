@@ -161,6 +161,10 @@ For the full list of options, see `man 5 sway-bar`.
 
 X11 tools like `scrot` are not supported. Try [grim](https://github.com/emersion/grim).
 
+## Creating screencasts
+
+Try [wf-recorder](https://github.com/ammen99/wf-recorder) for screen recording of wlroots-based compositors like swaywm.
+
 ## FAQ
 
 ### Before asking questions...
