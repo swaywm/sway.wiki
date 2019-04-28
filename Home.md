@@ -181,7 +181,7 @@ Use the `default_border` command in your config. `default_border normal` shows t
 
 ### Where are my tray icons?
 
-Initial tray icon support for swaybar was merged with [#3249](https://github.com/swaywm/sway/pull/3249) pull request.
+Initial tray icon support for swaybar was merged with [#3249](https://github.com/swaywm/sway/pull/3249) pull request. Missing features are tracked in [#3799](https://github.com/swaywm/sway/issues/3799).
 
 ### How do I configure urxvt transparency?
 
