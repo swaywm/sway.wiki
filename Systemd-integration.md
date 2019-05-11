@@ -18,11 +18,12 @@ After=graphical-session-pre.target
 In order for the unit file to work properly, add the following lines to either `/etc/sway/config.d/10-systemd` which will include it in the default config, or add them to the end of the user's config file:
 
 ```
-exec systemctl --user import-environment
-exec systemctl --user start sway-session.target
+exec systemctl --user import-environment; systemctl --user start sway-session.target
 ```
 
-The first line imports all environmental variables into the systemd user manager session which allows user services to access the variables. The second line starts the sway session user target.
+This imports all of sway's environment variables into the systemd user manager, allowing its services to access these variables (for example the D-Bus session address), and then starts the sway session user target.
+
+Note that the `systemctl` commands must be run synchronously and can't be split into two `exec` statements, since otherwise the session target may be started before `systemctl import-environment` is complete, and services that require certain variables will fail to run.
 
 To walkthrough the stages of how this works:
 - The user logs in via sddm or getty and the systemd user manager is automatically started (by pam_systemd and logind).
