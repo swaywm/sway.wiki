@@ -118,7 +118,7 @@ WantedBy=sway-session.target
 
 ### mako
 
-```systemd
+```
 [Unit]
 Description=A lightweight Wayland notification daemon
 Documentation=man:mako(1)
