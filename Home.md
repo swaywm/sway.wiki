@@ -169,6 +169,7 @@ For the full list of options, see `man 5 sway-bar`.
 ## Taking screenshots
 
 X11 tools like `scrot` are not supported. Try [grim](https://github.com/emersion/grim).
+Alternatively, you may want to give this [user script](https://github.com/yschaeff/sway_screenshots) a try.
 
 ## Creating screencasts
 
