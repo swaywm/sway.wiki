@@ -21,6 +21,7 @@ Sway does not support X logical font description (XLFD) configuration strings. I
  * unclutter (hiding cursor after some time) → `seat <name> hide_cursor <timeout>`
  * xclip / xsel (clipboard copy/paste) → wl-clipboard
  * clipster / etc. (clipboard manager) → [clipman](https://github.com/yory8/clipman)
+ * xdotool → [ydotool](https://github.com/ReimuNotMoe/ydotool/issues)
 
 ## See Also
 
