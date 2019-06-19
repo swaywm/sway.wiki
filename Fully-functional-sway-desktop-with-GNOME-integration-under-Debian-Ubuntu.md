@@ -15,7 +15,7 @@ This page is intended to help you set up a fully-functional sway desktop environ
 
 These instruction were tested under Debian 10 (Buster), but should also work under Ubuntu with minimal modifications.
 
-## Install sway
+## Sway
 
 To do a basic install of sway under Debian 10, follow the instructions on the page [Debian-10-(Buster)-Installation](./Debian-10-(Buster)-Installation). They should also work with minimal modifications under Ubuntu.
 
@@ -26,7 +26,7 @@ mkdir ~/.config/sway
 cp /usr/local/etc/sway/config ~/.config/sway/config
 ```
 
-## Install mako
+## Notifications with mako
 
 Mako is a lightweight Wayland notification daemon. Let's install it from source:
 
@@ -46,6 +46,13 @@ mkdir ~/.config/mako
 editor ~/.config/mako/config  # or open with your gui editor
 ```
 
-Personally I use the settings specified here: <https://raw.githubusercontent.com/davidrios/configs/master/dot-config/mako.config>, which are self-explanatory.
+Here is an example configuration:
+```
+anchor=bottom-right
+border-radius=5
+default-timeout=10000
+height=500
+width=400
+```
 
 Now edit `~/.config/sway/config` and add the line `exec mako` somewhere, to start mako with sway. I find it easier to put it right after the `Variables` section.
