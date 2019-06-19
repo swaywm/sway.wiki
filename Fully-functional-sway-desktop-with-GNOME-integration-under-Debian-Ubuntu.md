@@ -26,6 +26,48 @@ mkdir ~/.config/sway
 cp /usr/local/etc/sway/config ~/.config/sway/config
 ```
 
+## Screen locking
+
+To configure manual and automatic screen locking, we'll be using Sway's own swaylock and swayidle. Install then both from source:
+
+```
+sudo apt install libpam0g-dev
+
+# swaylock
+cd ~/sway-src
+git clone https://github.com/swaywm/swaylock.git
+cd swaylock
+git checkout 1.4
+meson build
+sudo ninja -C build install
+
+# swayidle
+cd ~/sway-src
+git clone https://github.com/swaywm/swayidle.git
+cd swayidle
+git checkout 1.3
+meson build
+sudo ninja -C build install
+```
+
+Now edit `~/.config/sway/config` and add the following example settings to start swayidle with Sway, and so enable auto locking and monitor poweroff:
+
+```
+exec swayidle -w \
+         timeout 600 'swaylock -f -c 000000' \
+         timeout 300 'swaymsg "output * dpms off"' \
+              resume 'swaymsg "output * dpms on"' \
+         before-sleep 'swaylock -f -c 000000'
+```
+
+I find it easier to put it right after the `Variables` section. The arguments are quite self-explanatory.
+
+You can also set a key combination to trigger a screen lock, like for example by adding this line to sway's config:
+
+```
+bindsym $mod+Shift+Alt+l exec swaylock -c 000000
+```
+
 ## Notifications with mako
 
 Mako is a lightweight Wayland notification daemon. Let's install it from source:
@@ -55,4 +97,4 @@ height=500
 width=400
 ```
 
-Now edit `~/.config/sway/config` and add the line `exec mako` somewhere, to start mako with sway. I find it easier to put it right after the `Variables` section.
+Now edit `~/.config/sway/config` and add the line `exec mako` somewhere, to start mako with sway.
