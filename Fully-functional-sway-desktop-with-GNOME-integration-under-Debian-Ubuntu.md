@@ -98,3 +98,62 @@ width=400
 ```
 
 Now edit `~/.config/sway/config` and add the line `exec mako` somewhere, to start mako with sway.
+
+## Application launcher and exit menu
+
+We'll improvise an application launcher using `fzf` and the terminal emulator `kitty`. We need the newest version of kitty for proper wayland support, so we'll install the binary release from their GitHub repository. Install them:
+
+```
+sudo apt install fzf curl xz-utils suckless-tools
+sudo mkdir /opt/kitty
+curl -L https://github.com/kovidgoyal/kitty/releases/download/v0.14.2/kitty-0.14.2-x86_64.txz | sudo tar xvJ -C /opt/kitty
+sudo ln -s /opt/kitty/bin/kitty /usr/local/bin
+```
+
+Now configure a profile for the kitty+fzf launcher:
+
+```
+mkdir -p ~/.config/kitty
+cat <<EOF >~/.config/kitty/fzf-launcher.config
+font_family DejaVu Sans Mono
+font_size 20
+enable_audio_bell no
+remember_window_size no
+initial_window_width 50c
+initial_window_height 10c
+background_opacity 0.85
+EOF
+```
+
+Then edit `~/.config/sway/config` and replace the line `set $menu dmenu_path | dmenu | xargs swaymsg exec --` with the following:
+
+```
+set $fzf_launcher kitty --config \"$HOME/.config/kitty/fzf-launcher.config\" --class fzf-launcher --detach
+set $menu $fzf_launcher sh -c \"dmenu_path | fzf | xargs -r swaymsg exec\"
+for_window [app_id="fzf-launcher"] focus, floating enabled, border pixel 1
+```
+
+This will setup a basic menu launcher that can be summoned with the default `$meta+d` key combination.
+
+
+### Exit menu
+
+For exit options, we'll use this simple script: <https://gist.github.com/davidrios/41d72ef3f97104400c353bab3b1b89ab>, like so:
+
+```
+cd /tmp
+curl -L https://gist.githubusercontent.com/davidrios/41d72ef3f97104400c353bab3b1b89ab/raw/a305a9ef3e44bac370de5165eaabaf3ce53e207b/sway-exit | tee sway-exit
+sudo cp sway-exit /usr/local/bin/
+sudo chmod +x /usr/local/bin/sway-exit
+```
+
+Then edit `~/.config/sway/config` and replace the line:
+```
+bindsym $mod+Shift+e exec swaynag -t warning -m 'You pressed the exit shortcut. Do you really want to exit sway? This will end your Wayland session.' -b 'Yes, exit sway' 'swaymsg exit'
+```
+with:
+```
+bindsym $mod+Shift+e exec $fzf_launcher /usr/local/bin/sway-exit
+```
+
+Now the default `$mod+Shift+e` key combination will show a nice exit menu with Logout, Sleep, Reboot and Shutdown options.
