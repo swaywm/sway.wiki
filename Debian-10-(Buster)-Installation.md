@@ -1,8 +1,12 @@
 ## Before installing
 
-*Note*: these instructions are community-maintained and are not supported by sway.
+**Note**: these instructions are community-maintained and are not supported by sway.
 
-This document will guide you through installing sway on Debian 10 (Buster).
+This document will guide you through installing Sway on Debian 10 (Buster).
+
+If you prefer to just run a script, you can use this gist: <https://gist.github.com/davidrios/535c43cbaafe6be665b7c6bd345ea6f4>.
+
+Else, proceed with the manual steps below.
 
 Make sure you have activated the `contrib` and `non-free` apt repositories.
 
