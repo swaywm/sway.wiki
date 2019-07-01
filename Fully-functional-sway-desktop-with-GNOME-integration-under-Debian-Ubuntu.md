@@ -209,7 +209,7 @@ bindsym XF86AudioMicMute exec pactl set-source-mute @DEFAULT_SOURCE@ toggle
 ```
 
 
-# Screen brightness adjustment
+## Screen brightness adjustment
 
 Install brightnessctl:
 ```
