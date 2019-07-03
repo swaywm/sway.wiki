@@ -60,3 +60,11 @@ Some Java AWT applications would not display properly unless you set the followi
 ```shell
 _JAVA_AWT_WM_NONREPARENTING=1
 ```
+
+## Firefox
+
+Wayland isn't the default yet.
+
+```shell
+MOZ_ENABLE_WAYLAND=1
+```
