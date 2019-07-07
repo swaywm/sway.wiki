@@ -172,7 +172,7 @@ X11 tools like `scrot` are not supported. Try [grim](https://github.com/emersion
 
 ## Creating screencasts
 
-Try [wf-recorder](https://github.com/ammen99/wf-recorder) for screen recording of wlroots-based compositors like swaywm.
+Try [wf-recorder](https://github.com/ammen99/wf-recorder) for screen recording of wlroots-based compositors like swaywm. If you use OBS Studio, [wlrobs](https://hg.sr.ht/~scoopta/wlrobs) is a plugin for wlroots-based compositors.
 
 ## Screen zooming feature
 
