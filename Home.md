@@ -55,6 +55,7 @@ e.g., if we want to have a monitor with \<name\> HDMI1 and a resolution of 1920x
 output HDMI1 pos 0 0 res 1920x1080
 output eDP1 pos 1920 0 res 1600x900
 ```
+
 Take a note that you might want to change focus of monitor on sway launch. Add this to your sway config: 
 ```
 focus output <name-or-identifier>
