@@ -23,3 +23,5 @@ Another [old PPA `ppa:s.noack/ppa`](https://launchpad.net/~s.noack/+archive/ubun
 ## Fedora 29
 
 [Quick guide](https://nationpigeon.com/compiling-sway-on-fedora-29/) to building sway on Fedora 29. 
+
+Various COPRs are available, e.g. https://copr.fedorainfracloud.org/coprs/gumieri/sway/
