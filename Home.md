@@ -125,13 +125,14 @@ input <identifier> {
 }
 ```
 
-See `man 7 xkeyboard-config` for options you can use with the `xkb_layout`, `xkb_model`, `xkb_options`, `xkb_rules`, and `xkb_variant` commands.
+See `man 7 xkeyboard-config` for options you can use with the `xkb_layout`, `xkb_model`, `xkb_options`, `xkb_rules`, and `xkb_variant` commands. Separate multiple options with commas.
 
 **Examples**:
 
 * Make caps lock work as escape: `xkb_options caps:escape`
 * Swap escape and caps lock: `xkb_options caps:swapescape`
 * Make caps lock work as control: `xkb_options ctrl:nocaps`
+* Swap left alt and super, *and* set caps lock to escape: `xkb_options altwin:swap_lalt_lwin,caps:escape`
 
 #### Keyboard repeat delay and rate
 
