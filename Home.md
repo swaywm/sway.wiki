@@ -369,3 +369,11 @@ Xft.dpi: 96
 ```
 exec xrdb -load ~/.Xresources
 ```
+
+### Is an application using Xwayland?
+
+To figure out whether an application uses Xwayland or native Wayland, you can try one of these solutions:
+
+1. Run `xeyes` and move the mouse over the app. The eyes will only move if the window is using Xwayland.
+2. Add `title_format '%title [%shell]'` to your config file.
+3. `swaymsg -t get_tree` dumps information about all windows.
