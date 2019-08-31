@@ -13,15 +13,17 @@ Sway does not support X logical font description (XLFD) configuration strings. I
 
 ## Common Xorg apps used on i3 with wayland alternatives:
 
- * xbacklight (backlight management) → light / brightnessctl
+ * xbacklight (backlight management) → [light](https://github.com/haikarainen/light) / [brightnessctl](https://github.com/Hummer12007/brightnessctl/)
  * dunst (notification daemon) → mako
  * feh (wallpaper setting) → sway output configuration, see `man 5 sway-output`
  * scrot (screenshot) → grim + slurp
  * compton / xcompmgr (compositor) → nothing
  * unclutter (hiding cursor after some time) → `seat <name> hide_cursor <timeout>`
- * xclip / xsel (clipboard copy/paste) → wl-clipboard
+ * xclip / xsel (clipboard copy/paste) → [wl-clipboard](https://github.com/bugaevc/wl-clipboard)
  * clipster / etc. (clipboard manager) → [clipman](https://github.com/yory8/clipman)
  * xdotool → [ydotool](https://github.com/ReimuNotMoe/ydotool)
+ * xrandr → [wlr-randr](https://github.com/emersion/wlr-randr)
+ * autorandr → [kanshi](https://github.com/emersion/kanshi)
 
 ## See Also
 
