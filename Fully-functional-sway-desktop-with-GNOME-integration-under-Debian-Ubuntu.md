@@ -45,7 +45,7 @@ sudo ninja -C build install
 cd ~/sway-src
 git clone https://github.com/swaywm/swayidle.git
 cd swayidle
-git checkout 1.3
+git checkout 1.5
 meson build
 sudo ninja -C build install
 ```
@@ -76,7 +76,7 @@ Mako is a lightweight Wayland notification daemon. Let's install it from source:
 cd ~/sway-src
 git clone https://github.com/emersion/mako.git
 cd mako
-git checkout v1.3
+git checkout v1.4
 meson build
 sudo ninja -C build install
 ```
@@ -110,7 +110,7 @@ We need the newest version of kitty for proper wayland support, so we'll install
 ```
 sudo apt install fzf curl xz-utils suckless-tools
 sudo mkdir /opt/kitty
-curl -L https://github.com/kovidgoyal/kitty/releases/download/v0.14.2/kitty-0.14.2-x86_64.txz | sudo tar xvJ -C /opt/kitty
+curl -L https://github.com/kovidgoyal/kitty/releases/download/v0.14.4/kitty-0.14.2-x86_64.txz | sudo tar xvJ -C /opt/kitty
 sudo ln -s /opt/kitty/bin/kitty /usr/local/bin
 ```
 
