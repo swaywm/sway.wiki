@@ -200,6 +200,10 @@ X11 tools like `scrot` are not supported. Try [grim](https://github.com/emersion
 
 Try [wf-recorder](https://github.com/ammen99/wf-recorder) for screen recording of wlroots-based compositors like swaywm. If you use OBS Studio, [wlrobs](https://hg.sr.ht/~scoopta/wlrobs) is a plugin for wlroots-based compositors.
 
+## Program launchers
+
+Try [wofi](https://hg.sr.ht/~scoopta/wofi) for a rofi-like experience.
+
 ## Screen zooming feature
 
 Not yet possible with swaywm/wlroots. Please [look / get involved here](https://github.com/swaywm/sway/issues/2781).
