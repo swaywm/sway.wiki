@@ -250,7 +250,8 @@ xbacklight is, as the name would imply, a tool for X. Instead, you can use [brig
 
 You can use either X- or Wayland-native terminal emulator with little difference in terms of functionality.
 
-[termite](https://github.com/Thestinger/termite) (which is Wayland-native) is a popular recommendation, along with other VTE-based terminals like GNOME Terminal. X-based `urxvt` is another popular option.
+[termite](https://github.com/Thestinger/termite) (which is Wayland-native) is a popular recommendation, along with other VTE-based terminals like GNOME Terminal. X-based `urxvt` is another popular option. [Kitty](https://sw.kovidgoyal.net/kitty/) will use Wayland without additional configuration.
+
 
 ### Why am I getting `Error on line XX […] Unknown key`?
 
