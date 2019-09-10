@@ -111,3 +111,5 @@ meson build
 ninja -C build
 sudo ninja -C build install
 ```
+
+Add this line `exec mako --anchor bottom-right` to your sway config.
