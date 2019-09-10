@@ -99,3 +99,15 @@ git checkout 1.0
 meson build
 sudo ninja -C build install
 ```
+
+## Install mako (optional)
+
+A lightweight notification daemon for Wayland.
+```
+cd ~/sway-src
+git clone https://github.com/emersion/mako
+cd mako
+meson build
+ninja -C build
+sudo ninja -C build install
+```
