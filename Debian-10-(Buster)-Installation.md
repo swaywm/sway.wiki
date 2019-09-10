@@ -32,7 +32,7 @@ sudo apt install build-essential cmake meson libwayland-dev wayland-protocols \
  libxcb1-dev libxcb-composite0-dev libxcb-xfixes0-dev libxcb-xinput-dev \
  libxcb-image0-dev libxcb-render-util0-dev libx11-xcb-dev libxcb-icccm4-dev \
  freerdp2-dev libwinpr2-dev libpng-dev libavutil-dev libavcodec-dev \
- libavformat-dev universal-ctags
+ libavformat-dev universal-ctags xwayland
 
 cd ~/sway-src
 git clone https://github.com/swaywm/wlroots.git
