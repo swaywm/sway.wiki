@@ -103,6 +103,8 @@ Fractional scaling is supported but is not recommended. Your display does not ha
 
 `output <name> transform 90` will rotate output `<name>` by 90 degrees clockwise.  Read `man 5 sway-output` and search for `transform` to see other options, like flipping across an axis.
 
+For automatic display rotation via a built-in accelerometer, see [rot8](https://github.com/efernau/rot8).
+
 #### Redshift
 Redshift adjusts the color temperature of your screen according to your surroundings. This may help your eyes hurt less if you are working in front of the screen at night. Redshift does not support Wayland since it offers no way to adjust the color temperature but there is a workaround.
 
