@@ -1,3 +1,5 @@
+**Note**: these instructions are community-maintained and are not supported by sway.
+
 ## Managing user applications with systemd
 
 On systemd based Linux distributions, systemd can be used as an alternative way to start and manage user services and applications. Some general examples of services managed by systemd include gpg-agent, pulseaudio, dbus, etc, but in the case of sway, such services may also include waybar, swayidle, mako, and similar. Note that this method works for both X11 and Wayland programs.
