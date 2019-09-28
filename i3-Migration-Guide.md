@@ -26,6 +26,7 @@ Sway does not support X logical font description (XLFD) configuration strings. I
  * autorandr → [kanshi](https://github.com/emersion/kanshi)
  * screenkey (screencast tool to display your keys) → [wshowkeys](https://git.sr.ht/~sircmpwn/wshowkeys)
  * xmodmap → [custom keymap file](https://github.com/swaywm/sway/issues/4250)
+ * [xob](https://github.com/florentc/xob) → [wob](https://github.com/francma/wob)
 
 ## See Also
 
