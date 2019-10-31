@@ -37,7 +37,7 @@ sudo apt install build-essential cmake meson libwayland-dev wayland-protocols \
 cd ~/sway-src
 git clone https://github.com/swaywm/wlroots.git
 cd wlroots
-git checkout 0.7.0
+git checkout master # TODO: swith to tagged branch once working again
 meson build
 sudo ninja -C build install
 ````
