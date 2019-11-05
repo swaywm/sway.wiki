@@ -19,7 +19,7 @@ Sway does not support X logical font description (XLFD) configuration strings. I
  * scrot (screenshot) → [grim](https://github.com/emersion/grim) + [slurp](https://github.com/emersion/slurp)
  * compton / xcompmgr (compositor) → nothing
  * unclutter (hiding cursor after some time) → `seat <name> hide_cursor <timeout>`
- * xclip / xsel (clipboard copy/paste) → [wl-clipboard](https://github.com/bugaevc/wl-clipboard)
+ * xclip / xsel (clipboard copy/paste) → [wl-clipboard](https://github.com/bugaevc/wl-clipboard), [wl-clipboard-rs](https://github.com/YaLTeR/wl-clipboard-rs)
  * clipster / etc. (clipboard manager) → [clipman](https://github.com/yory8/clipman)
  * xdotool → [ydotool](https://github.com/ReimuNotMoe/ydotool)
  * xrandr → `swaymsg output …`, [wlr-randr](https://github.com/emersion/wlr-randr)
