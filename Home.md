@@ -274,7 +274,7 @@ bindsym $mod+eacute workspace 2
 bindsym $mod+quotedbl workspace 3
 bindsym $mod+apostrophe workspace 4
 bindsym $mod+parenleft workspace 5
-bindsym $mod+minus workspace 6
+bindsym $mod+minus workspace 6	# +section on Apple keyboards
 bindsym $mod+egrave workspace 7
 bindsym $mod+underscore workspace 8
 bindsym $mod+ccedilla workspace 9
