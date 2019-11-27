@@ -54,3 +54,12 @@ exec_always import-gsettings \
     icon-theme:gtk-icon-theme-name \
     cursor-theme:gtk-cursor-theme-name
 ```
+
+## XSettings
+
+The XWayland or Java applications need the XSettings daemon to be running to pick up the theme and default system configurations.
+
+An lightweight implementation is [xsettingsd](https://github.com/derat/xsettingsd).
+
+If you have Gnome installed alongside Sway you can start the daemon with:
+`exec --no-startup-id /usr/lib/gsd-xsettings` 
