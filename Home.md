@@ -73,8 +73,8 @@ AKA Closed Display mode. This mode is where your laptop lid is closed and you ha
 
 ```
 set $laptop <laptop_output_identifier>
-bindswitch lid:on output $laptop disable
-bindswitch lid:off output $laptop enable
+bindswitch --reload lid:on output $laptop disable
+bindswitch --reload lid:off output $laptop enable
 ```
 
 #### HiDPI
