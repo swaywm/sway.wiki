@@ -32,6 +32,6 @@ Sway does not support X logical font description (XLFD) configuration strings. I
 
 ## See Also
 
- * [FAQ](https://github.com/SirCmpwn/sway/wiki)
- * [Differences from i3](https://github.com/SirCmpwn/sway/wiki/Differences-from-i3)
+ * [FAQ](https://github.com/swaywm/sway/wiki)
+ * [Differences from i3](https://github.com/swaywm/sway/wiki/Differences-from-i3)
  * The man pages (start with `man sway`)
