@@ -28,6 +28,8 @@ Older versions of Qt always show window decorations. To hide them:
 QT_WAYLAND_DISABLE_WINDOWDECORATION=1
 ```
 
+`NOTE: Ubuntu requires the qtwayland5 package to be installed.`
+
 ## Elementary/EFL
 
 ```shell
