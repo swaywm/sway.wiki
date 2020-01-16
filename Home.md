@@ -61,7 +61,7 @@ Take a note that you might want to change the focus of monitor on sway launch. A
 focus output <name-or-identifier>
 ```
 or
-```
+```https://wiki.archlinux.org/index.php/NetworkManager#Appindicator
 exec swaymsg focus output <name-or-identifier>
 ```
 so it doesn't trigger on reload.
@@ -354,6 +354,12 @@ If you want to use a particular application's built-in window decorations over t
 * Try to set `_JAVA_AWT_WM_NONREPARENTING=1` in your environment. [Source](https://github.com/swaywm/sway/issues/595)
 
 This seems to fix blank windows and menus that are drawn at a wrong offset to the selected menu item.
+
+### Status icon doesn't show up
+
+There are two standards for status icons: XEmbed and StatusNotifierIcon (SNI). XEmbed is legacy and unimplemented in Sway. StatusNotifierIcon is supported by swaybar. If your app uses XEmbed, the status icon won't show up. You should ask them to upgrade to SNI.
+
+For network-manager-applet, see https://wiki.archlinux.org/index.php/NetworkManager#Appindicator
 
 ### I run a Linux distribution without systemd and sway does not start.
 
