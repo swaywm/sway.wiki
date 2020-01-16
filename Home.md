@@ -357,7 +357,7 @@ This seems to fix blank windows and menus that are drawn at a wrong offset to th
 
 ### Status icon doesn't show up
 
-There are two standards for status icons: XEmbed and StatusNotifierIcon (SNI). XEmbed is legacy and unimplemented in Sway. StatusNotifierIcon is supported by swaybar. If your app uses XEmbed, the status icon won't show up. You should ask them to upgrade to SNI.
+There are two standards for status icons: XEmbed and StatusNotifierItem (SNI). XEmbed is legacy and unimplemented in Sway. SNI is supported by swaybar. If your app uses XEmbed, the status icon won't show up. You should ask them to upgrade to SNI.
 
 For network-manager-applet, see https://wiki.archlinux.org/index.php/NetworkManager#Appindicator
 
