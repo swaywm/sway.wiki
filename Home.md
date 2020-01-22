@@ -168,6 +168,7 @@ input <device name> {
     tap enabled
     natural_scroll disabled
     dwt enabled
+    pointer_accel 0.5 # set mouse sensitivity (between -1 and 1)
 }
 ```
 
