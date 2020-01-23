@@ -30,6 +30,8 @@ Sway does not support X logical font description (XLFD) configuration strings. I
  * xev → [wev](https://git.sr.ht/~sircmpwn/wev/)
  * xmodmap → [custom keymap file](https://github.com/swaywm/sway/issues/4250)
  * [xob](https://github.com/florentc/xob) → [wob](https://github.com/francma/wob)
+ * [dmenu](https://tools.suckless.org/dmenu/) → [bemenu](https://github.com/Cloudef/bemenu)
+ * [rofi](https://github.com/davatorium/rofi) → [wofi](https://cloudninja.pw/docs/wofi.html)
 
 ## See Also
 
