@@ -21,7 +21,7 @@ apt install sway
 
 [Quick guide](https://nationpigeon.com/compiling-sway-on-fedora-29/) to building sway on Fedora 29. 
 
-Various COPRs are available, e.g. https://copr.fedorainfracloud.org/coprs/gumieri/sway/
+Various COPRs are available, e.g. https://copr.fedorainfracloud.org/coprs/mhonek/sway/
 
 ## Arch
 
