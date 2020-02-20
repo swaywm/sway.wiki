@@ -95,7 +95,7 @@ You can then change to use the multi-user target:
 systemctl set-default multi-user.target
 ````
 
-By changing to the multi-user.target, you will be prompted to log in at a tty. After logging in you can run `sway` to start up your new window manager. If you would like to have sway start automatically on a specific tty, you can configure your `.bashrc` file to do so:
+By changing to the multi-user.target, you will be prompted to log in at a tty. After logging in you can run `sway` to start up your new window manager. If you would like to have sway start automatically on a specific tty, you can configure your `.bash_profile` file to do so:
 
 ````
 if [[ -z $DISPLAY ]] && [[ $(tty) = /dev/tty1 ]]; then
