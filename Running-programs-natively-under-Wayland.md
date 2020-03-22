@@ -8,6 +8,8 @@ Wayland will be selected by default. Do **not** set `GDK_BACKEND`, it will break
 
 Experimental Wayland support in Firefox can be enabled with `MOZ_ENABLE_WAYLAND=1`.
 
+Wayland support in LibreOffice can be enabled with `SAL_USE_VCLPLUGIN=gtk3`.
+
 ## Qt5
 
 Wayland is used by default if `XDG_SESSION_TYPE=wayland` is set (ie. if you use a display manager). If not:
