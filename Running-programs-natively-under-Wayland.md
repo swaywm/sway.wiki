@@ -47,6 +47,12 @@ You could set them to `wayland_shm` instead, if you want to use software renderi
 SDL_VIDEODRIVER=wayland
 ```
 
+## Flatpak
+
+```shell
+flatpak run --socket=wayland
+```
+
 ## GLFW
 
 Wayland needs to be selected at compile-time. Arch users can install `glfw-wayland`.
