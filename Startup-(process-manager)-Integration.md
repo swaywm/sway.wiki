@@ -98,3 +98,6 @@ dbus, gpg/ssh agent, redshift, or similar.
 
 Additionally, applications can be started at the beginning of the session
 using [dex](https://github.com/jceb/dex).
+
+Once you have configured the jobs you want to run, startup can be invoked as
+`startup --user` (e.g. from your shell startup config, as you would have invoked sway).
