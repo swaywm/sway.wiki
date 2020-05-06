@@ -215,6 +215,8 @@ For the full list of options, see `man 5 sway-bar`.
 
 X11 tools like `scrot` are not supported. Try [grim](https://github.com/emersion/grim).
 
+[Grimshot](https://github.com/swaywm/sway/tree/master/contrib) provides a simpler interface if you're looking for something more high level (and relies on grim and slurp internally).
+
 ## Creating screencasts
 
 Try [wf-recorder](https://github.com/ammen99/wf-recorder) for screen recording of wlroots-based compositors like swaywm. If you use OBS Studio, [wlrobs](https://hg.sr.ht/~scoopta/wlrobs) is a plugin for wlroots-based compositors.
