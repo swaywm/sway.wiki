@@ -223,7 +223,7 @@ Try [wf-recorder](https://github.com/ammen99/wf-recorder) for screen recording o
 
 ## Program launchers
 
-Try [wofi](https://hg.sr.ht/~scoopta/wofi) for a rofi-like experience.
+Try [wofi](https://hg.sr.ht/~scoopta/wofi) for a rofi-like experience or [bemenu](https://github.com/Cloudef/bemenu) as a dmenu replacement.
 
 ## Screen zooming feature
 
