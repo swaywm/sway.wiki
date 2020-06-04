@@ -37,7 +37,6 @@ You can build and run sway directly without installing it. A subproject allows t
 # Clone repositories
 git clone git@github.com:swaywm/sway.git
 cd sway
-mkdir subprojects
 git clone git@github.com:swaywm/wlroots.git subprojects/wlroots
 
 # Build sway and wlroots
