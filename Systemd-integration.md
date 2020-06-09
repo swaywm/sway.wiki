@@ -127,19 +127,3 @@ ExecStart=/usr/bin/swayidle -w \
 [Install]
 WantedBy=sway-session.target
 ```
-
-### mako
-
-```ini
-[Unit]
-Description=A lightweight Wayland notification daemon
-Documentation=man:mako(1)
-PartOf=graphical-session.target
-
-[Service]
-Type=simple
-ExecStart=/usr/bin/mako
-
-[Install]
-WantedBy=sway-session.target
-```
