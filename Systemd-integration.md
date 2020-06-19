@@ -133,9 +133,9 @@ WantedBy=sway-session.target
 
 **Anti use-case:** You don't find a good enough reason to abide by `environment.d`'s way.
 
-Handily enough, the `environment.d`'s generator returns plain `KEY=VALUE` pairs, which we can eval-export line by line. You can put something around those lines in you sway startup wrapper script.
+Handily enough, the `environment.d`'s generator returns plain `KEY=VALUE` pairs, which we can eval-export line by line. You can put something around those lines in your sway startup wrapper script.
 
-_sure enough, when attempting to start sway via `systemd`, you might use a systemd-recommended method to set this environment._
+_Sure enough: when attempting to start sway via `systemd`, you might use a systemd-recommended method to set this environment, instead._
 
 ```
 #!/bin/bash
