@@ -1,4 +1,5 @@
-**Note**: these instructions are community-maintained and are not supported by sway.
+**Note**: these instructions are community-maintained and are not supported by sway. 
+Also take a look a this thread before posting issues regarding systemd integration: [#5160](https://github.com/swaywm/sway/issues/5160)
 
 ## Managing user applications with systemd
 
