@@ -109,6 +109,25 @@ Enable and start the service with `systemctl --user enable --now waybar`.
 
 If you want Waybar to start for any graphical session, you could replace the `WantedBy=` directive with `WantedBy=graphical-session.target` before enabling it (although it might not make sense to use Waybar with gnome or i3).
 
+### swayidle
+
+```ini
+[Unit]
+Description=Idle manager for Wayland
+Documentation=man:swayidle(1)
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/swayidle -w \
+            timeout 300 'swaylock -f -c 000000' \
+            timeout 600 'swaymsg "output * dpms off"' \
+                resume 'swaymsg "output * dpms on"' \
+            before-sleep 'swaylock -f -c 000000'
+
+[Install]
+WantedBy=sway-session.target
+```
 ## Loading environment variables from [`environment.d`](https://www.freedesktop.org/software/systemd/man/environment.d.html)
 
 **Use case:** You want to abide by upcoming `environment.d` way of managing your environment variables
