@@ -146,3 +146,7 @@ while read -r l; do
 done < <(/usr/lib/systemd/user-environment-generators/30-systemd-environment-d-generator)
 ...
 ```
+
+## Limitations
+
+See [#5160](https://github.com/swaywm/sway/issues/5160).
