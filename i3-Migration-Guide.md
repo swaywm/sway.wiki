@@ -31,7 +31,7 @@ Sway does not support X logical font description (XLFD) configuration strings. I
  * xmodmap → [custom keymap file](https://github.com/swaywm/sway/issues/4250)
  * [xob](https://github.com/florentc/xob) → [wob](https://github.com/francma/wob)
  * [dmenu](https://tools.suckless.org/dmenu/) → [bemenu](https://github.com/Cloudef/bemenu), [wldash](https://github.com/kennylevinsen/wldash)
- * [rofi](https://github.com/davatorium/rofi) → [wofi](https://hg.sr.ht/~scoopta/wofi)
+ * [rofi](https://github.com/davatorium/rofi) → [wofi](https://hg.sr.ht/~scoopta/wofi), [rofi patch](https://github.com/davatorium/rofi/pull/1139)
  * ffmpeg x11grab (screen recorder) → [wf-recorder](https://github.com/ammen99/wf-recorder)
  * VNC → [wayvnc](https://github.com/any1/wayvnc)
  * [Redshift](https://github.com/jonls/redshift) → [gammastep](https://gitlab.com/chinstrap/gammastep)
