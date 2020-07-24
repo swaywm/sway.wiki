@@ -94,7 +94,7 @@ exec swaylock
 ```
 
 You may want to create additional job configurations for services such as
-dbus, gpg/ssh agent, redshift, or similar.
+dbus, gpg/ssh agent, redshift/gammastep, or similar.
 
 Additionally, applications can be started at the beginning of the session
 using [dex](https://github.com/jceb/dex).
