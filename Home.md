@@ -137,7 +137,7 @@ See `man 5 sway-input` for a summary of the available options.
 #### Keyboard layout
 
 ```
-input type:keyboard {           # or input <identifier> 
+input "type:keyboard" {           # or input <identifier> 
     xkb_layout us,de
     xkb_variant ,nodeadkeys
     xkb_options grp:alt_shift_toggle
@@ -155,7 +155,7 @@ See `man 7 xkeyboard-config` for options you can use with the `xkb_layout`, `xkb
 
 #### Load custom xkb keymap file (since [#3999](https://github.com/swaywm/sway/issues/3999))
 ```
-input type:keyboard {           # or input <identifier> 
+input "type:keyboard" {           # or input <identifier> 
     xkb_file ~/.config/xkb/custom
 }
 ```
@@ -163,7 +163,7 @@ input type:keyboard {           # or input <identifier>
 #### Keyboard repeat delay and rate
 
 ```
-input type:keyboard {           # or input <identifier> 
+input "type:keyboard" {           # or input <identifier> 
     repeat_delay 500
     repeat_rate 5
 }
