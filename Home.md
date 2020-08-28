@@ -120,7 +120,7 @@ For automatic display rotation via a built-in accelerometer, see [rot8](https://
 
 However, there is a fork of Redshift called [gammastep](https://gitlab.com/chinstrap/gammastep) which does have Wayland support.
 
-It has not yet been packaged for any major distribution, but there is an [AUR package](https://aur.archlinux.org/packages/gammastep) for Arch Linux.
+On Arch Linux, it is available as an [official package](https://www.archlinux.org/packages/community/x86_64/gammastep/).
 
 ### Input configuration
 
