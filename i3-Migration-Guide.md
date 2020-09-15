@@ -34,7 +34,7 @@ Sway does not support X logical font description (XLFD) configuration strings. I
  * [rofi](https://github.com/davatorium/rofi) → [wofi](https://hg.sr.ht/~scoopta/wofi), [rofi patch](https://github.com/davatorium/rofi/pull/1139)
  * ffmpeg x11grab (screen recorder) → [wf-recorder](https://github.com/ammen99/wf-recorder), [txproto](https://github.com/cyanreg/txproto)
  * VNC → [wayvnc](https://github.com/any1/wayvnc)
- * [Redshift](https://github.com/jonls/redshift) → [gammastep](https://gitlab.com/chinstrap/gammastep)
+ * [Redshift](https://github.com/jonls/redshift) → [gammastep](https://gitlab.com/chinstrap/gammastep), [wlsunset](https://git.sr.ht/~kennylevinsen/wlsunset)
  * xprop → [sway_getwindowinfo](https://github.com/ammgws/dotfiles/blob/master/fish/.config/fish/functions/sway_getwindowinfo.fish),a fish shell function)
 
 ## See Also
