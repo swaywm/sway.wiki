@@ -44,7 +44,7 @@ meson build/
 ninja -C build/
 
 # Start sway
-LD_LIBRARY_PATH=build/subprojects/wlroots build/sway/sway
+build/sway/sway
 ```
 
 To enable the address sanitizer (ASan) and the undefined behavior sanitizer (UBSan), add `-Db_sanitize=address,undefined` to the `meson` command.
