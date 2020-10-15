@@ -42,7 +42,7 @@ exec systemd-cat --identifier=sway sway
 ## Running sway itself as a --user service
 
 It is not recommended that you run `sway` as a systemd service.
-See #5160 for finer details on some discussion around this.
+See [#5160](https://github.com/swaywm/sway/issues/5160) for finer details on some discussion around this.
 
 Place the following unit file either at `~/.config/systemd/user/sway.service` or `/etc/systemd/user/sway.service`:
 
