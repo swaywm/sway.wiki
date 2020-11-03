@@ -499,3 +499,7 @@ exec hash dbus-update-activation-environment 2>/dev/null && \
 ```
 
 More details: https://github.com/swaywm/sway/issues/5732
+
+### Wayland won't let me run apps as root
+
+You probably shouldn't do this. If you really need to: `sudo --preserve-env=XDG_RUNTIME_DIR,WAYLAND_DISPLAY <app>` or simply `sudo -E <app>`.
