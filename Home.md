@@ -175,7 +175,7 @@ input "type:keyboard" {           # or input <identifier>
 
 See [#4250](https://github.com/swaywm/sway/issues/4250#issuecomment-711222006)
 
-If you just want to change just a couple of keymappings, you can create your own by overriding the keymappings of your usual layout.
+If you just want to change a couple of keymappings, you can create your own by overriding the keymappings of your usual layout.
 
 ```
 input type:keyboard {
