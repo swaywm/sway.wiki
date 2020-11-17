@@ -1,1 +1,0 @@
-If society collapses will there be no more daylight savings?
