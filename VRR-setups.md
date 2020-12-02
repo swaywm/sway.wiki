@@ -1,4 +1,4 @@
-This page collects test results for VRR setups seen in the wild.
+This page collects test results for Variable Refresh Rate (VRR) aka. adaptive sync setups seen in the wild.
 
 To add an entry:
 
