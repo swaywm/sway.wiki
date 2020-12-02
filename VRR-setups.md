@@ -7,4 +7,4 @@ To add an entry:
 
 | Screen | GPU | VRR range | Notes
 | ------ | --- | --------- | -----
-| BenQ EL2870U | RX680 | 40-60 Hz | No flickering
+| BenQ EL2870U | AMD RX680 | 40-60 Hz | No flickering
