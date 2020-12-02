@@ -3,9 +3,10 @@ This page collects test results for VRR setups seen in the wild.
 To add an entry:
 
 - Make sure VRR is enabled with `swaymsg -t get_outputs` (look for "Adaptive sync")
+- Play with your desktop for a while, try various apps (text editing, web browsing, video, games)
 - To get the VRR range, you can use: `cat /sys/class/drm/card0-DP-1/edid | edid-decode` (look for "Display Range Limits")
 
 | Screen | GPU | VRR range | Notes
 | ------ | --- | --------- | -----
 | BenQ EL2870U | AMD RX680 | 40-60 Hz | No flickering
-| AOC Q27G2U   | AMD Vega 64 | 48-144 Hz | Flickering on transitions between 48-75 Hz
+| AOC Q27G2U | AMD Vega 64 | 48-144 Hz | Flickering on transitions between 48-75 Hz
