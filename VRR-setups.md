@@ -12,3 +12,4 @@ To add an entry:
 | AOC Q27G2U | AMD Vega 64 | 48-144 Hz | Flickering on transitions between 48-75 Hz
 | Acer VG270U P | AMD RX480 | 40-144 Hz | No flickering
 | ASUS VP28U | AMD RX550 | 40-60 Hz | No flickering
+| Dell S3220DGF | AMD RX580 | 48-164 Hz | No flickering, but image darkens at higher refresh
