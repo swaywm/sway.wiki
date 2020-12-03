@@ -8,6 +8,6 @@ To add an entry:
 
 | Screen | GPU | VRR range | Notes
 | ------ | --- | --------- | -----
-| BenQ EL2870U | AMD RX680 | 40-60 Hz | No flickering
+| BenQ EL2870U | AMD RX580 | 40-60 Hz | No flickering
 | AOC Q27G2U | AMD Vega 64 | 48-144 Hz | Flickering on transitions between 48-75 Hz
 | Acer VG270U P | AMD RX480 | 40-144 Hz | No flickering
