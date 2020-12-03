@@ -27,6 +27,7 @@ exec_always {
     gsettings set $gnome-schema gtk-theme 'Your theme'
     gsettings set $gnome-schema icon-theme 'Your icon theme'
     gsettings set $gnome-schema cursor-theme 'Your cursor Theme'
+    gsettings set $gnome-schema font-name 'Your font name'
 }
 ```
 
@@ -52,7 +53,8 @@ Importing the gtk, icon, and cursor themes:
 exec_always import-gsettings \
     gtk-theme:gtk-theme-name \
     icon-theme:gtk-icon-theme-name \
-    cursor-theme:gtk-cursor-theme-name
+    cursor-theme:gtk-cursor-theme-name\
+    font-name:gtk-font-name
 ```
 
 ## XSettings
