@@ -15,3 +15,4 @@ To add an entry:
 | ASUS VP28U | AMD RX550 | 40-60 Hz | Flickering when only terminal open and typing intermittently
 | Dell S3220DGF | AMD RX580 | 48-164 Hz | No flickering, but image darkens at higher refresh
 | LG 34GN850-B | AMD RX 5700 XT | 48-160 Hz | No flickering
+| LG 34UC88 | AMD Vega 64 | 55-75 Hz | Flickering when typing or when moving the mouse 
