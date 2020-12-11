@@ -16,3 +16,4 @@ To add an entry:
 | Dell S3220DGF | AMD RX580 | 48-164 Hz | No flickering, but image darkens at higher refresh
 | LG 34GN850-B | AMD RX 5700 XT | 48-160 Hz | No flickering
 | LG 34UC88 | AMD Vega 64 | 55-75 Hz | Flickering when typing or when moving the mouse 
+| LG 35WN75C | AMD Vega 56 | 48-100 Hz | Noticeable brightness flicker especially with dark backgrounds when typing or moving the mouse
