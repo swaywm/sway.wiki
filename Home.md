@@ -258,7 +258,7 @@ For the full list of options, see `man 5 sway-bar`.
 
 X11 tools like `scrot` are not supported. Try [grim](https://github.com/emersion/grim).
 
-[Grimshot](https://github.com/swaywm/sway/tree/master/contrib) provides a simpler interface if you're looking for something more high level (and relies on grim and slurp internally).
+[Grimshot](https://github.com/swaywm/sway/tree/master/contrib) provides a simpler command line interface if you're looking for something more high level (and relies on grim and slurp internally). [shotman](https://gitlab.com/WhyNotHugo/shotman) is a simple, light, modern UI for screenshooting, and also relies on the former.
 
 ## Creating screencasts
 
