@@ -262,7 +262,7 @@ X11 tools like `scrot` are not supported. Try [grim](https://github.com/emersion
 
 [shotman](https://gitlab.com/WhyNotHugo/shotman) is a simple, light, modern UI for screenshooting, and also relies on the former.
 
-[swappy](https://github.com/jtheoof/swappy) is another tool (written in C, uses GTK and Pango) that pops up a GUI and allows basic operations on the screenshot such as adding text, arrows, circles, squares and choosing colors. Has a config file to customize the GUI. Can also work without `grimshot`.
+[swappy](https://github.com/jtheoof/swappy) is another tool (written in C, uses GTK and Pango) that pops up a GUI and allows basic operations on the screenshot such as adding text, arrows, circles, squares and choosing colors. Has a config file to customize the GUI. Can also work without `grim`.
 
 ## Creating screencasts
 
