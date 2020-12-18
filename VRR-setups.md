@@ -9,12 +9,12 @@ To add an entry:
 
 | Screen | GPU | VRR range | Notes
 | ------ | --- | --------- | -----
-| BenQ EL2870U | AMD RX580 | 40-60 Hz | No flickering
+| BenQ EL2870U | AMD RX 580 | 40-60 Hz | No flickering
 | AOC Q27G2U | AMD Vega 64 | 48-144 Hz | Flickering on transitions between 48-75 Hz
-| Acer VG270U P | AMD RX480 | 40-144 Hz | No flickering
-| ASUS VP28U | AMD RX550 | 40-60 Hz | Flickering when only terminal open and typing intermittently
-| Dell S3220DGF | AMD RX580 | 48-164 Hz | No flickering, but image darkens at higher refresh
+| Acer VG270U P | AMD RX 480 | 40-144 Hz | No flickering
+| ASUS VP28U | AMD RX 550 | 40-60 Hz | Flickering when only terminal open and typing intermittently
+| Dell S3220DGF | AMD RX 580 | 48-164 Hz | No flickering, but image darkens at higher refresh
 | LG 34GN850-B | AMD RX 5700 XT | 48-160 Hz | No flickering
 | LG 34UC88 | AMD Vega 64 | 55-75 Hz | Flickering when typing or when moving the mouse 
 | LG 35WN75C | AMD Vega 56 | 48-100 Hz | Noticeable brightness flicker especially with dark backgrounds when typing or moving the mouse
-| Acer XF270HU | AMD 5700XT | 40-144 Hz | 2560x1440, no flickering
+| Acer XF270HU | AMD RX 5700 XT | 40-144 Hz | 2560x1440, no flickering
