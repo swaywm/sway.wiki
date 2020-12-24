@@ -17,7 +17,7 @@ Sway does not support X logical font description (XLFD) configuration strings. I
  * dunst (notification daemon) → [mako](https://github.com/emersion/mako)
  * feh (wallpaper setting) → sway output configuration, see `man 5 sway-output`
  * scrot (screenshot) → [grim](https://github.com/emersion/grim) + [slurp](https://github.com/emersion/slurp) (or [grimshot](https://github.com/swaywm/sway/tree/master/contrib), which wraps around both).
- * picom / compton / xcompmgr (compositor) → nothing
+ * picom / compton / xcompmgr (compositor) → built in
  * unclutter (hiding cursor after some time) → `seat <name> hide_cursor <timeout>`
  * xbanish (hiding cursor on keypress) → `seat <name> hide_cursor when-typing enable`
  * xclip / xsel (clipboard copy/paste) → [wl-clipboard](https://github.com/bugaevc/wl-clipboard), [wl-clipboard-rs](https://github.com/YaLTeR/wl-clipboard-rs)
