@@ -14,6 +14,9 @@ echo 'deb [arch=amd64] https://apt.quantum2.xyz/sway-utils/ buster main' | sudo 
 sudo apt update
 sudo apt install sway
 ```
+
+Note that as these packages track master, they may be less stable than the latest official Sway release.
+
 ## Sway 1.4 installation from source
 proceed with the manual steps below for installing sway 1.4.
 
