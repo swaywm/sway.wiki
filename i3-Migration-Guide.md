@@ -36,6 +36,7 @@ Sway does not support X logical font description (XLFD) configuration strings. I
  * ffmpeg x11grab (screen recorder) → [wf-recorder](https://github.com/ammen99/wf-recorder), [txproto](https://github.com/cyanreg/txproto)
  * VNC → [wayvnc](https://github.com/any1/wayvnc)
  * [Redshift](https://github.com/jonls/redshift) → [gammastep](https://gitlab.com/chinstrap/gammastep), [wlsunset](https://git.sr.ht/~kennylevinsen/wlsunset)
+ * [kbdd](https://github.com/qnikst/kbdd) → [swaykbdd](https://github.com/artemsen/swaykbdd)
 
 ## See Also
 
