@@ -1,6 +1,6 @@
 # Get workspace dimensions
     
-    swaymsg -t get_outputs | jq -r '.[] | select(.focused) | (.current_mode.width | tostring) + "x" + (.current_mode.height | tostring)'
+    swaymsg -t get_outputs | jq -r '.. | select(.focused?) | .current_mode | "\(.width)x\(.height)"'
 
 # Start a program on a specific workspace
 
