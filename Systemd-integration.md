@@ -34,7 +34,7 @@ To walkthrough the stages of how this works:
 
 ## Sway logging and journalctl
 
-If you'd like sway's output to be handled by journald (like a systemd service), you can used `systemd-cat` for this:
+If you'd like sway's output to be handled by journald (like a systemd service), `systemd-cat` can be used for this:
 ```bash
 exec systemd-cat --identifier=sway sway
 ```
