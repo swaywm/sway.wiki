@@ -135,13 +135,11 @@ Fractional scaling is supported but is not recommended. Your display does not ha
 
 For automatic display rotation via a built-in accelerometer, see [rot8](https://github.com/efernau/rot8).
 
-#### Redshift
+#### Redshift equivalent
 
-[Redshift](http://jonls.dk/redshift/) adjusts the color temperature of your screen according to your surroundings. This may help your eyes hurt less if you are working in front of the screen at night. Redshift now supports Wayland and Sway by the `'wayland'` method, chosen automatically.
+[Redshift](http://jonls.dk/redshift/) adjusts the color temperature of your screen according to your surroundings. This may help your eyes hurt less if you are working in front of the screen at night. Unfortunately, Redshift does not support Wayland.
 
-It is available in officially packaged for [Debian](https://packages.debian.org/bullseye/redshift) ([Wiki](https://wiki.debian.org/Redshift) and [Arch Linux](https://www.archlinux.org/packages/community/x86_64/redshift/) ([Wiki](https://wiki.archlinux.org/index.php/Redshift)), and more.
-
-Alternatively, before Redshift supported Wayland, a fork called [gammastep](https://gitlab.com/chinstrap/gammastep) was created which includes Wayland support.
+However, there is a fork of Redshift called [gammastep](https://gitlab.com/chinstrap/gammastep) which does have Wayland support.
 
 On Arch Linux, it is available as an [official package](https://www.archlinux.org/packages/community/x86_64/gammastep/).
 
