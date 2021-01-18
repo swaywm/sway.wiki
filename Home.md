@@ -291,7 +291,10 @@ Try [wf-recorder](https://github.com/ammen99/wf-recorder) for screen recording o
 
 ## Program launchers
 
-Try [wofi](https://hg.sr.ht/~scoopta/wofi) for a rofi-like experience or [bemenu](https://github.com/Cloudef/bemenu) as a dmenu replacement.
+- [bemenu](https://github.com/Cloudef/bemenu) works as a dmenu replacement.
+- [sway-desktop-launcher](https://github.com/Biont/sway-launcher-desktop): TUI Application launcher with Desktop Entry support.
+- [wofi](https://hg.sr.ht/~scoopta/wofi) is a rofi-like launcher.
+- [yofi](https://github.com/l4l/yofi) is a minimalistic menu for wayland.
 
 ## Screen zooming feature
 
