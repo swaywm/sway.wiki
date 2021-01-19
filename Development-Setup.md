@@ -59,7 +59,7 @@ If you don't have Sway installed on your system or if you want to test swaybar/s
 export PATH=build/swaybar:build/swaymsg:build/swaynag:$PATH
 ```
 
-Alternatively, you can also add `swaybar_command`/`swaynag_command`/`swaybar_command` to your config with custom paths.
+Alternatively, you can also add `swaybar_command`/`swaynag_command`/`swaybar_command` to your config with custom executable paths.
 
 # System-wide installation
 
