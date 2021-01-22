@@ -1,4 +1,8 @@
-**Note**: these instructions are community-maintained and are not supported by sway.
+> # :warning: Unsupported instructions
+>
+> **Running Sway as a systemd service is not supported**, nor recommended, nor required for anything. It may break your setup if you're not familiar enough with systemd.
+>
+> This guide is community-maintained. Please don't open issues if it doesn't work.
 
 ## Managing user applications with systemd
 
