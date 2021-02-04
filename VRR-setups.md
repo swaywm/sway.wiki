@@ -20,3 +20,4 @@ To add an entry:
 | Acer XF270HU | AMD RX 5700 XT | 40-144 Hz | 2560x1440, no flickering
 | LG 27GL83A-B | AMD RX 480 | 48-144 Hz | Very occasional horizontal black bar while typing
 | LG 27GL83A-B | AMD RX 580 | 48-144 Hz | Very occasional horizontal black bar while typing
+| Dell S2721DGFA | AMD RX 6800 | 165 Hz | 2560x1440, no issues
