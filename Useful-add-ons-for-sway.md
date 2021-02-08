@@ -1,0 +1,153 @@
+# Useful add-ons for sway
+
+Here is a list of apps and scripts for [swaywm](https://github.com/swaywm/sway).
+
+Note that pretty much all GTK and KDE apps such as firefox, thunderbird, chromium, even emacs (with the gtk-emacs branch) can be run as native wayland under sway so they're not listed here.
+
+## Log-in managers
+
+* [greetd](https://git.sr.ht/~kennylevinsen/greetd/) - a minimal and flexible login manager daemon
+* [emptty](https://github.com/tvrzna/emptty/) - Dead simple CLI Display Manager on TTY
+* [Ly](https://github.com/nullgemm/ly) - a lightweight TUI (ncurses-like) display manager
+
+## Launchers
+
+Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org/xfce/xfce4-appfinder/start) and krunner work fine but the following were written with sway in mind:
+
+* [lavalauncher](https://git.sr.ht/~leon_plickat/lavalauncher) - simple launcher for Wayland
+* [sgtk-menu](https://github.com/nwg-piotr/sgtk-menu) - app launcher
+* [nwg-launchers](https://github.com/nwg-piotr/nwg-launchers) - app launcher
+* [Ulauncher](https://ulauncher.io/) - app launcher
+* [wldash](https://sr.ht/~kennylevinsen/wldash/) - A dashboard/launcher/control-panel thing for Wayland
+* [yofi](https://github.com/l4l/yofi) - minimalistic application launcher for wayland
+* [gmenu](https://gitlab.com/tslocum/gmenu) - Desktop application launcher
+
+## Menus
+* [wofi](https://hg.sr.ht/~scoopta/wofi) - A rofi inspired menu and launcher for wlroots compositors
+* [bemenu](https://github.com/Cloudef/bemenu) - dmenu replacement with Wayland support
+* [wlogout](https://github.com/ArtsyMacaw/wlogout) - A wayland based logout menu wlogout
+* [wayland fork of rofi](https://github.com/lbonn/rofi) - fork of Rofi with added support for Wayland
+* [dmenu-wl](https://github.com/nyyManni/dmenu-wayland) - an efficient dynamic menu for wayland (wlroots).
+
+## Display/outputs
+
+* [wlr-sunclock](https://github.com/sentriz/wlr-sunclock) - sunclock for the root window
+* [wob](https://github.com/francma/wob) - A lightweight overlay volume/backlight/progress/anything bar for Wayland.
+* [mywob](https://gitlab.com/wef/dotfiles/-/blob/master/bin/mywob) - autostarts wob(1)
+* [wdisplays](https://github.com/cyclopsian/wdisplays) - GUI display configurator for wlroots compositors [like arandr(1)]
+* [wlr-randr](https://github.com/emersion/wlr-randr) - manage outputs of a Wayland compositor.
+* [mako](https://github.com/emersion/mako) - A lightweight notification daemon for Wayland.
+* [kanshi](https://github.com/emersion/kanshi) - define output profiles that are automatically enabled and disabled on hotplug. eg, this can be used to turn a laptop's internal screen off when docked.
+* [autotiling](https://github.com/nwg-piotr/autotiling) - switch the layout splith/splitv depending on the currently focused window dimensions.
+* [persway](https://github.com/johnae/persway) - a simple sway ipc daemon
+### brightness
+* [brightnessctl](https://github.com/Hummer12007/brightnessctl/) - control device brightness
+* [light](https://github.com/haikarainen/light) - control backlights
+* [clight](https://github.com/FedeDP/Clight) - a C user daemon utility that aims to fully manage your display
+
+### workspaces
+* [workstyle](https://github.com/pierrechevalier83/workstyle) - dynamically rename your workspaces to indicate which programs are running in each one.
+* [wsdnames.py](https://github.com/nwg-piotr/swayinfo/blob/master/wsdnames.py) - automatically renames workspace title
+
+### screenshot
+* [grim](https://github.com/emersion/gr) - grab images from a Wayland compositor
+* [slurp](https://github.com/emersion/slurp) - select a region in a Wayland compositor
+* [swappy](https://github.com/jtheoof/swappy) - screen snapshot & editor
+* [swayshot](https://gitlab.com/radio_rogal/swayshot) - Print screen helper for sway adds keyboard shortcuts for screenshots
+* [shotman](https://gitlab.com/WhyNotHugo/shotman) - simple UI for handling screenshots.
+
+### gamma
+* [wl-gammactl](https://github.com/mischw/wl-gammactl) - Small GTK GUI application to set contrast, brightness and gamma
+* [gammastep](https://gitlab.com/chinstrap/gammastep) - Adjust the color temperature of your screen
+* [wlsunset](https://sr.ht/~kennylevinsen/wlsunset/) - Day/night gamma adjustments for Wayland
+
+### Wallpaper
+* [swaybg](https://github.com/swaywm/swaybg) - Wallpaper tool for Wayland compositors
+* [azote](https://github.com/nwg-piotr/azote) - Wallpaper and colour manager for Sway, i3 and some other WMs
+* [wallutils](https://github.com/xyproto/wallutils) - wallpaper manager
+
+## Bars
+* [i3status](https://bugz.fedoraproject.org/i3status) - Status bar generator for i3bar, dzen2, xmobar or similar programs
+* [i3blocks](https://github.com/vivien/i3blocks) - A feed generator for text based status bars (yes - it works fine with swaybar!
+* [waybar](https://github.com/Alexays/Waybar) - Highly customizable Wayland bar for Sway
+* [yambar](https://gitlab.com/dnkl/yambar) - is a lightweight and configurable status panel
+* [gopsuinfo](https://github.com/nwg-piotr/gopsuinfo) - prints system usage information in a single line, for use with text-based panels like Waybar or polybar
+* [i3status-rs](https://github.com/greshake/i3status-rust) - a feature-rich and resource-friendly replacement for i3status, written in pure Rust. It provides a way to display "blocks" of system information (time, battery status, volume, etc) on the i3 bar. It is also compatible with sway.
+
+
+## Keyboard/Input
+* [wev](https://git.sr.ht/~sircmpwn/wev) - event debugging similar to xev for X11
+* [wshowkeys](https://git.sr.ht/~sircmpwn/wshowkeys) - display keypresses
+* [ydotool](https://github.com/ReimuNotMoe/ydotool) - Generic command-line automation tool (no X!) [like xdotool(1)]
+* [clipman](https://github.com/yory8/clipman) - A basic clipboard manager for Wayland, with support for persisting copy buffers after an application exits.
+* [wl-clipboard](https://github.com/bugaevc/wl-clipboard) - Wayland clipboard utilities, wl-copy and wl-paste, to copy data between the clipboard and Unix pipes, sockets, files etc|
+* [wl-clipboard-history](https://github.com/janza/wl-clipboard-history) - Wayland clipboard history tracker
+* [swaykbdd](https://github.com/artemsen/swaykbdd) - per-window keyboard layout for Sway
+* [i3keys](https://github.com/RasmusLindroth/i3keys) - lists all the keys that are bound to some action in i3 or sway
+* [swaynagmode](https://github.com/b0o/swaynagmode) - programmatic control over swaynag, intended for use with keyboard bindings
+* [sway-alttab](https://github.com/reisub0/sway-alttab) - simple daemon that keeps track of your last focused window and switches to it on receiving a SIGUSR1. Automatically binds Alt-Tab to the same action.|
+* [wlrctl](https://git.sr.ht/~brocellous/wlrctl) - command line utility for miscellaneous wlroots Wayland extensions (similar to xdotool). WARNING: requires sway-1.6+
+## Locking
+* [swayidle](https://github.com/swaywm/swayidle) - An idle daemon for wayland compositors
+* [swaylock](https://github.com/swaywm/swaylock) - a screen locking utility for Wayland compositors
+* [Waylock](https://github.com/ifreund/waylock) - a simple screenlocker for wayland compositors.
+* [swaylock-effects](https://github.com/mortie/swaylock-effects) - a fork of swaylock which adds built-in screenshots and image manipulation effects like blurring
+* [mylock](https://gitlab.com/wef/dotfiles/-/blob/master/bin/mylock) - configure swaylock for various use-cases - safe, at-home, movie modes plus auto downloading of images
+
+## terminals
+* [Alacritty](https://github.com/alacritty/alacritty) - A fast, cross-platform, OpenGL terminal emulator
+* [foot](https://codeberg.org/dnkl/foot/) - A fast, lightweight and minimalistic Wayland terminal emulator
+* [gnome-terminal](https://help.gnome.org/users/gnome-terminal/stable/) - gnome's terminal
+* [kitty](https://sw.kovidgoyal.net/kitty/) - fast, featureful, GPU based terminal emulator
+* [Konsole](https://github.com/KDE/konsole) - KDE's Terminal Emulator
+* [sakura](https://launchpad.net/sakura) - Simple but powerful libvte based terminal emulator
+* [termite](https://github.com/thestinger/termite) - A keyboard-centric VTE-based terminal, aimed at use within a window manager with tiling and/or tabbing support.
+* [roxterm](https://github.com/realh/roxterm) - terminal emulator intended to provide similar features to gnome-terminal, based on the same VTE library
+## Remote/recording
+
+See also: [Screencast-Compatibility](https://github.com/emersion/xdg-desktop-portal-wlr/wiki/Screencast-Compatibility)
+
+* [wayvnc](https://bugz.fedoraproject.org/wayvnc) - VNC server for wlroots
+* [waypipe](https://gitlab.freedesktop.org/mstoeckl/waypipe) - waypipe is a proxy for Wayland[0] clients. This makes application forwarding similar to ssh -X [1] feasible.
+* [wf-recorder](https://github.com/ammen99/wf-recorder) - Screen recorder for wlroots-based compositors eg swaywm
+* [obs-studio](https://github.com/obsproject/obs-studio) - capturing, compositing, encoding, recording, and streaming video content, efficiently (see wlrobs)
+* [wlrobs](https://hg.sr.ht/~scoopta/wlrobs) - obs-studio plugin that allows you to screen capture on wlroots based wayland compositors
+* [obs-gnome-screencast](https://github.com/fzwoch/obs-gnome-screencast) - Small source plugin to use GNOME Screen Cast functionality as a source for OBS Studio
+* [green-recorder](https://github.com/dvershinin/green-recorder) - simple desktop recorder for Linux systems
+
+## Misc. Scripts ===== 
+
+* [sway-fit-floats](https://gitlab.com/wef/dotfiles/-/blob/master/bin/sway-fit-floats) - fits floating windows into workspace
+* [sway-focus](https://gitlab.com/wef/dotfiles/-/blob/master/bin/sway-focus) - focus an app by name (sway app_id or X11 class)
+* [sway-prep-xwayland]( https://gitlab.com/wef/dotfiles/-/blob/master/bin/sway-prep-xwayland) - prepare for Xwayland
+* [sway-prop](https://gitlab.com/wef/dotfiles/-/blob/master/bin/sway-prop) - show apps properties (similar to xprop)
+* [sway-run-or-raise](https://gitlab.com/wef/dotfiles/-/blob/master/bin/sway-run-or-raise) - focus an existing app or run it otherwise
+* [sway-select-window](https://gitlab.com/wef/dotfiles/-/blob/master/bin/sway-select-window) - use bemenu/rofi/wofi to go to a running app
+* [sway-start](https://gitlab.com/wef/dotfiles/-/blob/master/bin/sway-start) - startup sway from the console
+* [sway-track-firefox](https://gitlab.com/wef/dotfiles/-/blob/master/bin/sway-track-firefox) - watch firefox (and other apps) and bind Shift-Ins to paste PRIMARY selection
+* [sway-track-prev-focus](https://gitlab.com/wef/dotfiles/-/blob/master/bin/sway-track-prev-focus) - mark container with _prev for rapid switching between apps
+* [myautotype](https://gitlab.com/wef/dotfiles/-/blob/master/bin/myautotype) - Hot-keys using ydotool possibly looking up a key-value pair from ~/.config/myautotype
+* [nmcli-rofi](https://github.com/jvanbruegge/dotfiles/blob/master/sway/wifi/nmcli-rofi) - Wofi script to select wifi and VPNs with nmcli
+
+## Sources
+
+[[ https://reddit.com/swaywm ]]
+
+[[ https://arewewaylandyet.com/ ]]
+
+[[ https://github.com/swaywm/sway/wiki/i3-Migration-Guide ]]
+
+[[ https://github.com/ammgws/letssway ]]
+
+[[ https://wiki.archlinux.org/index.php/Sway ]]
+
+## Contributing
+If you have improvements, please post to [r/swaywm](https://reddit.com/swaywm) or create a Pull Request here,
+
+Criteria for inclusion (tentative):
+
+* it's on one of the source lists
+* it's mentioned on /r/swaywm
+* it's open source ie unencumbered by a restricted licence
+* it runs on linux
+* it adds something to the sway experience
