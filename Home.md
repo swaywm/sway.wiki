@@ -190,6 +190,8 @@ User-specific settings such as symbols will be loaded from their respective dire
 * Make caps lock work as control: `xkb_options ctrl:nocaps`
 * Swap left alt and super, *and* set caps lock to escape: `xkb_options altwin:swap_lalt_lwin,caps:escape`
 
+Note that to trigger several options, you need to list them separated with a comma, e.g. `xkb_options caps:escape,altwin:swap_lalt_lwin`; if you instead write several `xkb_options`-lines, only the last one will take effect.
+
 #### Load custom xkb keymap file (since [#3999](https://github.com/swaywm/sway/issues/3999))
 ```
 input "type:keyboard" {           # or input <identifier>
