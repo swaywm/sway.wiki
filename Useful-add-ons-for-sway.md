@@ -29,6 +29,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [wayland fork of rofi](https://github.com/lbonn/rofi) - fork of Rofi with added support for Wayland
 * [dmenu-wl](https://github.com/nyyManni/dmenu-wayland) - an efficient dynamic menu for wayland (wlroots).
 * [sway-launcher-desktop](https://github.com/Biont/sway-launcher-desktop) - a TUI-based launcher menu made with bash and the amazing fzf
+* [fuzzel](https://codeberg.org/dnkl/fuzzel) - application launcher, similar to rofi's drun mode
 
 ## Display/outputs
 
@@ -37,14 +38,20 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [mywob](https://gitlab.com/wef/dotfiles/-/blob/master/bin/mywob) - autostarts wob(1)
 * [wdisplays](https://github.com/cyclopsian/wdisplays) - GUI display configurator for wlroots compositors [like arandr(1)]
 * [wlr-randr](https://github.com/emersion/wlr-randr) - manage outputs of a Wayland compositor.
-* [mako](https://github.com/emersion/mako) - A lightweight notification daemon for Wayland.
 * [kanshi](https://github.com/emersion/kanshi) - define output profiles that are automatically enabled and disabled on hotplug. eg, this can be used to turn a laptop's internal screen off when docked.
 * [autotiling](https://github.com/nwg-piotr/autotiling) - switch the layout splith/splitv depending on the currently focused window dimensions.
 * [persway](https://github.com/johnae/persway) - a simple sway ipc daemon
+
 ### brightness
 * [brightnessctl](https://github.com/Hummer12007/brightnessctl/) - control device brightness
 * [light](https://github.com/haikarainen/light) - control backlights
 * [clight](https://github.com/FedeDP/Clight) - a C user daemon utility that aims to fully manage your display
+* [wluma](https://github.com/maximbaz/wluma) - automatically adjusts screen brightness based on the screen contents and amount of ambient light around you
+* [wluma-als-emulator](https://github.com/cyrinux/wluma-als-emulator) - a fake ambient light sensor for those who don\u2019t get one built into in their laptop
+
+### Notification
+* [mako](https://github.com/emersion/mako) - A lightweight notification daemon for Wayland.
+* [fnott](https://codeberg.org/dnkl/fnott) - Keyboard driven and lightweight Wayland notification daemon
 
 ### workspaces
 * [workstyle](https://github.com/pierrechevalier83/workstyle) - dynamically rename your workspaces to indicate which programs are running in each one.
@@ -63,9 +70,10 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [wlsunset](https://sr.ht/~kennylevinsen/wlsunset/) - Day/night gamma adjustments for Wayland
 
 ### Wallpaper
-* [swaybg](https://github.com/swaywm/swaybg) - Wallpaper tool for Wayland compositors
+* [swaybg](https://github.com/swaywm/swaybg) - Wallpaper tool
 * [azote](https://github.com/nwg-piotr/azote) - Wallpaper and colour manager for Sway, i3 and some other WMs
 * [wallutils](https://github.com/xyproto/wallutils) - wallpaper manager
+* [glpaper](https://hg.sr.ht/~scoopta/glpaper) - wallpaper program that allows you to render glsl shaders as your wallpaper
 * [mpvpaper](https://github.com/GhostNaN/mpvpaper) - play movies on the wallpaper/root
 * [qt-video-wlr](https://github.com/xdavidwu/qt-video-wlr) - play movies
 
@@ -155,7 +163,7 @@ See also: [Screencast-Compatibility](https://github.com/emersion/xdg-desktop-por
 [[ https://wiki.archlinux.org/index.php/Sway ]]
 
 ## Contributing
-If you have improvements, please post to [r/swaywm](https://reddit.com/swaywm) or create a Pull Request here,
+If you have improvements, please post to [r/swaywm](https://reddit.com/swaywm)
 
 Criteria for inclusion (tentative):
 
