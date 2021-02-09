@@ -90,7 +90,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [sway-alttab](https://github.com/reisub0/sway-alttab) - simple daemon that keeps track of your last focused window and switches to it on receiving a SIGUSR1. Automatically binds Alt-Tab to the same action.|
 * [wlrctl](https://git.sr.ht/~brocellous/wlrctl) - command line utility for miscellaneous wlroots Wayland extensions (similar to xdotool). WARNING: requires sway-1.6+
 * [kime](https://github.com/Riey/kime) - Korean IME
-* [wlanthy](https://github.com/st3r4g/wlanthy - Experimental, simple Wayland-native Japanese input method. Born as a modification of wlhangul.
+* [wlanthy](https://github.com/st3r4g/wlanthy) - Experimental, simple Wayland-native Japanese input method. Born as a modification of wlhangul.
 * [amthywl](https://github.com/tadeokondrak/anthywl) - Work-in-progress Japanese input method for sway
 * [wlhangul](https://github.com/emersion/wlhangul) - A Hangul input method for Wayland.
 
