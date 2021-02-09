@@ -28,6 +28,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [wlogout](https://github.com/ArtsyMacaw/wlogout) - A wayland based logout menu wlogout
 * [wayland fork of rofi](https://github.com/lbonn/rofi) - fork of Rofi with added support for Wayland
 * [dmenu-wl](https://github.com/nyyManni/dmenu-wayland) - an efficient dynamic menu for wayland (wlroots).
+* [sway-launcher-desktop](https://github.com/Biont/sway-launcher-desktop) - a TUI-based launcher menu made with bash and the amazing fzf
 
 ## Display/outputs
 
