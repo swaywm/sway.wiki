@@ -65,6 +65,8 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [swaybg](https://github.com/swaywm/swaybg) - Wallpaper tool for Wayland compositors
 * [azote](https://github.com/nwg-piotr/azote) - Wallpaper and colour manager for Sway, i3 and some other WMs
 * [wallutils](https://github.com/xyproto/wallutils) - wallpaper manager
+* [mpvpaper](https://github.com/GhostNaN/mpvpaper) - play movies on the wallpaper/root
+* [qt-video-wlr](https://github.com/xdavidwu/qt-video-wlr) - play movies
 
 ## Bars
 * [i3status](https://bugz.fedoraproject.org/i3status) - Status bar generator for i3bar, dzen2, xmobar or similar programs
@@ -87,6 +89,11 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [swaynagmode](https://github.com/b0o/swaynagmode) - programmatic control over swaynag, intended for use with keyboard bindings
 * [sway-alttab](https://github.com/reisub0/sway-alttab) - simple daemon that keeps track of your last focused window and switches to it on receiving a SIGUSR1. Automatically binds Alt-Tab to the same action.|
 * [wlrctl](https://git.sr.ht/~brocellous/wlrctl) - command line utility for miscellaneous wlroots Wayland extensions (similar to xdotool). WARNING: requires sway-1.6+
+* [kime](https://github.com/Riey/kime) - Korean IME
+* [wlanthy](https://github.com/st3r4g/wlanthy - Experimental, simple Wayland-native Japanese input method. Born as a modification of wlhangul.
+* [amthywl](https://github.com/tadeokondrak/anthywl) - Work-in-progress Japanese input method for sway
+* [wlhangul](https://github.com/emersion/wlhangul) - A Hangul input method for Wayland.
+
 ## Locking
 * [swayidle](https://github.com/swaywm/swayidle) - An idle daemon for wayland compositors
 * [swaylock](https://github.com/swaywm/swaylock) - a screen locking utility for Wayland compositors
@@ -103,11 +110,13 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [sakura](https://launchpad.net/sakura) - Simple but powerful libvte based terminal emulator
 * [termite](https://github.com/thestinger/termite) - A keyboard-centric VTE-based terminal, aimed at use within a window manager with tiling and/or tabbing support.
 * [roxterm](https://github.com/realh/roxterm) - terminal emulator intended to provide similar features to gnome-terminal, based on the same VTE library
+
 ## Remote/recording
 
 See also: [Screencast-Compatibility](https://github.com/emersion/xdg-desktop-portal-wlr/wiki/Screencast-Compatibility)
 
 * [wayvnc](https://bugz.fedoraproject.org/wayvnc) - VNC server for wlroots
+* [wlvncc](https://github.com/any1/wlvncc) - Wayland VNC Client (WIP)
 * [waypipe](https://gitlab.freedesktop.org/mstoeckl/waypipe) - waypipe is a proxy for Wayland[0] clients. This makes application forwarding similar to ssh -X [1] feasible.
 * [wf-recorder](https://github.com/ammen99/wf-recorder) - Screen recorder for wlroots-based compositors eg swaywm
 * [obs-studio](https://github.com/obsproject/obs-studio) - capturing, compositing, encoding, recording, and streaming video content, efficiently (see wlrobs)
