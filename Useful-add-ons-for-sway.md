@@ -95,7 +95,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [wlanthy](https://github.com/st3r4g/wlanthy) - [WIP] simple Wayland-native Japanese input method. Born as a modification of wlhangul.
 * [amthywl](https://github.com/tadeokondrak/anthywl) - [WIP] Japanese input method for sway
 * [wlhangul](https://github.com/emersion/wlhangul) - [WIP] A Hangul input method for Wayland.
-* [wlpinyin] (https://github.com/xhebox/wlpinyin) - [WIP] experimental minimal wayland IME for Chinese
+* [wlpinyin](https://github.com/xhebox/wlpinyin) - [WIP] experimental minimal wayland IME for Chinese
 
 ## Locking
 * [swayidle](https://github.com/swaywm/swayidle) - An idle daemon for wayland compositors
