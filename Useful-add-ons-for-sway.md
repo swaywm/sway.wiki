@@ -124,7 +124,7 @@ See also: [Screencast-Compatibility](https://github.com/emersion/xdg-desktop-por
 * [obs-gnome-screencast](https://github.com/fzwoch/obs-gnome-screencast) - Small source plugin to use GNOME Screen Cast functionality as a source for OBS Studio
 * [green-recorder](https://github.com/dvershinin/green-recorder) - simple desktop recorder for Linux systems
 
-## Misc. Scripts ===== 
+## Misc. Scripts
 
 * [sway-fit-floats](https://gitlab.com/wef/dotfiles/-/blob/master/bin/sway-fit-floats) - fits floating windows into workspace
 * [sway-focus](https://gitlab.com/wef/dotfiles/-/blob/master/bin/sway-focus) - focus an app by name (sway app_id or X11 class)
