@@ -1,5 +1,3 @@
-# Useful add-ons for sway
-
 Here is a list of apps and scripts for [swaywm](https://github.com/swaywm/sway).
 
 Note that pretty much all GTK and KDE apps such as firefox, thunderbird, chromium, even emacs (with the gtk-emacs branch) can be run as native wayland under sway so they're not listed here.
