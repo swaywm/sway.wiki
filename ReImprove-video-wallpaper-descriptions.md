@@ -74,8 +74,8 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [azote](https://github.com/nwg-piotr/azote) - Wallpaper and colour manager for Sway, i3 and some other WMs
 * [wallutils](https://github.com/xyproto/wallutils) - wallpaper manager
 * [glpaper](https://hg.sr.ht/~scoopta/glpaper) - wallpaper program that allows you to render glsl shaders as your wallpaper
-* [mpvpaper](https://github.com/GhostNaN/mpvpaper) - allows you to play videos with mpv as your wallpaper
-* [qt-video-wlr](https://github.com/xdavidwu/qt-video-wlr) - play movies
+* [mpvpaper](https://github.com/GhostNaN/mpvpaper) - wallpaper program that allows you to play videos with mpv as your wallpaper
+* [qt-video-wlr](https://github.com/xdavidwu/qt-video-wlr) - QT5 video player
 
 ## Bars
 * [i3status](https://bugz.fedoraproject.org/i3status) - Status bar generator for i3bar, dzen2, xmobar or similar programs
