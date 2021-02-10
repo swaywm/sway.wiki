@@ -264,6 +264,8 @@ e.g. `output HDMI-A-1 bg ~/wallpaper.png stretch`
 
 See output configuration options in `man 5 sway-output`.
 
+Also, see [[ https://github.com/swaywm/sway/wiki/Useful-add-ons-for-sway ]] for more ideas.
+
 ### Swaybar configuration
 
 Swaybar supports most of the same features as i3bar, and is configured in the
@@ -287,9 +289,13 @@ X11 tools like `scrot` are not supported. Try [grim](https://github.com/emersion
 
 [swappy](https://github.com/jtheoof/swappy) is another tool (written in C, uses GTK and Pango) that pops up a GUI and allows basic operations on the screenshot such as adding text, arrows, circles, squares and choosing colors. Has a config file to customize the GUI. Can also work without `grim`.
 
+Also, see [[ https://github.com/swaywm/sway/wiki/Useful-add-ons-for-sway ]] for more ideas.
+
 ## Creating screencasts
 
 Try [wf-recorder](https://github.com/ammen99/wf-recorder) for screen recording of wlroots-based compositors like swaywm. If you use OBS Studio, [wlrobs](https://hg.sr.ht/~scoopta/wlrobs) is a plugin for wlroots-based compositors.
+
+Also, see [[ https://github.com/swaywm/sway/wiki/Useful-add-ons-for-sway ]] for more ideas.
 
 ## Program launchers
 
@@ -297,6 +303,8 @@ Try [wf-recorder](https://github.com/ammen99/wf-recorder) for screen recording o
 - [sway-desktop-launcher](https://github.com/Biont/sway-launcher-desktop): TUI Application launcher with Desktop Entry support.
 - [wofi](https://hg.sr.ht/~scoopta/wofi) is a rofi-like launcher.
 - [yofi](https://github.com/l4l/yofi) is a minimalistic menu for wayland.
+
+Also, see [[ https://github.com/swaywm/sway/wiki/Useful-add-ons-for-sway ]] for more ideas.
 
 ## Screen zooming feature
 
