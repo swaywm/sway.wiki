@@ -51,6 +51,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 ### Notification
 * [mako](https://github.com/emersion/mako) - A lightweight notification daemon for Wayland.
 * [fnott](https://codeberg.org/dnkl/fnott) - Keyboard driven and lightweight Wayland notification daemon
+* [dunst](https://github.com/dunst-project/dunst) - a highly configurable and lightweight notification daemon.
 
 ### workspaces
 * [workstyle](https://github.com/pierrechevalier83/workstyle) - dynamically rename your workspaces to indicate which programs are running in each one.
