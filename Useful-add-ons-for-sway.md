@@ -91,6 +91,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [wev](https://git.sr.ht/~sircmpwn/wev) - event debugging similar to xev for X11
 * [wshowkeys](https://git.sr.ht/~sircmpwn/wshowkeys) - display keypresses
 * [ydotool](https://github.com/ReimuNotMoe/ydotool) - Generic command-line automation tool (no X!) [like xdotool(1)]
+* [wtype](https://github.com/atx/wtype) - xdotool type for wayland
 * [clipman](https://github.com/yory8/clipman) - A basic clipboard manager for Wayland, with support for persisting copy buffers after an application exits.
 * [wl-clipboard](https://github.com/bugaevc/wl-clipboard) - Wayland clipboard utilities, wl-copy and wl-paste, to copy data between the clipboard and Unix pipes, sockets, files etc
 * [wl-clipboard-history](https://github.com/janza/wl-clipboard-history) - Wayland clipboard history tracker
