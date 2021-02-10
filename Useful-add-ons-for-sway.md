@@ -154,17 +154,14 @@ See also: [Screencast-Compatibility](https://github.com/emersion/xdg-desktop-por
 
 ## Sources
 
-[[ https://reddit.com/swaywm ]]
-
-[[ https://arewewaylandyet.com/ ]]
-
-[[ https://github.com/swaywm/sway/wiki/i3-Migration-Guide ]]
-
-[[ https://github.com/ammgws/letssway ]]
-
-[[ https://wiki.archlinux.org/index.php/Sway ]]
+* https://reddit.com/swaywm
+* https://arewewaylandyet.com/
+* https://github.com/swaywm/sway/wiki/i3-Migration-Guide
+* https://github.com/ammgws/letssway
+* https://wiki.archlinux.org/index.php/Sway
 
 ## Contributing
+
 If you have improvements, please post to [r/swaywm](https://reddit.com/swaywm)
 
 Criteria for inclusion (tentative):
