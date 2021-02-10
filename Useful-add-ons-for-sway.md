@@ -58,6 +58,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 
 ### screenshot
 * [grim](https://github.com/emersion/gr) - grab images from a Wayland compositor
+* [grimshot](https://github.com/swaywm/sway/tree/master/contrib) - script to grab screenshots
 * [slurp](https://github.com/emersion/slurp) - select a region in a Wayland compositor
 * [swappy](https://github.com/jtheoof/swappy) - screen snapshot & editor
 * [swayshot](https://gitlab.com/radio_rogal/swayshot) - Print screen helper for sway adds keyboard shortcuts for screenshots
@@ -73,8 +74,8 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [azote](https://github.com/nwg-piotr/azote) - Wallpaper and colour manager for Sway, i3 and some other WMs
 * [wallutils](https://github.com/xyproto/wallutils) - wallpaper manager
 * [glpaper](https://hg.sr.ht/~scoopta/glpaper) - wallpaper program that allows you to render glsl shaders as your wallpaper
-* [mpvpaper](https://github.com/GhostNaN/mpvpaper) - wallpaper program allows you to play videos with mpv as your wallpaper
-* [qt-video-wlr](https://github.com/xdavidwu/qt-video-wlr) - QT5 video player
+* [mpvpaper](https://github.com/GhostNaN/mpvpaper) - allows you to play videos with mpv as your wallpaper
+* [qt-video-wlr](https://github.com/xdavidwu/qt-video-wlr) - play movies
 
 ## Bars
 * [i3status](https://bugz.fedoraproject.org/i3status) - Status bar generator for i3bar, dzen2, xmobar or similar programs
