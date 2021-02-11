@@ -44,15 +44,6 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [autotiling](https://github.com/nwg-piotr/autotiling) - switch the layout splith/splitv depending on the currently focused window dimensions.
 * [persway](https://github.com/johnae/persway) - a simple sway ipc daemon
 
-### brightness
-* [brightnessctl](https://github.com/Hummer12007/brightnessctl/) - control device brightness
-* [light](https://github.com/haikarainen/light) - control backlights
-* [clight](https://github.com/FedeDP/Clight) - a C user daemon utility that aims to fully manage your display
-* [wluma](https://github.com/maximbaz/wluma) - automatically adjusts screen brightness based on the screen contents and amount of ambient light around you
-* [wluma-als-emulator](https://github.com/cyrinux/wluma-als-emulator) - a fake ambient light sensor for those who don\u2019t get one built into in their laptop
-* [brillo](https://github.com/CameronNemo/brillo) - controls the brightness of backlight and LED devices on Linux.
-* [wlr-brightness](https://github.com/mherzberg/wlr-brightness) - adjust the brightness of your screen
-
 ### Notification
 * [mako](https://github.com/emersion/mako) - A lightweight notification daemon for Wayland.
 * [fnott](https://codeberg.org/dnkl/fnott) - Keyboard driven and lightweight Wayland notification daemon
@@ -71,6 +62,15 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [swayshot](https://gitlab.com/radio_rogal/swayshot) - Print screen helper for sway adds keyboard shortcuts for screenshots
 * [shotman](https://gitlab.com/WhyNotHugo/shotman) - simple UI for handling screenshots.
 * [taiga](https://hg.sr.ht/~scoopta/taiga) - an animated screenshot program
+
+### brightness
+* [brightnessctl](https://github.com/Hummer12007/brightnessctl/) - control device brightness
+* [light](https://github.com/haikarainen/light) - control backlights
+* [clight](https://github.com/FedeDP/Clight) - a C user daemon utility that aims to fully manage your display
+* [wluma](https://github.com/maximbaz/wluma) - automatically adjusts screen brightness based on the screen contents and amount of ambient light around you
+* [wluma-als-emulator](https://github.com/cyrinux/wluma-als-emulator) - a fake ambient light sensor for those who don\u2019t get one built into in their laptop
+* [brillo](https://github.com/CameronNemo/brillo) - controls the brightness of backlight and LED devices on Linux.
+* [wlr-brightness](https://github.com/mherzberg/wlr-brightness) - adjust the brightness of your screen
 
 ### gamma
 * [wl-gammactl](https://github.com/mischw/wl-gammactl) - Small GTK GUI application to set contrast, brightness and gamma
