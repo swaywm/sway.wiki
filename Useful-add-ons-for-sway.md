@@ -175,7 +175,7 @@ See also: [Screencast-Compatibility](https://github.com/emersion/xdg-desktop-por
 
 ## Sources
 
-* https://reddit.com/swaywm
+* https://www.reddit.com/r/swaywm/
 * https://arewewaylandyet.com/
 * https://github.com/swaywm/sway/wiki/i3-Migration-Guide
 * https://github.com/ammgws/letssway
