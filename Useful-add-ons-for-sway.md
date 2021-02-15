@@ -184,7 +184,7 @@ See also: [Screencast-Compatibility](https://github.com/emersion/xdg-desktop-por
 
 ## Contributing
 
-If you have improvements, please post to [r/swaywm](https://reddit.com/swaywm)
+If you have improvements, please post to [r/swaywm](https://www.reddit.com/r/swaywm/)
 
 Criteria for inclusion (tentative):
 
