@@ -92,7 +92,7 @@ However, when reloading sway while using clamshell mode, the displays may reset 
 
 ```
 #!/usr/bin/bash
-if cat /proc/acpi/button/lid/LID/state | grep -q open; then
+if grep -q open /proc/acpi/button/lid/LID/state; then
     swaymsg output <LAPTOP> enable
 else
     swaymsg output <LAPTOP> disable
