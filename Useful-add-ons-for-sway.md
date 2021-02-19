@@ -100,6 +100,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 
 ### widgets
 * [wlclock](https://git.sr.ht/~leon_plickat/wlclock) - a digital analog clock for Wayland desktops.
+* [wlr-sunclock](https://github.com/sentriz/wlr-sunclock) - a desktop widget to show to the sun's shadows on earth.
 
 ## Keyboard/Input
 * [wev](https://git.sr.ht/~sircmpwn/wev) - event debugging similar to xev for X11
