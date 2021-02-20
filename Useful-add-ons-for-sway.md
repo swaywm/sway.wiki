@@ -34,7 +34,6 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 
 ## Display/outputs
 
-* [wlr-sunclock](https://github.com/sentriz/wlr-sunclock) - sunclock for the root window
 * [wob](https://github.com/francma/wob) - A lightweight overlay volume/backlight/progress/anything bar for Wayland.
 * [mywob](https://gitlab.com/wef/dotfiles/-/blob/master/bin/mywob) - autostarts wob(1)
 * [wdisplays](https://github.com/cyclopsian/wdisplays) - GUI display configurator for wlroots compositors [like arandr(1)]
