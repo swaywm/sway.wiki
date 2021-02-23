@@ -30,7 +30,7 @@ Type=Application
 StartupNotify=true
 ```
 
-Put the command above in `~/.local/bin/html-color-picker-for-sway` and add a shebang line as the first line: `#!/usr/bin/env bash`
+Put the command above in `~/.local/bin/html-color-picker-for-sway` and add a shebang line as the first line: `#!/bin/sh`
 
 
 
