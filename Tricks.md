@@ -21,10 +21,14 @@ Bind this to a key, select a point on the screen and get a HTML color code for t
 If you don't use a color picker frequently enough to reminder the keybinding, you can create a simple .desktop file for it in ~/.local/share/applications/ and then launch it searching for the name with a desktop file launcher like Rofi. Here's an example .desktop file:
 
 ```
+[Desktop Entry]
 Name=HTML Color Picker for Sway
 Comment=Copies HTML color code to clipboard
+Encoding=UTF-8
+Version=1.0
 Keywords=
-Exec=/home/yourusername/.local/bin/html-color-picker-for-sway
+Icon=
+Exec=$HOME/.local/bin/html-color-picker-for-sway
 Terminal=false
 Type=Application
 StartupNotify=true
