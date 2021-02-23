@@ -22,7 +22,7 @@ If you don't use a color picker frequently enough to reminder the keybinding, yo
 
 ```
 Name=HTML Color Picker for Sway
-Comment=Copies to Clipboard
+Comment=Copies HTML color code to clipboard
 Keywords=
 Exec=/home/yourusername/.local/bin/html-color-picker-for-sway
 Terminal=false
