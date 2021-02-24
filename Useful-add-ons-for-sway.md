@@ -142,7 +142,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [sakura](https://launchpad.net/sakura) - Simple but powerful libvte based terminal emulator
 * [termite](https://github.com/thestinger/termite) - A keyboard-centric VTE-based terminal, aimed at use within a window manager with tiling and/or tabbing support.
 * [roxterm](https://github.com/realh/roxterm) - terminal emulator intended to provide similar features to gnome-terminal, based on the same VTE library
-* [wezterm](https://werfurlong.org/wezterm) - GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and mplemented in Rust
+* [wezterm](https://werfurlong.org/wezterm) - GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust
 
 ## Remote/recording
 
