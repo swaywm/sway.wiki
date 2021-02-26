@@ -16,7 +16,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 
 * [lavalauncher](https://git.sr.ht/~leon_plickat/lavalauncher) - simple launcher for Wayland
 * [sgtk-menu](https://github.com/nwg-piotr/sgtk-menu) - app launcher
-* [nwg-launchers](https://github.com/nwg-piotr/nwg-launchers) - app launcher
+* [nwg-launchers](https://github.com/nwg-piotr/nwg-launchers) - a set of launchers: application grid, dynamic menu, button bar
 * [Ulauncher](https://ulauncher.io/) - app launcher
 * [wldash](https://sr.ht/~kennylevinsen/wldash/) - A dashboard/launcher/control-panel thing for Wayland
 * [yofi](https://github.com/l4l/yofi) - minimalistic application launcher for wayland
