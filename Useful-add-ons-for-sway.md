@@ -85,6 +85,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [mpvpaper](https://github.com/GhostNaN/mpvpaper) - wallpaper program that allows you to play videos with mpv as your wallpaper
 * [qt-video-wlr](https://github.com/xdavidwu/qt-video-wlr) - QT5 video player
 * [oguri](https://github.com/vilhalmer/oguri) - A very nice animated wallpaper daemon
+* [sunpaper](https://github.com/hexive/sunpaper) - a linux utility to change wallpaper based on local sunrise and sunset times.
 
 ## Bars/panels
 * [swaybar](https://github.com/swaywm/sway) - sway is an i3-compatible Wayland compositor.
