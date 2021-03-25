@@ -7,7 +7,8 @@ Note that pretty much all GTK and KDE apps such as firefox, thunderbird, chromiu
 ## Log-in managers
 
 * [greetd](https://git.sr.ht/~kennylevinsen/greetd/) - a minimal and flexible login manager daemon
-* [emptty](https://github.com/tvrzna/emptty/) - Dead simple CLI Display Manager on TTY
+* [gtkgreet](https://git.sr.ht/~kennylevinsen/gtkgreet) - a minimal gtk based login manager 
+* [emptty](https://github.com/tvrzna/emptty/) - dead simple CLI Display Manager on TTY
 * [Ly](https://github.com/nullgemm/ly) - a lightweight TUI (ncurses-like) display manager
 
 ## Launchers
