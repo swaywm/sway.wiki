@@ -56,7 +56,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [wsdnames.py](https://github.com/nwg-piotr/swayinfo/blob/master/wsdnames.py) - automatically renames workspace title
 
 ### screenshot
-* [grim](https://github.com/emersion/gr) - grab images from a Wayland compositor
+* [grim](https://github.com/emersion/grim) - grab images from a Wayland compositor
 * [grimshot](https://github.com/swaywm/sway/tree/master/contrib) - script to grab screenshots
 * [slurp](https://github.com/emersion/slurp) - select a region in a Wayland compositor
 * [swappy](https://github.com/jtheoof/swappy) - screen snapshot & editor
