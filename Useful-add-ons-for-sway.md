@@ -22,8 +22,9 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [wldash](https://sr.ht/~kennylevinsen/wldash/) - A dashboard/launcher/control-panel thing for Wayland
 * [yofi](https://github.com/l4l/yofi) - minimalistic application launcher for wayland
 * [gmenu](https://gitlab.com/tslocum/gmenu) - Desktop application launcher
-* [mauncher](https://github.com/mortie/mauncher) - Mauncher is a GTK-based alternative to dmenu for Wayland which supports display scaling.
+* [mauncher](https://github.com/mortie/mauncher) - Mauncher is a GTK-based alternative to dmenu for Wayland which supports display scaling
 * [fuzzel](https://codeberg.org/dnkl/fuzzel) - application launcher, similar to rofi's drun mode
+* [term-dmenu](https://github.com/Seirdy/term-dmenu) - Replace dmenu with a floating terminal and FZF
 
 ## Menus
 * [wofi](https://hg.sr.ht/~scoopta/wofi) - A rofi inspired menu and launcher for wlroots compositors
