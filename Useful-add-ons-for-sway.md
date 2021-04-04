@@ -98,8 +98,8 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [gopsuinfo](https://github.com/nwg-piotr/gopsuinfo) - prints system usage information as text for Waybar custom modules or icon/text for nwg-panel executors
 * [i3status-rs](https://github.com/greshake/i3status-rust) - a feature-rich and resource-friendly replacement for i3status, written in pure Rust. It provides a way to display "blocks" of system information (time, battery status, volume, etc) on the i3 bar. It is also compatible with sway.
 * [rootbar](https://hg.sr.ht/~scoopta/rootbar) - a bar for wlroots based wayland compositors such as sway and was designed to address the lack of good bars for wayland
-* [nwg-panel](https://github.com/nwg-piotr/nwg-panel) - GTK-based panel, including best features from Waybar and tint2
-* [ wapanel](https://github.com/Firstbober/wapanel) - Simple panel for Wayland with decent XFCE-like applets
+* [nwg-panel](https://github.com/nwg-piotr/nwg-panel) - GTK-based panel, inspired by Waybar and tint2
+* [wapanel](https://github.com/Firstbober/wapanel) - Simple panel for Wayland with decent XFCE-like applets
 * [luastatus](https://github.com/shdown/luastatus) - Universal status bar content generator
 
 ### widgets
