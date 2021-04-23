@@ -168,6 +168,7 @@ See also: [Screencast-Compatibility](https://github.com/emersion/xdg-desktop-por
 * [green-recorder](https://github.com/dvershinin/green-recorder) - simple desktop recorder for Linux systems
 * [txproto](https://github.com/cyanreg/txproto) - A fully scriptable and flexible multimedia streaming/handling program.
 * [wdomirror](https://github.com/progandy/wdomirror) - wdomirror utilizes the wlroots dmabuf export protocol to create a mirror of an outout with as little overhead as possible
+* [ssr-wlroots](https://github.com/foxcpp/ssr-wlroots) - A version of SimpleScreenRecorder with support for wlroots-based compositors (more specifically, those that support wlr-screencopy-v1 and xdg-output). Doesn't support recording area selection and has issues with multiple screens.
 
 ## Misc. Scripts
 
