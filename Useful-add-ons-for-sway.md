@@ -154,6 +154,10 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [termite](https://github.com/thestinger/termite) - A keyboard-centric VTE-based terminal, aimed at use within a window manager with tiling and/or tabbing support.
 * [roxterm](https://github.com/realh/roxterm) - terminal emulator intended to provide similar features to gnome-terminal, based on the same VTE library
 * [wezterm](https://wezfurlong.org/wezterm) - GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust
+* [Ate](https://github.com/andir/ate) - Awesome terminal emulator
+* [Germinal](https://github.com/Keruspe/Germinal) - Minimalist vte-based terminal emulator
+* [Havoc](https://github.com/ii8/havoc) - A minimal terminal emulator for Wayland
+* [wterm](https://github.com/majestrate/wterm) - An st fork for wayland
 
 ## Remote/recording
 
