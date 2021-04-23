@@ -52,6 +52,10 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [imv](https://github.com/eXeC64/imv) - imv is a command line image viewer intended for use with tiling window managers.
 * [mvi](https://github.com/occivink/mpv-image-viewer) - A command line image viewer utilizing mpv
 
+## Video Players
+
+* [mpv](https://github.com/mpv-player/mpv) - Command line video player
+
 ### Notification
 * [mako](https://github.com/emersion/mako) - A lightweight notification daemon for Wayland.
 * [fnott](https://codeberg.org/dnkl/fnott) - Keyboard driven and lightweight Wayland notification daemon
