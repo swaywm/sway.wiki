@@ -107,6 +107,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [nwg-panel](https://github.com/nwg-piotr/nwg-panel) - GTK-based panel, inspired by Waybar and tint2
 * [wapanel](https://github.com/Firstbober/wapanel) - Simple panel for Wayland with decent XFCE-like applets
 * [luastatus](https://github.com/shdown/luastatus) - Universal status bar content generator
+* [sfwbar](https://github.com/LBCrion/sfwbar) - Sway Floating Window Bar is a taskbar for Sway, focused on a stacking layout workflow
 
 ### widgets
 * [wlclock](https://git.sr.ht/~leon_plickat/wlclock) - a digital analog clock for Wayland desktops.
