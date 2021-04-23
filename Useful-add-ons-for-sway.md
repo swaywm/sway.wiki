@@ -184,6 +184,9 @@ See also: [Screencast-Compatibility](https://github.com/emersion/xdg-desktop-por
 
 ## Development
 * [gtk-layer-shell](https://github.com/wmww/gtk-layer-shell) - A library to write GTK applications that use Layer Shell.
+* [client toolkit](https://github.com/Smithay/client-toolkit) - A toolkit for writing Wayland clients in Rust
+* [swc](https://github.com/michaelforney/swc) - A library for making a simple Wayland compositor
+* [wlroots](https://github.com/swaywm/wlroots) - Pluggable, composable, unopinionated modules for building a Wayland compositor
 
 ## Sources
 
