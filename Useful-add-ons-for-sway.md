@@ -47,6 +47,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [kanshi](https://github.com/emersion/kanshi) - define output profiles that are automatically enabled and disabled on hotplug. eg, this can be used to turn a laptop's internal screen off when docked.
 * [autotiling](https://github.com/nwg-piotr/autotiling) - switch the layout splith/splitv depending on the currently focused window dimensions.
 * [persway](https://github.com/johnae/persway) - a simple sway ipc daemon
+* [fade](https://github.com/user18130814200115-2/swayscrips/tree/main/fade) - Have new windows fade in gradually. This script is alpha (get it;)) at best, you may encounter issues.
 
 ## Image viewers
 * [imv](https://github.com/eXeC64/imv) - imv is a command line image viewer intended for use with tiling window managers.
