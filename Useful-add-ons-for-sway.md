@@ -63,11 +63,11 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [dunst](https://github.com/dunst-project/dunst) - a highly configurable and lightweight notification daemon.
 * [wayherb](https://github.com/muevoid/Wayherb) - Wayland notifcation port of herbe - daemon-less notifications without D-Bus. Minimal and lightweight.
 
-## workspaces
+## Workspaces
 * [workstyle](https://github.com/pierrechevalier83/workstyle) - dynamically rename your workspaces to indicate which programs are running in each one.
 * [wsdnames.py](https://github.com/nwg-piotr/swayinfo/blob/master/wsdnames.py) - automatically renames workspace title
 
-## screenshot
+## Screenshot
 * [grim](https://github.com/emersion/grim) - grab images from a Wayland compositor
 * [grimshot](https://github.com/swaywm/sway/tree/master/contrib) - script to grab screenshots
 * [slurp](https://github.com/emersion/slurp) - select a region in a Wayland compositor
@@ -76,7 +76,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [shotman](https://gitlab.com/WhyNotHugo/shotman) - simple UI for handling screenshots.
 * [taiga](https://hg.sr.ht/~scoopta/taiga) - an animated screenshot program
 
-## brightness
+## Brightness
 * [brightnessctl](https://github.com/Hummer12007/brightnessctl/) - control device brightness
 * [light](https://github.com/haikarainen/light) - control backlights
 * [clight](https://github.com/FedeDP/Clight) - a C user daemon utility that aims to fully manage your display
@@ -85,7 +85,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [brillo](https://github.com/CameronNemo/brillo) - controls the brightness of backlight and LED devices on Linux.
 * [wlr-brightness](https://github.com/mherzberg/wlr-brightness) - adjust the brightness of your screen
 
-## gamma
+## Gamma
 * [wl-gammactl](https://github.com/mischw/wl-gammactl) - Small GTK GUI application to set contrast, brightness and gamma
 * [gammastep](https://gitlab.com/chinstrap/gammastep) - Adjust the color temperature of your screen
 * [wlsunset](https://sr.ht/~kennylevinsen/wlsunset/) - Day/night gamma adjustments for Wayland
@@ -114,7 +114,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [luastatus](https://github.com/shdown/luastatus) - Universal status bar content generator
 * [sfwbar](https://github.com/LBCrion/sfwbar) - Sway Floating Window Bar is a taskbar for Sway, focused on a stacking layout workflow
 
-## widgets
+## Widgets
 * [wlclock](https://git.sr.ht/~leon_plickat/wlclock) - a digital analog clock for Wayland desktops.
 * [wlr-sunclock](https://github.com/sentriz/wlr-sunclock) - a desktop widget to show to the sun's shadows on earth.
 
@@ -149,7 +149,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [swaylock-effects](https://github.com/mortie/swaylock-effects) - a fork of swaylock which adds built-in screenshots and image manipulation effects like blurring
 * [mylock](https://gitlab.com/wef/dotfiles/-/blob/master/bin/mylock) - configure swaylock for various use-cases - safe, at-home, movie modes plus auto downloading of images
 
-## terminals
+## Terminals
 * [Alacritty](https://github.com/alacritty/alacritty) - A fast, cross-platform, OpenGL terminal emulator
 * [foot](https://codeberg.org/dnkl/foot/) - A fast, lightweight and minimalistic Wayland terminal emulator
 * [gnome-terminal](https://help.gnome.org/users/gnome-terminal/stable/) - gnome's terminal
