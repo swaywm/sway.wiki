@@ -71,6 +71,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [grim](https://github.com/emersion/grim) - grab images from a Wayland compositor
 * [grimshot](https://github.com/swaywm/sway/tree/master/contrib) - script to grab screenshots
 * [slurp](https://github.com/emersion/slurp) - select a region in a Wayland compositor
+* [screenshot-bash](https://gitlab.com/Scrumplex/screenshot-bash) - screenshot - upload - copy-url pipeline
 * [swappy](https://github.com/jtheoof/swappy) - screen snapshot & editor
 * [swayshot](https://gitlab.com/radio_rogal/swayshot) - Print screen helper for sway adds keyboard shortcuts for screenshots
 * [shotman](https://gitlab.com/WhyNotHugo/shotman) - simple UI for handling screenshots.
