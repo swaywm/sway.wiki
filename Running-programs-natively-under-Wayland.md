@@ -50,7 +50,12 @@ SDL_VIDEODRIVER=wayland
 ## Flatpak
 
 ```shell
-flatpak run --socket=wayland
+flatpak [--user] run --socket=wayland
+```
+
+Or to make it the default socket:
+```shell
+flatpak [--user] override --socket=wayland
 ```
 
 ## GLFW
