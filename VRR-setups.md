@@ -23,3 +23,4 @@ To add an entry:
 | Dell S2721DGFA | AMD RX 6800 | 165 Hz | 2560x1440, no issues
 | Dell S2719DGF | AMD RX 5700XT | 40-144 Hz | 2560x1440, Flickering, especially noticeable when moving the mouse. Does not happen on a Windows boot
 | Acer XV273K | AMD RX 6700 XT | 48-120 Hz | No flickering
+| Samsung LC49RG94 | AMD RX 580 | 48-120 Hz | 5120x1440, Flickering when moving the mouse. |
