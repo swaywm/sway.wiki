@@ -20,6 +20,7 @@ To add an entry:
 | Acer XF270HU | AMD RX 5700 XT | 40-144 Hz | 2560x1440, no flickering
 | LG 27GL83A-B | AMD RX 480 | 48-144 Hz | Very occasional horizontal black bar while typing
 | LG 27GL83A-B | AMD RX 580 | 48-144 Hz | Very occasional horizontal black bar while typing
+| LG 27GN800-B | AMD Vega 56 | 48-144 Hz | Very occasional horizontal black bar
 | Dell S2721DGFA | AMD RX 6800 | 165 Hz | 2560x1440, no issues
 | Dell S2719DGF | AMD RX 5700XT | 40-144 Hz | 2560x1440, Flickering, especially noticeable when moving the mouse. Does not happen on a Windows boot
 | Acer XV273K | AMD RX 6700 XT | 48-120 Hz | No flickering
