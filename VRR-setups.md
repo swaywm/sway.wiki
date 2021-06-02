@@ -20,6 +20,7 @@ To add an entry:
 | Dell S3220DGF | AMD RX 580 | 48-164 Hz | No flickering, but image darkens at higher refresh
 | LG 27GL83A-B | AMD RX 480 | 48-144 Hz | Very occasional horizontal black bar while typing
 | LG 27GL83A-B | AMD RX 580 | 48-144 Hz | Very occasional horizontal black bar while typing
+| LG 27GN83A-B | AMD RX 5700XT | 48-144 Hz | No flickering
 | LG 27GN800-B | AMD Vega 56 | 48-144 Hz | Occasional horizontal black bar
 | LG 34GN850-B | AMD RX 5700 XT | 48-160 Hz | No flickering
 | LG 34UC88 | AMD Vega 64 | 55-75 Hz | Flickering when typing or when moving the mouse 
