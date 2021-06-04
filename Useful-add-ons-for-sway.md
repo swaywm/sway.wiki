@@ -65,6 +65,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 
 ## Workspaces
 * [workstyle](https://github.com/pierrechevalier83/workstyle) - dynamically rename your workspaces to indicate which programs are running in each one.
+* [sworkstyle](https://github.com/Lyr-7D1h/swayest_workstyle) - The main difference between this and workstyle is that this supports exact app names instead of only generic titles.
 * [wsdnames.py](https://github.com/nwg-piotr/swayinfo/blob/master/wsdnames.py) - automatically renames workspace title
 
 ## Screenshot
