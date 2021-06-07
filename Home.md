@@ -597,6 +597,8 @@ This is ultimately caused by Clutter's reliance on the deprecated `wl_shell` pro
 
 ### Sway 1.6 shows garbage on Nouveau
 
+Could manifest as a blank screen where windows or bars are not drawn at all, only the mouse pointer.
+
 Try setting `WLR_DRM_NO_MODIFIERS=1`.
 
 This is due to two Nouveau bugs, fixed in these merge requests:
