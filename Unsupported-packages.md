@@ -1,7 +1,7 @@
 **These guides are user-contributed and not supported by SirCmpwn.** Most distributions have a Sway package available in the official repositories. Here's some info for the ones that don't:
 If society collapses will there be no more daylight savings?
 
-## Debian / Ubuntu
+## Debian
 
 ### Manual installation
 
@@ -17,16 +17,6 @@ curl https://quantum2.xyz/apt.key | sudo apt-key add -
 echo 'deb [arch=amd64] https://apt.quantum2.xyz/sway-utils/ buster main' | sudo tee /etc/apt/sources.list.d/sway-utils.list
 sudo apt update
 sudo apt install sway
-```
-
-### Ubuntu Packages
-
-There is an [unsupported PPA `ppa:samoilov-lex/sway`](https://launchpad.net/~samoilov-lex/+archive/ubuntu/sway) that includes a `sway` package which is compatible with Ubuntu 19.04+. Run following commands (as root) in order to install Sway from the PPA:
-
-```
-add-apt-repository ppa:samoilov-lex/sway
-apt update
-apt install sway
 ```
 
 ## Fedora
