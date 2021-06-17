@@ -1,3 +1,7 @@
+> **Warning: running Sway as a `startup` service is not officially supported.**
+>
+> This guide is community-maintained. Please don't open issues if it doesn't work.
+
 Sway can be integrated with the event driven task and service manager,
 [startup](https://gitlab.com/chinstrap/startup).
 
