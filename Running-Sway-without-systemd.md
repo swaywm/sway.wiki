@@ -4,7 +4,7 @@ Sway makes use of systemd's logind to handle sessions and allows sway to run wit
 
 However, we understand that not everybody is using a systemd-based distro, so sway has alternate ways to handle this.
 
-Please note the non-logind way of using sway sees considerably less developer attention that using logind and you're more likely to run into issues. Please mention if you're not using logind in any support requests.
+Please note the non-logind way of using sway sees considerably less developer attention than using logind and you're more likely to run into issues. Please mention if you're not using logind in any support requests.
 
 # elogind
 
