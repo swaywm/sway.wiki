@@ -135,6 +135,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [sway-alttab](https://github.com/reisub0/sway-alttab) - simple daemon that keeps track of your last focused window and switches to it on receiving a SIGUSR1. Automatically binds Alt-Tab to the same action.
 * [wlrctl](https://git.sr.ht/~brocellous/wlrctl) - command line utility for miscellaneous wlroots Wayland extensions (similar to xdotool). WARNING: requires sway-1.6+
 * [waynergy](https://github.com/r-c-f/waynergy) - [WIP] implementation of a synergy client for wlroots compositors
+* [swayr](https://sr.ht/~tsdh/swayr/) - A urgent-first/LRU window and workspace switcher usable with launcher/menu programs such as wofi.
 
 ## Input Method Editors
 * [kime](https://github.com/Riey/kime) - [WIP] Korean IME
