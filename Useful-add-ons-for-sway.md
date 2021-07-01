@@ -166,12 +166,21 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [Havoc](https://github.com/ii8/havoc) - A minimal terminal emulator for Wayland
 * [wterm](https://github.com/majestrate/wterm) - An st fork for wayland
 
+## VNC/RDP/SPICE
+
+* [wayvnc](https://github.com/any1/wayvnc) - VNC server for wlroots
+* [wlvncc](https://github.com/any1/wlvncc) - Wayland VNC Client (WIP)
+* [connections](https://gitlab.gnome.org/GNOME/connections) - Wayland VNC/RDP client - not quite feature complete in released version 3.38 eg no full-screen, buggy config GUI. 3.40 may fix that when released.
+* [remotely](https://gitlab.gnome.org/World/Remotely) - wayland VNC client - abandoned by author in favour of connections.
+* [vncviewer](https://tigervnc.org) - VNC client - fast, full featured, stable - but uses XWayland.
+* [vinagre](https://wiki.gnome.org/Apps/Vinagre) - Wayland VNC/RDP client. VNC support is rather slow.
+* [remmina](https://remmina.org/) - Wayland VNC/RDP/SPICE client. VNC support is rather slow.
+* [krdc](https://apps.kde.org/krdc/) - Wayland VNC/RDP client. **AVOID** - does not support sway workspaces and took my session down!! Version 20.08.1
+
 ## Remote/recording
 
 See also: [Screencast-Compatibility](https://github.com/emersion/xdg-desktop-portal-wlr/wiki/Screencast-Compatibility)
 
-* [wayvnc](https://bugz.fedoraproject.org/wayvnc) - VNC server for wlroots
-* [wlvncc](https://github.com/any1/wlvncc) - Wayland VNC Client (WIP)
 * [waypipe](https://gitlab.freedesktop.org/mstoeckl/waypipe) - waypipe is a proxy for Wayland[0] clients. This makes application forwarding similar to ssh -X [1] feasible.
 * [wf-recorder](https://github.com/ammen99/wf-recorder) - Screen recorder for wlroots-based compositors eg swaywm
 * [obs-studio](https://github.com/obsproject/obs-studio) - capturing, compositing, encoding, recording, and streaming video content, efficiently (see wlrobs)
