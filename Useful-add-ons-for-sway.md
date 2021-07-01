@@ -176,7 +176,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [vinagre](https://wiki.gnome.org/Apps/Vinagre) - Wayland VNC/RDP client. VNC support is rather slow.
 * [remmina](https://remmina.org/) - Wayland VNC/RDP/SPICE client. VNC support is rather slow.
 * [krdc](https://apps.kde.org/krdc/) - Wayland VNC/RDP client. **AVOID** - does not support sway workspaces and took my session down!! Version 20.08.1
-* [freerdp](https://www.freerdp.com) - Wayland RDP client (wlfreerdp) which is pretty fast (but needs the -grab-keyboard option to work with sway. Also xfreerdp, a fast XWayland RDP client. Tested against xrdp X11 server. Is there a 'wayrdp' server out there?
+* [freerdp](https://www.freerdp.com) - Wayland RDP client (wlfreerdp) which is pretty fast (but needs the -grab-keyboard option to work with sway). Also xfreerdp, a fast XWayland RDP client. Tested against xrdp X11 server. Is there a 'wayrdp' server out there?
 
 ## Remote/recording
 
