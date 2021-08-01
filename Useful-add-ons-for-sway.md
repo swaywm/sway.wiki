@@ -17,6 +17,7 @@ Note that pretty much all GTK and KDE apps such as firefox, thunderbird, chromiu
 
 Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org/xfce/xfce4-appfinder/start) and krunner work fine but the following were written with sway in mind:
 
+* [kickoff](https://github.com/j0ru/kickoff) - application launcher with a focus on performance and low latency
 * [lavalauncher](https://git.sr.ht/~leon_plickat/lavalauncher) - simple launcher for Wayland
 * [sgtk-menu](https://github.com/nwg-piotr/sgtk-menu) - app launcher
 * [nwg-launchers](https://github.com/nwg-piotr/nwg-launchers) - a set of launchers: application grid, dynamic menu, button bar
