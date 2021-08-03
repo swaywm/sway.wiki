@@ -185,7 +185,7 @@ The space key should now behave as the Super/Windows/Mod4 key when held and comb
 **If your chording style does not agree with this method:**
 
 You may find that your typing style makes it hard to hit the "chord timing" needed to trigger the Mod4 key.
-There is an alternative plugin for interception-tools you can use which changes the behaviour of the tool. Feel free to play with the "delay" value in `/etc/interception/spacetomod4.yaml` to adjust it to your taste.
+There is an alternative plugin for interception-tools you can use which changes the behaviour of the tool. Feel free to play with the "TAP_MILLISEC" value in `/etc/interception/spacetomod4.yaml` to adjust it to your taste (increase it if you find you trigger the Mod key by accident as you type).
 
 Install this alternative plugin for interception tools:
 
