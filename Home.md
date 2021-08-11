@@ -585,7 +585,7 @@ exec hash dbus-update-activation-environment 2>/dev/null && \
      dbus-update-activation-environment --systemd DISPLAY WAYLAND_DISPLAY SWAYSOCK
 ```
 
-Alternatively, set `GTK_USE_PORTAL=1` in your environment.
+Alternatively, set `GTK_USE_PORTAL=0` in your environment.
 
 More details: https://github.com/swaywm/sway/issues/5732
 
