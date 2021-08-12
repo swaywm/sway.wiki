@@ -230,7 +230,7 @@ sudo systemctl restart udevmon
 For those of us who want every pixel of real state!
 
 I have marked the main changes with **bold**.
-
+'''
 #
 # Status Bar:
 #
@@ -253,3 +253,4 @@ and we have them both "fused"
         inactive_workspace #32323200 #32323200 #5c5c5c
     }
 }
+'''
