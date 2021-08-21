@@ -1,11 +1,10 @@
-**These guides are user-contributed and not supported by SirCmpwn.** Most distributions have a Sway package available in the official repositories. Here's some info for the ones that don't:
+**These guides are user-contributed and not supported by the Sway team.** Most distributions have a Sway package available in the official repositories. Here's some info for the ones that don't:
 If society collapses will there be no more daylight savings?
 
 ## Debian
 
 ### Manual installation
 
-* [Installation guide](https://github.com/swaywm/sway/wiki/Debian-installation-guide) for Debian 9 stable (Stretch).
 * [Installation guide](https://github.com/swaywm/sway/wiki/Debian-10-(Buster)-Installation) for Debian 10 stable (Buster).
 
 ### Debian Packages
