@@ -1,5 +1,4 @@
 **These guides are user-contributed and not supported by the Sway team.** Most distributions have a Sway package available in the official repositories. Here's some info for the ones that don't:
-If society collapses will there be no more daylight savings?
 
 ## Debian
 
