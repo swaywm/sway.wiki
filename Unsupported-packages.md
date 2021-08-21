@@ -12,9 +12,18 @@ If society collapses will there be no more daylight savings?
 
 There is a [Debian repository](https://apt.quantum2.xyz/sway-utils/) that includes a `sway` package which is compatible with Debian 10 (buster). Run following commands in order to install Sway from the repository:
 
-```
+```bash
 curl https://quantum2.xyz/apt.key | sudo apt-key add -
 echo 'deb [arch=amd64] https://apt.quantum2.xyz/sway-utils/ buster main' | sudo tee /etc/apt/sources.list.d/sway-utils.list
+sudo apt update
+sudo apt install sway
+```
+
+The same repository also provides latest nightly builds for Debian 11 (bullseye):
+
+```bash
+curl https://quantum2.xyz/apt.key | sudo apt-key add -
+echo 'deb [arch=amd64] https://apt.quantum2.xyz/sway-utils/ bullseye main' | sudo tee /etc/apt/sources.list.d/sway-utils.list
 sudo apt update
 sudo apt install sway
 ```
