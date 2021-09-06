@@ -31,7 +31,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [sirula](https://github.com/DorianRudolph/sirula) - Simple app launcher for Wayland written in Rust
 
 ## Menus
-* [wofi](https://hg.sr.ht/~scoopta/wofi) - A rofi inspired menu and launcher for wlroots compositors
+* [wofi](https://hg.sr.ht/~scoopta/wofi) - A rofi inspired menu and launcher for wlroots compositors (ABANDONED BY AUTHOR)
 * [bemenu](https://github.com/Cloudef/bemenu) - dmenu replacement with Wayland support
 * [wlogout](https://github.com/ArtsyMacaw/wlogout) - A wayland based logout menu wlogout
 * [wayland fork of rofi](https://github.com/lbonn/rofi) - fork of Rofi with added support for Wayland
