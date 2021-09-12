@@ -37,6 +37,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [wayland fork of rofi](https://github.com/lbonn/rofi) - fork of Rofi with added support for Wayland
 * [dmenu-wl](https://github.com/nyyManni/dmenu-wayland) - an efficient dynamic menu for wayland (wlroots).
 * [sway-launcher-desktop](https://github.com/Biont/sway-launcher-desktop) - a TUI-based launcher menu made with bash and the amazing fzf
+* [sway-menu](https://gitlab.com/wef/dotfiles/-/blob/master/bin/sway-menu) - menu generated from bindsym for learning sway keystrokes and remembering obscure ones
 
 ## Display/outputs
 
