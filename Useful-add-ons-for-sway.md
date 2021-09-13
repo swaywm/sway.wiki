@@ -64,6 +64,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [fnott](https://codeberg.org/dnkl/fnott) - Keyboard driven and lightweight Wayland notification daemon
 * [dunst](https://github.com/dunst-project/dunst) - a highly configurable and lightweight notification daemon.
 * [wayherb](https://github.com/muevoid/Wayherb) - Wayland notifcation port of herbe - daemon-less notifications without D-Bus. Minimal and lightweight.
+* [swaync](https://github.com/ErikReider/SwayNotificationCenter) - A simple notification daemon with a notification center built with GTK
 
 ## Workspaces
 * [workstyle](https://github.com/pierrechevalier83/workstyle) - dynamically rename your workspaces to indicate which programs are running in each one.
