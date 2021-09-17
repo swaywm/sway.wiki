@@ -13,7 +13,7 @@ sudo apt install sway
 
 * [Installation guide](https://github.com/swaywm/sway/wiki/Debian-10-(Buster)-Installation) for Debian 10 stable (Buster).
 
-### Debian Packages
+### Unofficial Nightly Packages
 
 There is a [Debian repository](https://apt.quantum2.xyz/sway-utils/) that includes a `sway` package which is compatible with Debian 10 (buster). This is built nightly from the latest sway and wlroots. Run following commands in order to install Sway from the repository:
 
