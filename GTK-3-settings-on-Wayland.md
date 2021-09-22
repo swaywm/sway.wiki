@@ -31,7 +31,7 @@ exec_always {
 }
 ```
 
-If you'd rather have those values picked from your settings.ini file, here is a small convenient script to just that:
+If you'd rather have those values picked from your settings.ini file, here is a small convenient script to do just that:
 
 ```bash
 #!/bin/sh
