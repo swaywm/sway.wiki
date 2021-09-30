@@ -46,6 +46,7 @@ You could set them to `wayland_shm` instead, if you want to use software renderi
 ```shell
 SDL_VIDEODRIVER=wayland
 ```
+NOTE: Steam, most games and other (older) binary applications might not work with `wayland` SDL video driver, due to old bundled SDL library. Unset or tweak for specific applications as needed.
 
 ## Flatpak
 
