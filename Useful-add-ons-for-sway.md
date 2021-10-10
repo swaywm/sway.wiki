@@ -189,6 +189,7 @@ See also: [Screencast-Compatibility](https://github.com/emersion/xdg-desktop-por
 
 * [waypipe](https://gitlab.freedesktop.org/mstoeckl/waypipe) - waypipe is a proxy for Wayland[0] clients. This makes application forwarding similar to ssh -X [1] feasible.
 * [wf-recorder](https://github.com/ammen99/wf-recorder) - Screen recorder for wlroots-based compositors eg swaywm
+* [cute-sway-recorder](https://github.com/it-is-wednesday/cute-sway-recorder) - Screen recorder for wlroots-based window managers, mainly Sway (a graphical Qt wrapper for wf-recorder)
 * [obs-studio](https://github.com/obsproject/obs-studio) - capturing, compositing, encoding, recording, and streaming video content, efficiently (see wlrobs)
 * [wlrobs](https://hg.sr.ht/~scoopta/wlrobs) - obs-studio plugin that allows you to screen capture on wlroots based wayland compositors
 * [obs-gnome-screencast](https://github.com/fzwoch/obs-gnome-screencast) - Small source plugin to use GNOME Screen Cast functionality as a source for OBS Studio
