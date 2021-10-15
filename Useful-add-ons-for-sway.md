@@ -135,6 +135,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [cliphist](https://github.com/sentriz/cliphist) - clipboard history “manager” for wayland (including images) - requires golang-1.16 to build
 * [wl-clipboard](https://github.com/bugaevc/wl-clipboard) - Wayland clipboard utilities, wl-copy and wl-paste, to copy data between the clipboard and Unix pipes, sockets, files etc
 * [wl-clipboard-history](https://github.com/janza/wl-clipboard-history) - Wayland clipboard history tracker
+* [clipmon](https://git.sr.ht/~whynothugo/clipmon) - preserves the clipboard and notifies when an application pastes (for security)
 * [swaykbdd](https://github.com/artemsen/swaykbdd) - per-window keyboard layout for Sway
 * [i3keys](https://github.com/RasmusLindroth/i3keys) - lists all the keys that are bound to some action in i3 or sway
 * [swaynagmode](https://github.com/b0o/swaynagmode) - programmatic control over swaynag, intended for use with keyboard bindings
