@@ -110,7 +110,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [sunpaper](https://github.com/hexive/sunpaper) - a linux utility to change wallpaper based on local sunrise and sunset times.
 
 ## Bars/panels
-* [swaybar](https://github.com/swaywm/sway) - sway is an i3-compatible Wayland compositor.
+* [swaybar](https://github.com/swaywm/sway) - default bar for sway
 * [i3status](https://bugz.fedoraproject.org/i3status) - Status bar generator for i3bar, dzen2, xmobar or similar programs
 * [i3blocks](https://github.com/vivien/i3blocks) - A feed generator for text based status bars (yes, it works fine with swaybar!)
 * [waybar](https://github.com/Alexays/Waybar) - Highly customizable Wayland bar for Sway
@@ -118,10 +118,16 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [gopsuinfo](https://github.com/nwg-piotr/gopsuinfo) - prints system usage information as text for Waybar custom modules or icon/text for nwg-panel executors
 * [i3status-rs](https://github.com/greshake/i3status-rust) - a feature-rich and resource-friendly replacement for i3status, written in pure Rust. It provides a way to display "blocks" of system information (time, battery status, volume, etc) on the i3 bar. It is also compatible with sway.
 * [rootbar](https://hg.sr.ht/~scoopta/rootbar) - a bar for wlroots based wayland compositors such as sway
-* [nwg-panel](https://github.com/nwg-piotr/nwg-panel) - GTK-based panel, inspired by Waybar and tint2
 * [wapanel](https://github.com/Firstbober/wapanel) - Simple panel for Wayland with decent XFCE-like applets
 * [luastatus](https://github.com/shdown/luastatus) - Universal status bar content generator
 * [sfwbar](https://github.com/LBCrion/sfwbar) - Sway Floating Window Bar is a taskbar for Sway, focused on a stacking layout workflow
+* [nwg-shell](https://github.com/nwg-piotr/nwg-shell) - a 'shell' for wl-roots including various other nwg-* components listed here
+* [nwg-panel](https://github.com/nwg-piotr/nwg-panel) - GTK-based panel, inspired by Waybar and tint2
+* [nwg-dock](https://github.com/nwg-piotr/nwg-dock) - Fully configurable dock featuring pinned buttons, task buttons, the workspace switcher and the launcher button.
+* [nwg-menu](https://github.com/nwg-piotr/nwg-menu) - Menu for nwg-shell
+* [nwg-drawer](https://github.com/nwg-piotr/nwg-drawer) - a launcher for nwg-shell
+* [nwg-bar](https://github.com/nwg-piotr/nwg-bar) - a bar for nwg-shell
+* [nwg-wrapper](https://github.com/nwg-piotr/nwg-wrapper) - display text or images on any layer (eg root)
 
 ## Widgets
 * [wlclock](https://git.sr.ht/~leon_plickat/wlclock) - a digital analog clock for Wayland desktops.
