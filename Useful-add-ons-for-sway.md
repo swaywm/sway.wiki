@@ -205,7 +205,8 @@ See also: [Screencast-Compatibility](https://github.com/emersion/xdg-desktop-por
 * [obs-gnome-screencast](https://github.com/fzwoch/obs-gnome-screencast) - Small source plugin to use GNOME Screen Cast functionality as a source for OBS Studio
 * [green-recorder](https://github.com/dvershinin/green-recorder) - simple desktop recorder for Linux systems
 * [txproto](https://github.com/cyanreg/txproto) - A fully scriptable and flexible multimedia streaming/handling program.
-* [wdomirror](https://github.com/progandy/wdomirror) - wdomirror utilizes the wlroots dmabuf export protocol to create a mirror of an outout with as little overhead as possible
+* [wdomirror](https://github.com/progandy/wdomirror) - Create a mirror of an output with as little overhead as possible, aspect ratio is not preserved
+* [wl-mirror](https://github.com/Ferdi265/wl-mirror) - a simple Wayland output mirror client with more useful features.
 * [ssr-wlroots](https://github.com/foxcpp/ssr-wlroots) - A version of SimpleScreenRecorder with support for wlroots-based compositors (more specifically, those that support wlr-screencopy-v1 and xdg-output). Doesn't support recording area selection and has issues with multiple screens.
 * [kooha](https://github.com/SeaDve/Kooha) - Capture your screen in a straightforward and painless way without distractions.
 
