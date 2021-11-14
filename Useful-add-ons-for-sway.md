@@ -110,7 +110,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 
 ## Bars/panels
 * [swaybar](https://github.com/swaywm/sway) - default bar for sway
-* [i3status](https://bugz.fedoraproject.org/i3status) - Status bar generator for i3bar, dzen2, xmobar or similar programs
+* [i3status](https://i3wm.org/i3status/) - Status bar generator for i3bar, dzen2, xmobar or similar programs
 * [i3blocks](https://github.com/vivien/i3blocks) - A feed generator for text based status bars (yes, it works fine with swaybar!)
 * [waybar](https://github.com/Alexays/Waybar) - Highly customizable Wayland bar for Sway
 * [yambar](https://gitlab.com/dnkl/yambar) - is a lightweight and configurable status panel
