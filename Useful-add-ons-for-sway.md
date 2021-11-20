@@ -31,7 +31,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [wlaunchpad](https://github.com/ftphikari/wlaunchpad) - Minimal mac-launchpad-alike for wlroots-based compositors
 
 ## Menus
-* [wofi](https://hg.sr.ht/~scoopta/wofi) - A rofi inspired menu and launcher for wlroots compositors (ABANDONED BY AUTHOR)
+* [wofi](https://hg.sr.ht/~scoopta/wofi) - A rofi inspired menu and launcher for wlroots compositors
 * [bemenu](https://github.com/Cloudef/bemenu) - dmenu replacement with Wayland support
 * [wlogout](https://github.com/ArtsyMacaw/wlogout) - A wayland based logout menu wlogout
 * [wayland fork of rofi](https://github.com/lbonn/rofi) - fork of Rofi with added support for Wayland
