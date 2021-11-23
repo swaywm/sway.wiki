@@ -1,3 +1,5 @@
+_**Use [`seatd`](https://github.com/kennylevinsen/seatd)?**_
+
 _Note: This page applies to Sway-1.0 with wlroots and does not apply to 0.15_
 
 Sway makes use of systemd's logind to handle sessions and allows sway to run without elevated privileges. This is the recommended way to use Sway.
