@@ -587,7 +587,18 @@ More details: https://github.com/swaywm/sway/issues/5732
 
 ### Wayland won't let me run apps as root
 
-You probably shouldn't do this. If you really need to: `sudo --preserve-env=XDG_RUNTIME_DIR,WAYLAND_DISPLAY <app>` or simply `sudo -E <app>`.
+Generally speaking, running graphical applications as root is discouraged. Modern Linux distributions usually ship with a configured Polkit system which allows applications to request permissions for specific administrative actions as needed. Arch Linux wiki about Polkit is a good source of information https://wiki.archlinux.org/title/Polkit.
+
+As a Sway user, all you probably need to do is run *any* one of the polkit auth agents. When a polkit auth agent is running you will get a prompt when an application supports Polkit and needs administrative permissions for some actions.
+
+Auth agent exact location (and whether they are installed) depend on your distribution. Two most common agents are:
+ * polkit-gnome-authentication-agent-1 (GTK/Gnome)
+ * polkit-kde-authentication-agent-1 (QT/KDE)
+
+They usually reside in `/usr/libexec` or `/usr/lib` directories. You will want to put for example following in your sway config:
+`exec "/usr/libexec/polkit-gnome-authentication-agent-1"`
+
+If the application does not support Polkit or you are running system without Polkit there is an additional fallback option if you really need to run a gui application as root: `sudo --preserve-env=XDG_RUNTIME_DIR,WAYLAND_DISPLAY <app>` or simply `sudo -E <app>`. This should be a last-resort option however.
 
 ### Clutter applications hang at startup
 
