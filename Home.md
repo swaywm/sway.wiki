@@ -354,6 +354,13 @@ Alternatively, you could omit the `ck-launch-session` part.
 
 xbacklight is, as the name would imply, a tool for X. Instead, you can use [brightnessctl](//github.com/Hummer12007/brightnessctl), [brillo](https://gitlab.com/cameronnemo/brillo), [light](//github.com/haikarainen/light) or just directly manipulate `/sys/class/backlight`.
 
+For instance:
+
+```
+bindsym --locked XF86MonBrightnessDown exec brightnessctl set 5%-
+bindsym --locked XF86MonBrightnessUp exec brightnessctl set 5%+
+```
+
 ### Which terminal emulator can I use?
 
 You can use either X- or Wayland-native terminal emulator with little difference in terms of functionality.
@@ -608,7 +615,7 @@ This is ultimately caused by Clutter's reliance on the deprecated `wl_shell` pro
 
 Could manifest as a blank screen where windows or bars are not drawn at all, only the mouse pointer.
 
-Could manifest an inactive display where the monitor recieves no input at all.
+Could manifest an inactive display where the monitor receives no input at all.
 
 Try setting `WLR_DRM_NO_MODIFIERS=1`.
 
@@ -616,3 +623,14 @@ This is due to two Nouveau bugs, fixed in these merge requests:
 
 - https://gitlab.freedesktop.org/mesa/mesa/-/merge_requests/8500
 - https://gitlab.freedesktop.org/mesa/mesa/-/merge_requests/3724
+
+### How can I setup keyboard volume keys?
+
+You'll need to bind these keys in your configuration file. For instance, if you're using PulseAudio:
+
+```
+bindsym --locked XF86AudioMute exec pactl set-sink-mute @DEFAULT_SINK@ toggle
+bindsym --locked XF86AudioLowerVolume exec pactl set-sink-volume @DEFAULT_SINK@ -5%
+bindsym --locked XF86AudioRaiseVolume exec pactl set-sink-volume @DEFAULT_SINK@ +5%
+bindsym --locked XF86AudioMicMute exec pactl set-source-mute @DEFAULT_SOURCE@ toggle
+```
