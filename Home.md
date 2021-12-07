@@ -12,7 +12,7 @@ This wiki is not maintained by the Sway developers, it's user-contributed.
 
 ### Nvidia users
 
-All proprietary graphics drivers are unsupported. This includes the Nvidia proprietary driver. The open source [Nouveau](https://nouveau.freedesktop.org/) driver is required instead. Tip: buy your hardware with open source support in mind.
+All proprietary graphics drivers are unsupported. This includes the Nvidia proprietary driver. The open source [Nouveau](https://nouveau.freedesktop.org/) driver is required instead. 
 
 ### Login managers
 
