@@ -168,7 +168,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 ## On-screen keyboards
 
 * [squeekboard](https://gitlab.gnome.org/World/Phosh/squeekboard) - Librem5 keyboard
-* [wvkbd](https://github.com/jjsullivan5196/wvkbd)
+* [wvkbd](https://github.com/jjsullivan5196/wvkbd) - On-screen keyboard for wlroots that sucks less
 
 ## Locking
 
