@@ -40,7 +40,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [sway-menu](https://gitlab.com/wef/dotfiles/-/blob/master/bin/sway-menu) - menu generated from bindsym for learning sway keystrokes and remembering obscure ones
 * [wlogoutbar](https://github.com/ftphikari/wlogoutbar) - Minimal logout menu for wlroots-based compositors
 * [sway-fzfify](https://github.com/ldelossa/sway-fzfify) - a series of scripts which FZFify your sway desktop.
-* [waylogout] (https://github.com/loserMcloser/waylogout) - a graphical logout/suspend/reboot/shutdown dialog inspired by oblogout and based on code from swaylock-effects.
+* [waylogout](https://github.com/loserMcloser/waylogout) - a graphical logout/suspend/reboot/shutdown dialog inspired by oblogout and based on code from swaylock-effects.
 
 ## Display/outputs
 
