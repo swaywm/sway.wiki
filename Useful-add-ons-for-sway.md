@@ -58,6 +58,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 ## Image viewers
 * [imv](https://github.com/eXeC64/imv) - imv is a command line image viewer intended for use with tiling window managers.
 * [mvi](https://github.com/occivink/mpv-image-viewer) - A command line image viewer utilizing mpv
+* [ucollage](https://github.com/ckardaris/ucollage) - An extensible command line image viewer inspired by vim.
 
 ## Video Players
 
