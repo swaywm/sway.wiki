@@ -28,5 +28,8 @@ You can set variables using the environment.d. Environment variables set there w
 This will not work with some login managers.
 
 For more info: ```man environment.d```
+[Example with sddm as login manager][webref2]
+
 
 [webref1]: https://www.reddit.com/r/swaywm/comments/eewutx/how_to_set_environment_variables_before_starting/
+[webref2]: https://github.com/gdamjan/sway-setup
