@@ -4,7 +4,9 @@ Note that pretty much all GTK and KDE apps such as firefox, thunderbird, chromiu
 
 [WIP] = Work in progress or alpha status
 
-## Log-in managers
+## Login managers
+
+:warning: Notice: login managers are not officially supported by the Sway developers.
 
 * [greetd](https://git.sr.ht/~kennylevinsen/greetd/) - a minimal and flexible login manager daemon
   * [gtkgreet](https://git.sr.ht/~kennylevinsen/gtkgreet) - a minimal gtk based login manager
