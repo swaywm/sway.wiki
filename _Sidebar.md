@@ -15,3 +15,7 @@
 <h3 align="center">
   <a href="https://github.com/swaywm/sway/wiki/Development-Setup">Development setup</a>
 </h3>
+
+<h3 align="center">
+  <a href="https://github.com/swaywm/sway/wiki/Useful-add-ons-for-sway">Useful addons</a>
+</h3>
