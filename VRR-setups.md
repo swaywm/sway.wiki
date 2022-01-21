@@ -17,6 +17,7 @@ To add an entry:
 | BenQ EL2870U | AMD RX 580 | 40-60 Hz | No flickering
 | Dell S2719DGF | AMD RX 5700XT | 40-144 Hz | 2560x1440, Flickering, especially noticeable when moving the mouse. Does not happen on a Windows boot
 | Dell S2721DGF | Intel Iris Xe (1165G7) | 48-165 Hz | 2560x1440, no issues
+| Dell S2721DGF | AMD RX 5500 XT | 48-165 Hz | 2560x1440, occasionnally flickers at 48 Hz but not 72 Hz.
 | Dell S2721DGFA | AMD RX 6800 | 165 Hz | 2560x1440, no issues
 | Dell S3220DGF | AMD RX 580 | 48-164 Hz | No flickering, but image darkens at higher refresh
 | LG 27GL83A-B | AMD RX 480 | 48-144 Hz | Very occasional horizontal black bar while typing
