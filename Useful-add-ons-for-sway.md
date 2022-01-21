@@ -253,7 +253,7 @@ See also: [Screencast-Compatibility](https://github.com/emersion/xdg-desktop-por
 * https://github.com/swaywm/sway/wiki/i3-Migration-Guide
 * https://github.com/ammgws/letssway
 * https://wiki.archlinux.org/index.php/Sway
-* https://github.com/swaywm/wlr-protocols/wiki
+* https://gitlab.freedesktop.org/wlroots/wlr-protocols/-/wikis/home
 * https://github.com/natpen/awesome-wayland
 
 ## Contributing
