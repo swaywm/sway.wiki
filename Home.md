@@ -633,7 +633,7 @@ Could manifest an inactive display where the monitor receives no input at all.
 
 Try setting `WLR_DRM_NO_MODIFIERS=1`.
 
-This is due to two Nouveau bugs, fixed in these merge requests:
+This is due to two Nouveau bugs, fixed in these merge requests, and released in mesa 21.1.0:
 
 - https://gitlab.freedesktop.org/mesa/mesa/-/merge_requests/8500
 - https://gitlab.freedesktop.org/mesa/mesa/-/merge_requests/3724
