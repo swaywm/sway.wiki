@@ -111,6 +111,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [qt-video-wlr](https://github.com/xdavidwu/qt-video-wlr) - QT5 video player
 * [oguri](https://github.com/vilhalmer/oguri) - A very nice animated wallpaper daemon
 * [sunpaper](https://github.com/hexive/sunpaper) - a linux utility to change wallpaper based on local sunrise and sunset times.
+* [wpaperd](https://github.com/danyspin97/wpaperd) - Wallpaper daemon for Wayland that can change the wallpaper after a fixed time.
 
 ## Bars & panels
 
