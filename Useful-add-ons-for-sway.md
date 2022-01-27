@@ -101,6 +101,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [wl-gammactl](https://github.com/mischw/wl-gammactl) - Small GTK GUI application to set contrast, brightness and gamma
 * [gammastep](https://gitlab.com/chinstrap/gammastep) - Adjust the color temperature of your screen
 * [wlsunset](https://sr.ht/~kennylevinsen/wlsunset/) - Day/night gamma adjustments for Wayland
+* [wl-gammarelay-rs](https://github.com/MaxVerevkin/wl-gammarelay-rs) - a daemon with D-Bus interface to control display color temperature
 
 ## Wallpaper
 * [swaybg](https://github.com/swaywm/swaybg) - Wallpaper tool
