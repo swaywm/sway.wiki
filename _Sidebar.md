@@ -26,5 +26,9 @@
 </h3>
 
 <h3 align="center">
+  <a href="https://github.com/swaywm/sway/wiki/Troubleshooting">Troubleshooting</a>
+</h3>
+
+<h3 align="center">
   <a href="https://github.com/swaywm/sway/wiki">FAQ</a>
 </h3>
