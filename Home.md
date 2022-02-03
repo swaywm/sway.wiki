@@ -1,9 +1,11 @@
-# Welcome to the Sway Wiki
+## Welcome to the Sway Wiki
 
 Sway is a tiling Wayland compositor and a drop-in replacement for the i3 window manager for X11.
+Sway is documented via manpages. For a list of available manpages, refer to man -k sway.  
 
 **This wiki is not maintained by the Sway developers, it's user-contributed.**  
-Sway is documented via manpages. For a list of available manpages, refer to man -k sway.  
+This means a number of things...
+The most important of which is that you should consider contributing to the wiki.
 
 ---
 
