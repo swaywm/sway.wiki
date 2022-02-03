@@ -1,7 +1,7 @@
 <img src="https://sr.ht/JBld.svg" style="width: 100%" />
 
 <h3 align="center">
-  <a href="https://github.com/swaywm/sway/wiki/Landing-Page">Welcome!</a>
+  <a href="https://github.com/swaywm/sway/wiki/Begin-Here!">Begin here!</a>
 </h3>
 
 
