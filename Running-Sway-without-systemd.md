@@ -1,5 +1,3 @@
-_**Use [`seatd`](https://github.com/kennylevinsen/seatd)?**_
-
 _Note: This page applies to Sway-1.0 with wlroots and does not apply to 0.15_
 
 Sway makes use of systemd's logind to handle sessions and allows sway to run without elevated privileges. This is the recommended way to use Sway.
@@ -10,9 +8,9 @@ Please note the non-logind way of using sway sees considerably less developer at
 
 # elogind
 
-[elogind](https://github.com/elogind/elogind) is a project to take systemd's logind and separate it into an external program that can be run without the rest of systemd. This is the recommended way for users not using systemd.
+[`elogind`](https://github.com/elogind/elogind) is a project to take systemd's logind and separate it into an external program that can be run without the rest of systemd. This is the recommended way for users not using systemd.
 
-To use elogind, wlroots should be compiled with `-Dlogind-provider=elogind`, or it will try to use `libsystemd` instead.
+To use `elogind`, wlroots should be compiled with `-Dlogind-provider=elogind`, or it will try to use `libsystemd` instead.
 
 For example:
 ```
@@ -22,6 +20,14 @@ sudo ninja -C build install
 ```
 
 Make sure elogind is running and configured correctly before starting sway. Refer to your distribution's documentation for details.
+
+# seatd
+
+[`seatd`](https://github.com/kennylevinsen/seatd) is an open-source seat manager, i.e. a piece of software that manages processes' access to shared resources such as input and output devices, without the need for them to be root in order to acquire the needed privileges. On some distributions (e.g. Artix runit) `elogind` does not work with Sway, for some reason, so this instead can be used.
+
+In order to use `seatd`, install the packages `seatd` and `seatd-<init-system>` (replace `<init-system>` with the init system in use, e.g. `seatd-runit`, `seatd-openrc`, etc.). Notice that this will uninstall `elogind-<init-system>` since the two packages are in conflict. After that, add the user that needs to launch Sway to the `seatd` group (with `usermod -aG seatd <user>`), and remember to logout in order for this to take effect.
+
+Sway should be correctly starting with `seatd`. If this is not the case, it may be needed to set the global variable `LIBSEAT_BACKEND=seatd`.
 
 # Direct via setuid
 
