@@ -272,5 +272,5 @@ Criteria for inclusion (tentative):
 * it's on one of the source lists
 * it's mentioned on /r/swaywm
 * it's free software (i.e. allows you to view, modify, run, and distribute the source code freely)
-* it runs on GNU/Linux
+* it runs on Linux or BSD
 * it adds something to the Sway experience
