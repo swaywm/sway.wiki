@@ -262,7 +262,7 @@ and we have them both "fused"
 
 # Copying and Pasting
 
-Most stuff on sway I got working pretty easily, but the copy & paste setup was pretty hard. With this setup I got it working as I want. I hope somebody else may find it useful.
+Most stuff on sway I got working pretty easily, but the copy & paste setup was quite hard. With this setup I got it working as I want. I hope somebody else may find it useful.
 
 ```
 # There are two wl-paste processes running, one for the primary and one for the normal clipboard
