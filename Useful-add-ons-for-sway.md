@@ -8,7 +8,7 @@ Note that pretty much all GTK and KDE apps such as firefox, thunderbird, chromiu
 
 :warning: Notice: login managers are not officially supported by the Sway developers.
 
-* [greetd](https://git.sr.ht/~kennylevinsen/greetd/) - a minimal and flexible login manager daemon
+* [greetd](https://git.sr.ht/~kennylevinsen/greetd) - a minimal and flexible login manager daemon
   * [gtkgreet](https://git.sr.ht/~kennylevinsen/gtkgreet) - a minimal gtk based login manager
   * [qtgreet](https://gitlab.com/marcusbritanicus/QtGreet) - a fancy qt based login manager
   * [tuigreet](https://github.com/apognu/tuigreet) - a simple graphical console login manager
