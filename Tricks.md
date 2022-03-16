@@ -274,4 +274,6 @@ bindsym $mod+y           exec clipman --primary pick --tool rofi
 bindsym $mod+Shift+y     exec clipman clear -a
 # Remove a selected clipping
 bindsym $mod+Mod1+y      exec clipman clear --tool rofi
+# Empty the current clipping
+bindsym $mod+Ctrl+y      exec : | wl-copy -p
 ```
