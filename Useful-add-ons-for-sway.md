@@ -64,6 +64,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [mvi](https://github.com/occivink/mpv-image-viewer) - A command line image viewer utilizing mpv
 * [ucollage](https://github.com/ckardaris/ucollage) - An extensible command line image viewer inspired by vim.
 * [swayimg](https://github.com/artemsen/swayimg) - image viewer for Sway/Wayland
+* [vimiv] (https://github.com/karlch/vimiv) - An image viewer with vim-like keybindings.
 
 ## Video Players
 
