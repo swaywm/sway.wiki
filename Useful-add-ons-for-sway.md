@@ -125,7 +125,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [waybar](https://github.com/Alexays/Waybar) - Highly customizable Wayland bar for Sway
 * [yambar](https://gitlab.com/dnkl/yambar) - is a lightweight and configurable status panel
 * [rootbar](https://hg.sr.ht/~scoopta/rootbar) - a bar for wlroots based wayland compositors such as sway
-* [rwaybar](https://github.com/danieldg/rwaybar)  - a bar with configurable widgest
+* [rwaybar](https://github.com/danieldg/rwaybar)  - a bar with configurable widgets and transparent overlay support
 * [wapanel](https://github.com/Firstbober/wapanel) - Simple panel for Wayland with decent XFCE-like applets
 * [sfwbar](https://github.com/LBCrion/sfwbar) - Sway Floating Window Bar is a taskbar for Sway, focused on a stacking layout workflow
 * [nwg-shell](https://github.com/nwg-piotr/nwg-shell) - a 'shell' for wl-roots including various other nwg-* components listed here
