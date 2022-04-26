@@ -82,6 +82,9 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [wsdnames.py](https://github.com/nwg-piotr/swayinfo/blob/master/wsdnames.py) - automatically renames workspace title
 * [swaysome](https://gitlab.com/hyask/swaysome) - manage workspaces namespaced on a per-screen basis, like awesome wm.
 
+## Overview
+* [sov](https://github.com/milgra/sov) - Similar to i3-overview: An overlay that shows schemas for all workspaces to make navigation in sway easier. 
+
 ## Layouts
 * [autotiling](https://github.com/nwg-piotr/autotiling) - switch the layout splith/splitv depending on the currently focused window dimensions.
 * [swaymonad](https://github.com/nicolasavru/swaymonad) - an auto-tiler that implements Xmonad-like layouts.
