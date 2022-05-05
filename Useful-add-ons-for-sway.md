@@ -90,7 +90,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [swaymonad](https://github.com/nicolasavru/swaymonad) - an auto-tiler that implements Xmonad-like layouts.
 
 ## Screenshot
-* [grim](https://github.com/emersion/grim) - grab images from a Wayland compositor
+* [grim](https://git.sr.ht/~emersion/grim/) - grab images from a Wayland compositor
 * [grimshot](https://github.com/swaywm/sway/tree/master/contrib) - script to grab screenshots
 * [slurp](https://github.com/emersion/slurp) - select a region in a Wayland compositor
 * [screenshot-bash](https://gitlab.com/Scrumplex/screenshot-bash) - screenshot - upload - copy-url pipeline
