@@ -131,6 +131,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 ## Bars & panels
 
 * [swaybar](https://github.com/swaywm/sway) - default bar for sway
+* [swayrbar](https://sr.ht/~tsdh/swayr/#swayrbar) - swayrbar is a status command for sway's swaybar implementing the [swaybar-protocol](https://man.archlinux.org/man/swaybar-protocol.7).
 * [waybar](https://github.com/Alexays/Waybar) - Highly customizable Wayland bar for Sway
 * [yambar](https://gitlab.com/dnkl/yambar) - is a lightweight and configurable status panel
 * [rootbar](https://hg.sr.ht/~scoopta/rootbar) - a bar for wlroots based wayland compositors such as sway
