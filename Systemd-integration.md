@@ -96,6 +96,32 @@ exec systemctl --wait --user start sway.service
 
 Next time you login via gdm/sddm just choose "sway-service", instead of just "sway".
 
+## Start sway **without** login manager like gdm/sddm
+
+Create the file `/etc/systemd/user/sway.service`:
+
+```
+[Unit]
+Description=sway - SirCmpwn's Wayland window manager
+Documentation=man:sway(5)
+BindsTo=default.target
+Wants=default.target
+After=default.target
+
+[Install]
+WantedBy=default.target
+
+[Service]
+Type=simple
+EnvironmentFile=-%h/.config/sway/env
+ExecStart=/usr/bin/sway
+Restart=on-failure
+RestartSec=1
+TimeoutStopSec=10
+```
+
+Then enable the systemd service: `systemctl --user enable sway.service && systemctl --user daemon-reload`. Sway will start after next `tty` login.
+
 ## Example service units for other programs
 
 ### Waybar
