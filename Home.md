@@ -467,6 +467,29 @@ If you want your workspace to me moved to the current output when you switch to 
 ```
 bindsym $mod+1 [workspace="1"] move workspace to output current; workspace number 1
 ```
+
+### Move all workspace windows
+
+```
+set $mode_move_all_workspace_windows "Move all workspace windows to [0-9]?"
+mode $mode_move_all_workspace_windows {
+    bindsym 1 [workspace=".*"] move to workspace 1; workspace number 1, mode "default"
+    bindsym 2 [workspace=".*"] move to workspace 2; workspace number 2, mode "default"
+    bindsym 3 [workspace=".*"] move to workspace 3; workspace number 3, mode "default"
+    bindsym 4 [workspace=".*"] move to workspace 4; workspace number 4, mode "default"
+    bindsym 5 [workspace=".*"] move to workspace 5; workspace number 5, mode "default"
+    bindsym 6 [workspace=".*"] move to workspace 6; workspace number 6, mode "default"
+    bindsym 7 [workspace=".*"] move to workspace 7; workspace number 7, mode "default"
+    bindsym 8 [workspace=".*"] move to workspace 8; workspace number 8, mode "default"
+    bindsym 9 [workspace=".*"] move to workspace 9; workspace number 9, mode "default"
+    bindsym 0 [workspace=".*"] move to workspace 10; workspace number 10, mode "default"
+    # back to normal: Enter or Escape
+    bindsym Return mode "default"
+    bindsym Escape mode "default"
+}
+bindsym $mod+shift+ctrl+m mode $mode_move_all_workspace_windows
+```
+
 ## Troubleshooting
 
 ### How do I report issues?
