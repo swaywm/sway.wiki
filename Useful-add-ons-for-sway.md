@@ -15,6 +15,7 @@ Note that pretty much all GTK and KDE apps such as firefox, thunderbird, chromiu
   * [wlgreet](https://git.sr.ht/~kennylevinsen/wlgreet) - wayland login manager
 * [emptty](https://github.com/tvrzna/emptty/) - dead simple CLI Display Manager on TTY
 * [Ly](https://github.com/nullgemm/ly) - a lightweight TUI (ncurses-like) display manager
+* [autologin](https://git.sr.ht/~kennylevinsen/autologin) - automatically logs into the configured user; perfect for computers with a single user and another method of startup authentication (like encrypted hard-drive)
 
 ## Launchers
 
