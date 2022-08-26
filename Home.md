@@ -381,7 +381,7 @@ bindsym --locked XF86MonBrightnessUp exec brightnessctl set 5%+
 
 You can use either X- or Wayland-native terminal emulator with little difference in terms of functionality.
 
-[Alacritty](https://github.com/jwilm/alacritty), [Kitty](https://sw.kovidgoyal.net/kitty/), or [foot](https://codeberg.org/dnkl/foot) will use Wayland without additional configuration. You can use VTE-based terminals like GNOME Terminal. X-based `urxvt` is another popular option.
+[Alacritty](https://github.com/jwilm/alacritty), [Kitty](https://sw.kovidgoyal.net/kitty/), [foot](https://codeberg.org/dnkl/foot), or [wezterm](https://github.com/wez/wezterm) will use Wayland without additional configuration. You can use VTE-based terminals like GNOME Terminal. X-based `urxvt` is another popular option.
 
 ### Why am I getting `Error on line XX […] Unknown key`?
 
