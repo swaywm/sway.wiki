@@ -111,12 +111,15 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [wluma-als-emulator](https://github.com/cyrinux/wluma-als-emulator) - a fake ambient light sensor for those who don't get one built in their laptop
 * [brillo](https://github.com/CameronNemo/brillo) - controls the brightness of backlight and LED devices on Linux.
 * [wlr-brightness](https://github.com/mherzberg/wlr-brightness) - adjust the brightness of your screen
+* [wl-gammarelay](https://github.com/jeremija/wl-gammarelay) - a daemon with D-Bus interface to control display color temperature and brightness
+* [wl-gammarelay-rs](https://github.com/MaxVerevkin/wl-gammarelay-rs) - a daemon with D-Bus interface to control display color temperature and brightness written in Rust
 
 ## Gamma
 * [wl-gammactl](https://github.com/mischw/wl-gammactl) - Small GTK GUI application to set contrast, brightness and gamma
 * [gammastep](https://gitlab.com/chinstrap/gammastep) - Adjust the color temperature of your screen
 * [wlsunset](https://sr.ht/~kennylevinsen/wlsunset/) - Day/night gamma adjustments for Wayland
-* [wl-gammarelay-rs](https://github.com/MaxVerevkin/wl-gammarelay-rs) - a daemon with D-Bus interface to control display color temperature
+* [wl-gammarelay](https://github.com/jeremija/wl-gammarelay) - a daemon with D-Bus interface to control display color temperature and brightness
+* [wl-gammarelay-rs](https://github.com/MaxVerevkin/wl-gammarelay-rs) - a daemon with D-Bus interface to control display color temperature and brightness written in Rust
 
 ## Wallpaper
 * [swaybg](https://github.com/swaywm/swaybg) - Wallpaper tool
