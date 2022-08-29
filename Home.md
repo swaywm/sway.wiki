@@ -685,7 +685,7 @@ As a Sway user, all you probably need to do is run *any* one of the polkit auth 
 
 Auth agent exact location (and whether they are installed) depend on your distribution. Two most common agents are:
  * polkit-gnome-authentication-agent-1 (GTK/Gnome)
- * polkit-kde-authentication-agent-1 (QT/KDE)
+ * polkit-kde-authentication-agent-1 (Qt/KDE)
 
 They usually reside in `/usr/libexec` or `/usr/lib` directories. You will want to put for example following in your sway config:
 `exec "/usr/libexec/polkit-gnome-authentication-agent-1"`
