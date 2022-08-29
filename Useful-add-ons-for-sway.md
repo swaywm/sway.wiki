@@ -127,7 +127,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [wallutils](https://github.com/xyproto/wallutils) - wallpaper manager
 * [glpaper](https://hg.sr.ht/~scoopta/glpaper) - wallpaper program that allows you to render glsl shaders as your wallpaper
 * [mpvpaper](https://github.com/GhostNaN/mpvpaper) - wallpaper program that allows you to play videos with mpv as your wallpaper
-* [qt-video-wlr](https://github.com/xdavidwu/qt-video-wlr) - QT5 video player
+* [qt-video-wlr](https://github.com/xdavidwu/qt-video-wlr) - Qt5 video player
 * [oguri](https://github.com/vilhalmer/oguri) - A very nice animated wallpaper daemon
 * [sunpaper](https://github.com/hexive/sunpaper) - a linux utility to change wallpaper based on local sunrise and sunset times.
 * [wpaperd](https://github.com/danyspin97/wpaperd) - Wallpaper daemon for Wayland that can change the wallpaper after a fixed time.
@@ -170,7 +170,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [myautotype](https://gitlab.com/wef/dotfiles/-/blob/master/bin/myautotype) - Hot-keys using ydotool possibly looking up a key-value pair from ~/.config/myautotype
 * [wtype](https://github.com/atx/wtype) - xdotool type for wayland
 * [clipman](https://github.com/yory8/clipman) - A basic clipboard manager for Wayland, with support for persisting copy buffers after an application exits.
-* [copyq](https://hluk.github.io/CopyQ/) - full function clipboard manager (but requires the full KDE/QT stack)
+* [copyq](https://hluk.github.io/CopyQ/) - full function clipboard manager (but requires the full KDE/Qt stack)
 * [cliphist](https://github.com/sentriz/cliphist) - clipboard history “manager” for wayland (including images) - requires golang-1.16 to build
 * [wl-clipboard](https://github.com/bugaevc/wl-clipboard) - Wayland clipboard utilities, wl-copy and wl-paste, to copy data between the clipboard and Unix pipes, sockets, files etc
 * [wl-clipboard-history](https://github.com/janza/wl-clipboard-history) - Wayland clipboard history tracker
