@@ -257,7 +257,7 @@ See `man 5 sway-input` for all available options.
 
 ### Wallpapers
 
-Feh and similar tools do not work on Wayland. Sway supports setting wallpapers through the `output` command, using the **bg** option:
+Feh and similar tools do not work on Wayland. Sway supports setting wallpapers if [swaybg](https://github.com/swaywm/swaybg) is installed. You can use this feature through the `output` command, using the **bg** option:
 
 e.g. `output HDMI-A-1 bg ~/wallpaper.png stretch`
 
