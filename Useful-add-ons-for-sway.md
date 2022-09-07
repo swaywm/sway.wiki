@@ -182,6 +182,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [wlrctl](https://git.sr.ht/~brocellous/wlrctl) - command line utility for miscellaneous wlroots Wayland extensions (similar to xdotool). WARNING: requires sway-1.6+
 * [waynergy](https://github.com/r-c-f/waynergy) - [WIP] implementation of a synergy client for wlroots compositors
 * [swayr](https://sr.ht/~tsdh/swayr/) - A urgent-first/LRU window and workspace switcher usable with launcher/menu programs such as wofi.
+* [wl-clip-persist](https://github.com/Linus789/wl-clip-persist) - Keep Wayland clipboard even after programs close
 
 ## Input Method Editors
 
