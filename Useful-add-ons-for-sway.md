@@ -37,6 +37,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 ## Menus
 * [wofi](https://hg.sr.ht/~scoopta/wofi) - A rofi inspired menu and launcher for wlroots compositors
 * [bemenu](https://github.com/Cloudef/bemenu) - dmenu replacement with Wayland support
+* [tofi](https://github.com/philj56/tofi) - extremely fast rofi / dmenu replacement for wlroots compositors
 * [wlogout](https://github.com/ArtsyMacaw/wlogout) - A wayland based logout menu wlogout
 * [wayland fork of rofi](https://github.com/lbonn/rofi) - fork of Rofi with added support for Wayland
 * [dmenu-wl](https://github.com/nyyManni/dmenu-wayland) - an efficient dynamic menu for wayland (wlroots).
