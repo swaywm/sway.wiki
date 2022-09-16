@@ -719,3 +719,9 @@ bindsym --locked XF86AudioMicMute exec pactl set-source-mute @DEFAULT_SOURCE@ to
 ```
 
 [SetEnvPage]: https://github.com/swaywm/sway/wiki/Setting-Environmental-Variables
+
+### My screen isn't detected when plugged in
+
+Sometimes the kernel driver has trouble detecting hotplugged monitors on some ports. Try this (adapt `card0` and `DP-1` to the GPU and connector you're using):
+
+    echo detect | sudo tee /sys/class/drm/card0-DP-1/status
