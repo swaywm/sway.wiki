@@ -100,7 +100,7 @@ Next time you login via gdm/sddm just choose "sway-service", instead of just "sw
 
 Create the file `/etc/systemd/user/sway.service`:
 
-```
+```ini
 [Unit]
 Description=sway - SirCmpwn's Wayland window manager
 Documentation=man:sway(5)
@@ -174,7 +174,7 @@ Handily enough, the `environment.d`'s generator returns plain `KEY=VALUE` pairs,
 
 _Sure enough: when attempting to start sway via `systemd`, you might use a systemd-recommended method to set this environment, instead._
 
-```
+```sh
 #!/bin/bash
 ...
 # Environment
