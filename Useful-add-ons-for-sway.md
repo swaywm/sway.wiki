@@ -103,6 +103,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [shotman](https://gitlab.com/WhyNotHugo/shotman) - simple UI for handling screenshots.
 * [taiga](https://hg.sr.ht/~scoopta/taiga) - an animated screenshot program
 * [wayshot](https://git.sr.ht/~shinyzenith/wayshot) - A native screenshot tool for wlroots based compositors such as sway and river written in Rust.
+* [flameshot](https://github.com/flameshot-org/flameshot) - Powerful yet simple to use screenshot software
 
 ## Brightness
 * [brightnessctl](https://github.com/Hummer12007/brightnessctl/) - control device brightness
