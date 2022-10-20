@@ -133,6 +133,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [oguri](https://github.com/vilhalmer/oguri) - A very nice animated wallpaper daemon
 * [sunpaper](https://github.com/hexive/sunpaper) - a linux utility to change wallpaper based on local sunrise and sunset times.
 * [wpaperd](https://github.com/danyspin97/wpaperd) - Wallpaper daemon for Wayland that can change the wallpaper after a fixed time.
+* [swww](https://github.com/Horus645/swww) - A Solution to your Wayland Wallpaper Woes.
 
 ## Bars & panels
 
