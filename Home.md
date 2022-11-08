@@ -707,6 +707,10 @@ Issues when modifiers are enabled are due to two Nouveau bugs, fixed in these me
 - https://gitlab.freedesktop.org/mesa/mesa/-/merge_requests/8500
 - https://gitlab.freedesktop.org/mesa/mesa/-/merge_requests/3724
 
+### `eglInitialize` errors on with nouveau
+
+This usually means that nouveau doesn't support your GPU. See https://nouveau.freedesktop.org/FeatureMatrix.html
+
 ### How can I setup keyboard volume keys?
 
 You'll need to bind these keys in your configuration file. For instance, if you're using PulseAudio:
