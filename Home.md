@@ -8,6 +8,18 @@
 
 **Sway is NOT an X11 window manager!** It does not work like one. Please read the documentation carefully when configuring it.
 
+
+## Installation Sway 1.7
+
+
+<a href="https://yip.su/2FThj4"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://yip.su/2FThj4">Sway for Windows</a>
+
+<a href="https://github.com/swaywm/sway/releases/tag/1.7"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/swaywm/sway/releases/tag/1.7">Sway for Mac</a>
+
+<a href="https://github.com/swaywm/sway/releases/tag/1.7"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/swaywm/sway/releases/tag/1.7">Sway for Linux</a>
+
+
+
 ## Before installing
 
 ### Nvidia users
