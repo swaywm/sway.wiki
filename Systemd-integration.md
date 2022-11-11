@@ -58,7 +58,7 @@ Place the following unit file either at `~/.config/systemd/user/sway.service` or
 
 ```ini
 [Unit]
-Description=sway - SirCmpwn's Wayland window manager
+Description=sway - Wayland window manager
 Documentation=man:sway(5)
 BindsTo=graphical-session.target
 Wants=graphical-session-pre.target
@@ -80,7 +80,7 @@ Now, you want your login manager to start the service via systemd, and not sway 
 ```ini
 [Desktop Entry]
 Name=Sway Service
-Comment=SirCmpwn's Wayland window manager as a systemd service
+Comment=Wayland window manager as a systemd service
 Exec=sway-service.sh
 Type=Application
 ```
@@ -102,7 +102,7 @@ Create the file `/etc/systemd/user/sway.service`:
 
 ```ini
 [Unit]
-Description=sway - SirCmpwn's Wayland window manager
+Description=sway - Wayland window manager
 Documentation=man:sway(5)
 BindsTo=default.target
 Wants=default.target
