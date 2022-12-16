@@ -1,7 +1,7 @@
 <p align="center">
-<a href="#configuration">[Configuration](https://github.com/swaywm/sway/wiki/Home/_edit#configuration)</a> &mdash;
-<a href="#faq">[FAQ](https://github.com/swaywm/sway/wiki/Home/_edit#faq)</a> &mdash;
-<a href="#troubleshooting">[Troubleshooting](https://github.com/swaywm/sway/wiki/Home/_edit#troubleshooting)</a>
+<a href="#configuration">Configuration</a> &mdash;
+<a href="#faq">FAQ</a> &mdash;
+<a href="#troubleshooting">Troubleshooting</a>
 </p>
 
 **This wiki is not maintained by the Sway developers, it's user-contributed.** Feel free to edit it. Please discuss on IRC with the rest of the users before making big intrusive changes.
