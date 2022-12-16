@@ -1,7 +1,7 @@
 <p align="center">
-<a href="#configuration">Configuration</a> &mdash;
-<a href="#faq">FAQ</a> &mdash;
-<a href="#troubleshooting">Troubleshooting</a>
+<a href="#configuration">[Configuration](https://github.com/swaywm/sway/wiki/Home/_edit#configuration)</a> &mdash;
+<a href="#faq">[FAQ](https://github.com/swaywm/sway/wiki/Home/_edit#faq)</a> &mdash;
+<a href="#troubleshooting">[Troubleshooting](https://github.com/swaywm/sway/wiki/Home/_edit#troubleshooting)</a>
 </p>
 
 **This wiki is not maintained by the Sway developers, it's user-contributed.** Feel free to edit it. Please discuss on IRC with the rest of the users before making big intrusive changes.
@@ -170,7 +170,8 @@ See `man 5 sway-input` for a summary of the available options.
 #### Keyboard layout
 
 ```
-input "type:keyboard" {           # or input <identifier>
+# or input <identifier>
+input "type:keyboard" {
     xkb_layout us,de
     xkb_variant ,nodeadkeys
     xkb_options grp:alt_shift_toggle
@@ -192,7 +193,8 @@ Note that to trigger several options, you need to list them separated with a com
 
 #### Load custom xkb keymap file (since [#3999](https://github.com/swaywm/sway/issues/3999))
 ```
-input "type:keyboard" {           # or input <identifier>
+# or input <identifier>
+input "type:keyboard" {
     xkb_file ~/.config/xkb/custom
 }
 ```
@@ -200,7 +202,8 @@ input "type:keyboard" {           # or input <identifier>
 #### Keyboard repeat delay and rate
 
 ```
-input "type:keyboard" {           # or input <identifier>
+# or input <identifier>
+input "type:keyboard" {
     repeat_delay 500
     repeat_rate 5
 }
@@ -277,6 +280,20 @@ bar {
 ```
 
 For the full list of options, see `man 5 sway-bar`.
+
+### Comments
+Comments are supported in the configuration and start with a `#`
+character, optionally with whitespace before it. Comments and commands
+on the same line are [not
+supported](https://github.com/swaywm/sway/issues/3044#issuecomment-434830261),
+because i3 - and thus Sway - supports the `#RRGGBB` syntax for
+specifying colours. Therefore, always place comments on their own
+line.
+
+Additionally, a commented out line with a trailing backslash
+[currently](https://github.com/swaywm/sway/issues/7188) affects the
+next line, even if that is not a comment. So, never end a commented
+line with a backslash `/`.
 
 ## Taking screenshots
 
