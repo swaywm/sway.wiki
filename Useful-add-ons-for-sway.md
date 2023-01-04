@@ -110,7 +110,6 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [light](https://github.com/haikarainen/light) - control backlights
 * [clight](https://github.com/FedeDP/Clight) - a C user daemon utility that aims to fully manage your display (And a GUI for it [clight-gui](https://github.com/nullobsi/clight-gui) )
 * [wluma](https://github.com/maximbaz/wluma) - automatically adjusts screen brightness based on the screen contents and amount of ambient light around you
-* [wluma-als-emulator](https://github.com/cyrinux/wluma-als-emulator) - a fake ambient light sensor for those who don't get one built in their laptop
 * [brillo](https://github.com/CameronNemo/brillo) - controls the brightness of backlight and LED devices on Linux.
 * [wlr-brightness](https://github.com/mherzberg/wlr-brightness) - adjust the brightness of your screen
 * [wl-gammarelay](https://github.com/jeremija/wl-gammarelay) - a daemon with D-Bus interface to control display color temperature and brightness
