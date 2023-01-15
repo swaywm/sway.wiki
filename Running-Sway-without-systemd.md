@@ -30,7 +30,7 @@ You might need to enable the seatd service: `systemctl enable --now seatd`
 
 Sway should be correctly starting with `seatd`. If this is not the case, it may be needed to set the global variable `LIBSEAT_BACKEND=seatd`.
 
-# Direct via setuid
+# Direct via setuid ([not supported](https://github.com/swaywm/sway/commit/e5728052b59f) by sway >= 1.8)
 
 _Note: Attempting to run sway this way without this being configured correctly will probably leave your computer in an unresponsive state, requiring a reboot_
 
