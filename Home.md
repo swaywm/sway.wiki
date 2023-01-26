@@ -293,7 +293,7 @@ line.
 Additionally, a commented out line with a trailing backslash
 [currently](https://github.com/swaywm/sway/issues/7188) affects the
 next line, even if that is not a comment. So, never end a commented
-line with a backslash `/`.
+line with a backslash `\`.
 
 ## Taking screenshots
 
