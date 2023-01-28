@@ -50,21 +50,3 @@ chmod +s /usr/bin/sway
 ```
 
 Sway will fork into a minimal slave process to keep these privileges, while dropping its own. As with any program, using setuid has serious security implications.
-
-# Tips and Tricks
-
-## Archlinux without systemd/elogind
-In order to automatically keep the extra privileges after a sway installation/upgrade, add the following pacman hook to `/etc/pacman.d/hooks`:
-```
-[Trigger]
-Operation = Install
-Operation = Upgrade
-Type = Package
-Target = sway
-Target = sway-git
-
-[Action]
-Description = Applying setuid-bit to sway
-When = PostTransaction
-Exec = /usr/bin/chmod +s /usr/bin/sway
-```
