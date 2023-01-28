@@ -100,7 +100,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [snag](https://github.com/b0o/snag) - snag screenshots and screencasts with Rofi 
 * [swappy](https://github.com/jtheoof/swappy) - screen snapshot & editor
 * [swayshot](https://gitlab.com/radio_rogal/swayshot) - Print screen helper for sway adds keyboard shortcuts for screenshots
-* [shotman](https://gitlab.com/WhyNotHugo/shotman) - simple UI for handling screenshots.
+* [shotman](https://git.sr.ht/~whynothugo/shotman) - takes a screenshot and shows a small thumbnail with basic actions.
 * [taiga](https://hg.sr.ht/~scoopta/taiga) - an animated screenshot program
 * [wayshot](https://git.sr.ht/~shinyzenith/wayshot) - A native screenshot tool for wlroots based compositors such as sway and river written in Rust.
 * [flameshot](https://github.com/flameshot-org/flameshot) - Powerful yet simple to use screenshot software
