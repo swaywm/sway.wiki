@@ -440,7 +440,6 @@ bindsym --to-code {
 
 Configuration example:
 ```
-##################################
 # window switch setting
 set $mode_set_switch_window "set_switch_window: [0]-[9]"
 mode $mode_set_switch_window {
