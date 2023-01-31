@@ -214,6 +214,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [swaylock-effects](https://github.com/mortie/swaylock-effects) - a fork of swaylock which adds built-in screenshots and image manipulation effects like blurring
 * [mylock](https://gitlab.com/wef/dotfiles/-/blob/master/bin/mylock) - configure swaylock for various use-cases - safe, at-home, movie modes plus auto downloading of images
 * [chayang](https://git.sr.ht/~emersion/chayang) - gradually dim the screen
+* [swaylock-plugin](https://github.com/mstoeckl/swaylock-plugin) - a fork of swaylock which can use existing wallpaper programs to draw the lockscreen background
 
 ## Terminals
 
