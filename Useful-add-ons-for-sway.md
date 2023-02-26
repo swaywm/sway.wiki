@@ -68,6 +68,8 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [swayimg](https://github.com/artemsen/swayimg) - image viewer for Sway/Wayland
 * [vimiv](https://github.com/karlch/vimiv) - An image viewer with vim-like keybindings.
 
+> TIP: The `kitty` [terminal](#terminals) emulator has a built-in image viewer, [icat](https://sw.kovidgoyal.net/kitty/kittens/icat/).
+
 ## Video Players
 
 * [mpv](https://github.com/mpv-player/mpv) - Command line video player
