@@ -188,7 +188,7 @@ done < <(/usr/lib/systemd/user-environment-generators/30-systemd-environment-d-g
 
  * [sway-systemd](https://github.com/alebastr/sway-systemd) Provides systemd integration for Sway but does not run Sway itself as a systemd service
  * [sway-services](https://github.com/xdbob/sway-services) Runs sway itself as a systemd service and provides some other systemd integration
- * [uwsm](https://github.com/Vladimir-csp/uwsm) An integrated script to run sway (or other WM's) via systemd (as a service or a scope). Supports XDG autostart, environment management, extendable with plugins.
+ * [uwsm](https://github.com/Vladimir-csp/uwsm) Universal Wayland Session Manager that wraps sway (or other compositors) into systemd units. Supports XDG autostart, environment management, extendable with plugins.
 
 ## Limitations
 
