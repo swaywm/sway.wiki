@@ -17,6 +17,7 @@ Note that pretty much all GTK and KDE apps such as firefox, thunderbird, chromiu
 * [emptty](https://github.com/tvrzna/emptty/) - dead simple CLI Display Manager on TTY
 * [Ly](https://github.com/nullgemm/ly) - a lightweight TUI (ncurses-like) display manager
 * [autologin](https://git.sr.ht/~kennylevinsen/autologin) - automatically logs into the configured user; perfect for computers with a single user and another method of startup authentication (like encrypted hard-drive)
+* [uwsm](https://github.com/Vladimir-csp/uwsm) - [WIP] Universal Wayland Session Manager that wraps sway (or other compositors) into systemd units. Supports integrating into login shell, XDG autostart, environment management, extendable with plugins.
 
 ## Launchers
 
