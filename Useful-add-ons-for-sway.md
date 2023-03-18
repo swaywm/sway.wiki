@@ -110,6 +110,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [wayshot](https://git.sr.ht/~shinyzenith/wayshot) - A native screenshot tool for wlroots based compositors such as sway and river written in Rust.
 * [flameshot](https://github.com/flameshot-org/flameshot) - Powerful yet simple to use screenshot software
 * [sway-screenshot](https://github.com/Gustash/sway-screenshot) - Utility to easily take screenshot in swaywm using your mouse
+* [hyprpicker](https://github.com/hyprwm/hyprpicker) - A wlroots-compatible Wayland color picker
 
 ## Brightness
 * [brightnessctl](https://github.com/Hummer12007/brightnessctl/) - control device brightness
