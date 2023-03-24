@@ -12,7 +12,7 @@
 
 ### Nvidia users
 
-All proprietary graphics drivers are unsupported. This includes the Nvidia proprietary driver. The open source [Nouveau](https://nouveau.freedesktop.org/) driver can be used instead. If you need the proprietary driver, add `--unsupported-gpu` to your `/usr/share/wayland-sessions/sway.desktop`'s `Exec=` line. Tip: buy your hardware with open source support in mind.
+All proprietary graphics drivers are unsupported. This includes the Nvidia proprietary driver. The open source [Nouveau](https://nouveau.freedesktop.org/) driver can be used instead. Tip: buy your hardware with open source support in mind.
 
 ### Login managers
 
