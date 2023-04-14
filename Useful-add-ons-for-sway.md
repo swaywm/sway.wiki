@@ -1,4 +1,4 @@
-Here is a list of apps and scripts for [swaywm](https://github.com/swaywm/sway) (and probably other WM's based on wlroots)
+Here is a list of apps and scripts for Sway (and probably other Wayland compositors based on wlroots).
 
 Note that pretty much all GTK and KDE apps such as firefox, thunderbird, chromium, even emacs (with the puregtk/emacs-28 branch) can be run as native wayland under sway so they're not listed here.
 
