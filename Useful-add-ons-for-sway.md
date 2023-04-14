@@ -2,6 +2,8 @@ Here is a list of apps and scripts for Sway (and probably other Wayland composit
 
 Note that pretty much all GTK and KDE apps such as firefox, thunderbird, chromium, even emacs (with the puregtk/emacs-28 branch) can be run as native wayland under sway so they're not listed here.
 
+A collection of user-contributed scripts is available in [sway-contrib](https://github.com/OctopusET/sway-contrib).
+
 [WIP] = Work in progress or alpha status
 
 ## Login managers
