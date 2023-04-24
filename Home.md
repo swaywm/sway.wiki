@@ -332,7 +332,7 @@ Also, see [[ https://github.com/swaywm/sway/wiki/Useful-add-ons-for-sway ]] for 
 - [sway-desktop-launcher](https://github.com/Biont/sway-launcher-desktop): TUI Application launcher with Desktop Entry support.
 - [wofi](https://hg.sr.ht/~scoopta/wofi) is a rofi-like launcher.
 - [yofi](https://github.com/l4l/yofi) is a minimalistic menu for wayland.
-- [tofi](https://github.com/philj56/tofi/issues) is an extremely performant wlroots-specific launcher.
+- [tofi](https://github.com/philj56/tofi) is an extremely performant wlroots-specific launcher.
 
 Also, see [[ https://github.com/swaywm/sway/wiki/Useful-add-ons-for-sway ]] for more ideas.
 
