@@ -312,7 +312,7 @@ X11 tools like `scrot` do not work. Try [grim](https://github.com/emersion/grim)
 
 [Grimshot](https://github.com/swaywm/sway/tree/master/contrib) provides a simpler command line interface if you're looking for something more high level (and relies on grim and slurp internally).
 
-[shotman](https://gitlab.com/WhyNotHugo/shotman) is a simple, light, modern UI for screenshooting, and also relies on the former.
+[shotman](https://git.sr.ht/~whynothugo/shotman) is a simple, light, modern UI for screenshooting, and also relies on the former.
 
 [flameshot](https://flameshot.org) has a simple and inituitive GUI with various editing tools.
 
