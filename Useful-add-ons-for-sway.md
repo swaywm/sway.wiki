@@ -64,6 +64,8 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [fade](https://github.com/user18130814200115-2/swayscrips/tree/main/fade) - Have new windows fade in gradually. This script is alpha (get it;)) at best, you may encounter issues.
 * [way-displays](https://github.com/alex-courtis/way-displays) - Manage Your Wayland Displays
 * [nwg-displays](https://github.com/nwg-piotr/nwg-displays) - Output management utility for sway Wayland compositor, inspired by wdisplays and wlay.
+* [shikane](https://gitlab.com/w0lff/shikane) - A dynamic output configuration tool that automatically detects and configures
+connected outputs based on a set of profiles.
 
 ## Image viewers
 * [imv](https://sr.ht/~exec64/imv/) - imv is a command line image viewer intended for use with tiling window managers.
