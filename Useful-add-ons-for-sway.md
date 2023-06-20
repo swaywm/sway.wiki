@@ -218,9 +218,13 @@ connected outputs based on a set of profiles.
 * [squeekboard](https://gitlab.gnome.org/World/Phosh/squeekboard) - Librem5 keyboard
 * [wvkbd](https://github.com/jjsullivan5196/wvkbd) - On-screen keyboard for wlroots that sucks less
 
-## Locking
+## Idle timeout
 
 * [swayidle](https://github.com/swaywm/swayidle) - An idle daemon for wayland compositors
+* [wayidle](https://git.sr.ht/~whynothugo/wayidle) - Wait for a single idle timeout
+
+## Locking
+
 * [swaylock](https://github.com/swaywm/swaylock) - a screen locking utility for Wayland compositors
 * [Waylock](https://github.com/ifreund/waylock) - a simple screenlocker for wayland compositors.
 * [swaylock-effects](https://github.com/mortie/swaylock-effects) - a fork of swaylock which adds built-in screenshots and image manipulation effects like blurring
