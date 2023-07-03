@@ -27,5 +27,6 @@ To add an entry:
 | LG 34GN850-B | AMD RX 5700 XT | 48-160 Hz | No flickering
 | LG 34UC88 | AMD Vega 64 | 55-75 Hz | Flickering when typing or when moving the mouse 
 | LG 35WN75C | AMD Vega 56 | 48-100 Hz | Noticeable brightness flicker especially with dark backgrounds when typing or moving the mouse
+| MSI MAG274QRF-QD | AMD RX 6750 XT | 48-165 Hz | 2560x1440 -- occasional intense flickering episodes when outside of games and not moving the mouse
 | Samsung LC49RG94 | AMD RX 580 | 48-120 Hz | 5120x1440, Flickering when moving the mouse. |
 | Samsung C27HG70 | AMD RX 6700 XT | 48-144 Hz | Flickers a lot in the monitor's "ultimate" mode (48-144 Hz), no issues in standard mode (120-144 Hz). |
