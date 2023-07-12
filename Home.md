@@ -435,7 +435,7 @@ bindsym $mod+ccedilla workspace 9
 bindsym $mod+agrave workspace 10
 ```
 
-#### Key bindings on a dual US/Russian layout
+#### Key bindings on a dual US/Russian layout or US/Greek
 
 If you have configured your keyboard with a US and a Russian layout (`input * xkb_layout us,ru`), your bindings using Latin script letters won't work when the Russian keyboard is active (for instance, `$mod+f` won't work, because you can't produce the letter `f` with the Russian layout).
 
