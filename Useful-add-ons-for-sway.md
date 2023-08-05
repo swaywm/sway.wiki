@@ -77,6 +77,7 @@ connected outputs based on a set of profiles.
 * [vimiv](https://github.com/karlch/vimiv) - An image viewer with vim-like keybindings.
 
 > TIP: The `kitty` [terminal](#terminals) emulator has a built-in image viewer, [icat](https://sw.kovidgoyal.net/kitty/kittens/icat/).
+> TIP: [ueberzugpp](https://github.com/jstkdng/ueberzugpp) has `tmux` support on `sway`.
 
 ## Video Players
 
