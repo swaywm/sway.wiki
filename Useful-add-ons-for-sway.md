@@ -36,7 +36,6 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [fuzzel](https://codeberg.org/dnkl/fuzzel) - application launcher, similar to rofi's drun mode
 * [term-dmenu](https://github.com/Seirdy/term-dmenu) - Replace dmenu with a floating terminal and FZF
 * [sirula](https://github.com/DorianRudolph/sirula) - Simple app launcher for Wayland written in Rust
-* [wlaunchpad](https://github.com/ftphikari/wlaunchpad) - Minimal mac-launchpad-alike for wlroots-based compositors
 * [onagre](https://github.com/oknozor/onagre) - A [pop-launcher](https://github.com/pop-os/launcher) based application launcher for wayland and X.
 
 ## Menus
