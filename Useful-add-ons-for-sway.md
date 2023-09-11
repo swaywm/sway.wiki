@@ -146,7 +146,7 @@ connected outputs based on a set of profiles.
 * [glpaper](https://hg.sr.ht/~scoopta/glpaper) - wallpaper program that allows you to render glsl shaders as your wallpaper
 * [mpvpaper](https://github.com/GhostNaN/mpvpaper) - wallpaper program that allows you to play videos with mpv as your wallpaper
 * [qt-video-wlr](https://github.com/xdavidwu/qt-video-wlr) - Qt5 video player
-* [oguri](https://github.com/vilhalmer/oguri) - A very nice animated wallpaper daemon
+* ~[oguri](https://github.com/vilhalmer/oguri) - A very nice animated wallpaper daemon~ (archived and unmaintained)
 * [sunpaper](https://github.com/hexive/sunpaper) - a linux utility to change wallpaper based on local sunrise and sunset times.
 * [wpaperd](https://github.com/danyspin97/wpaperd) - Wallpaper daemon for Wayland that can change the wallpaper after a fixed time.
 * [swww](https://github.com/Horus645/swww) - A Solution to your Wayland Wallpaper Woes.
