@@ -12,7 +12,7 @@
 
 ### Nvidia users
 
-All proprietary graphics drivers are not officially supported. This includes the Nvidia proprietary driver. The open source [Nouveau](https://nouveau.freedesktop.org/) driver can be used instead. Do not ask questions regarding Nvidia here. Tip: buy your hardware with open source support in mind.
+All proprietary graphics drivers are not officially supported, including the Nvidia proprietary driver. The open source [Nouveau](https://nouveau.freedesktop.org/) driver can be used instead. Do not ask questions regarding the Nvidia proprietary driver here. If you have a choice of hardware, keep open source support in mind!
 
 ### Login managers
 
