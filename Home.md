@@ -144,7 +144,7 @@ For automatic display rotation via a built-in accelerometer, see [rot8](https://
 
 [Redshift](http://jonls.dk/redshift/) adjusts the color temperature of your screen according to your surroundings. This may help your eyes hurt less if you are working in front of the screen at night. Unfortunately, Redshift does not support Wayland.
 
-However, there is a fork of Redshift called [gammastep](https://gitlab.com/chinstrap/gammastep) which does have Wayland support. On Arch Linux, it is available as an [official package](https://www.archlinux.org/packages/community/x86_64/gammastep/).
+However, there is a fork of Redshift called [gammastep](https://gitlab.com/chinstrap/gammastep) which does have Wayland support. On Arch Linux, it is available as an [official package](https://archlinux.org/packages/extra/x86_64/gammastep/).
 
 Other alternatives are [wlsunset](https://git.sr.ht/~kennylevinsen/wlsunset), [wl-gammarelay](https://github.com/jeremija/wl-gammarelay) and [wl-gammarelay-rs](https://github.com/MaxVerevkin/wl-gammarelay-rs).
 
