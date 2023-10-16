@@ -26,7 +26,7 @@ A collection of user-contributed scripts is available in [sway-contrib](https://
 Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org/xfce/xfce4-appfinder/start) and krunner work fine but the following were written with sway in mind:
 
 * [kickoff](https://github.com/j0ru/kickoff) - application launcher with a focus on performance and low latency
-* [lavalauncher](https://git.sr.ht/~leon_plickat/lavalauncher) - simple launcher for Wayland
+* ~[lavalauncher](https://git.sr.ht/~leon_plickat/lavalauncher) - simple launcher for Wayland~ (unmaintained)
 * [nwg-launchers](https://github.com/nwg-piotr/nwg-launchers) - a set of launchers: application grid, dynamic menu, button bar
 * [Ulauncher](https://ulauncher.io/) - app launcher
 * [wldash](https://sr.ht/~kennylevinsen/wldash/) - A dashboard/launcher/control-panel thing for Wayland
