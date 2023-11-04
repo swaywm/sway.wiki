@@ -85,6 +85,6 @@ decoration:backdrop {
 
 Some GTK applications running via XWayland, and some Java applications, need an XSettings daemon running in order to pick up the themes and font settings.
 
-One implementation is [xsettingsd](https://github.com/derat/xsettingsd).
+One implementation is [xsettingsd](https://codeberg.org/derat/xsettingsd).
 
 Gnome (or rather, the Gnome Settings Daemon) provides its own XSettings daemon, usually installed at `/usr/lib/xsettings`.
