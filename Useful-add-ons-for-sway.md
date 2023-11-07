@@ -61,6 +61,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [wlr-randr](https://sr.ht/~emersion/wlr-randr/) - manage outputs of a Wayland compositor.
 * [wlay](https://github.com/atx/wlay) - Graphical output management for Wayland
 * [kanshi](https://sr.ht/~emersion/kanshi/) - define output profiles that are automatically enabled and disabled on hotplug. eg, this can be used to turn a laptop's internal screen off when docked.
+* [swayrst](https://github.com/Nama/swayrst) - Save and restore your outputs, workspaces and windows
 * [persway](https://github.com/johnae/persway) - a simple sway ipc daemon
 * [fade](https://github.com/user18130814200115-2/swayscrips/tree/main/fade) - Have new windows fade in gradually. This script is alpha (get it;)) at best, you may encounter issues.
 * [way-displays](https://github.com/alex-courtis/way-displays) - Manage Your Wayland Displays
