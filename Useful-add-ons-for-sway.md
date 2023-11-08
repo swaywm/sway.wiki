@@ -213,11 +213,12 @@ connected outputs based on a set of profiles.
 ## Input Method Editors
 
 * [kime](https://github.com/Riey/kime) - [WIP] Korean IME
-* [wlanthy](https://github.com/st3r4g/wlanthy) - [WIP] simple Wayland-native Japanese input method. Born as a modification of wlhangul.
-* [amthywl](https://github.com/tadeokondrak/anthywl) - [WIP] Japanese input method for sway
+* [wlanthy](https://github.com/st3r4g/wlanthy) - [WIP] simple Wayland-native Japanese input method based on anthy
+* [anthywl](https://github.com/tadeokondrak/anthywl) - [WIP] Japanese input method for sway based on anthy
 * [wlhangul](https://github.com/emersion/wlhangul) - [WIP] A Hangul input method for Wayland.
 * [wlpinyin](https://github.com/xhebox/wlpinyin) - [WIP] experimental minimal wayland IME for Chinese
 * [wlchewing](https://github.com/xdavidwu/wlchewing) - [WIP] Wayland Chinese zhuyin input method with libchewing
+* [fcitx5](https://github.com/fcitx/fcitx5) - generic input method framework released under LGPL-2.1+
 
 ## On-screen keyboards
 
