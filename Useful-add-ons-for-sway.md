@@ -179,6 +179,7 @@ connected outputs based on a set of profiles.
 * [luastatus](https://github.com/shdown/luastatus) - Universal status bar content generator
 * [i3status-rs](https://github.com/greshake/i3status-rust) - a feature-rich and resource-friendly replacement for i3status, written in pure Rust. It provides a way to display "blocks" of system information (time, battery status, volume, etc) on the i3 bar. It is also compatible with sway.
 * [gopsuinfo](https://github.com/nwg-piotr/gopsuinfo) - prints system usage information as text for Waybar custom modules or icon/text for nwg-panel executors
+* [statusbar](https://gobytes.dev/statusbar) - A fully-featured, customizable, extensible, and well-documented content generator for swaybar/i3bar. It offers a variety of widgets, allows for integration with other generators (listed above), and makes it easy to implement your own widgets using Go.
 
 ## Widgets
 
