@@ -25,6 +25,16 @@ Alternatively, look at the package list in [Sway CI manifest](https://github.com
 
 On Debian-based distributions, library packages are commonly suffixed by `-dev`.
 
+You can install most of the packages with
+```sh
+apt build-dep sway
+```
+
+Currently you need:
+```sh
+apt install libcairo2-dev libcap-dev libdbus-1-dev libdisplay-info-dev libevdev-dev libgdk-pixbuf2.0-dev libinput-dev libjson-c-dev libliftoff-dev libpam0g-dev libpango1.0-dev libpcre2-dev libpixman-1-dev libseat-dev libsystemd-dev libwayland-dev libwayland-egl1 libwlroots-dev libxcb-ewmh-dev libxkbcommon-dev meson pkgconf scdoc tree wayland-protocols
+```
+
 ## Fedora
 
 Fedora requires installing all of the dependencies one-by-one. If a dependency is outdated, build it as a subproject (see below).
