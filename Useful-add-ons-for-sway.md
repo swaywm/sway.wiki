@@ -302,6 +302,7 @@ See also: [Screencast-Compatibility](https://github.com/emersion/xdg-desktop-por
 * [i3-fit-floats](https://gitlab.com/wef/dotfiles/-/blob/master/bin/i3-fit-floats) - manage floaters - fit in w/s; send/bring all to scratchpad; unfloat all (ie tile them) (was 'sway-fit-floats' but now also runs on i3wm)
 * [sway-new-workspace](https://github.com/nzig/sway-new-workspace) - create bindings for opening a new workspace, or moving windows to a new workspace
 * [swaycons](https://github.com/ActuallyAllie/swaycons) - display window icons with font icons
+* [sway-font-awesome](https://github.com/iguanajuice/sway-font-awesome) - Font Awesome icons in sway's title bars.
 * [i3-toolwait](https://gitlab.com/wef/dotfiles/-/blob/master/bin/i3-toolwait) - serialise apps - similar to the ancient SunOS command toolwait (was 'sway-toolwait' but now also runs on i3wm)
 
 ## Development
