@@ -22,6 +22,7 @@ To add an entry:
 | Dell S2721DGF | AMD RX 5500 XT | 48-165 Hz | 2560x1440, occasionally flickers at 48 Hz but not 72 Hz.
 | Dell S2721DGFA | AMD RX 6800 | 165 Hz | 2560x1440, no issues
 | Dell S3220DGF | AMD RX 580 | 48-164 Hz | No flickering, but image darkens at higher refresh
+| Gigabyte M32U | AMD RX 6750 XT | 48-144 Hz | 3840x2160, no issues
 | LG 27GL83A-B | AMD RX 480 | 48-144 Hz | Very occasional horizontal black bar while typing
 | LG 27GL83A-B | AMD RX 580 | 48-144 Hz | Very occasional horizontal black bar while typing
 | LG 27GL83A-B | AMD RX 5700 XT | 48-144 Hz | No flickering
