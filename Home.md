@@ -409,7 +409,7 @@ Alternatively, you could omit the `ck-launch-session` part.
 
 ### xbacklight
 
-xbacklight is, as the name would imply, a tool for X. Instead, you can use [brightnessctl](//github.com/Hummer12007/brightnessctl), [brillo](https://gitlab.com/cameronnemo/brillo), [light](//github.com/haikarainen/light) or just directly manipulate `/sys/class/backlight`.
+xbacklight is, as the name would imply, a tool for X. Instead, you can use [brightnessctl](//github.com/Hummer12007/brightnessctl), [brillo](https://gitlab.com/cameronnemo/brillo) or just directly manipulate `/sys/class/backlight`.
 
 For instance:
 
