@@ -122,7 +122,7 @@ connected outputs based on a set of profiles.
 
 ## Brightness
 * [brightnessctl](https://github.com/Hummer12007/brightnessctl/) - control device brightness
-* [light](https://github.com/haikarainen/light) - control backlights
+* ~[light](https://github.com/haikarainen/light) - control backlights~ (unmaintained) (archived)
 * [clight](https://github.com/FedeDP/Clight) - a C user daemon utility that aims to fully manage your display (And a GUI for it [clight-gui](https://github.com/nullobsi/clight-gui) )
 * [wluma](https://github.com/maximbaz/wluma) - automatically adjusts screen brightness based on the screen contents and amount of ambient light around you
 * [brillo](https://github.com/CameronNemo/brillo) - controls the brightness of backlight and LED devices on Linux.
