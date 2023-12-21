@@ -154,6 +154,7 @@ connected outputs based on a set of profiles.
 * [wsbg](https://github.com/saibier/wsbg) - Wallpaper tool with per-workspace configuration
 * [wbg](https://codeberg.org/dnkl/wbg) - Super simple wallpaper application for Wayland compositors implementing the layer-shell protocol
 * [waypaper](https://github.com/anufrievroman/waypaper) - GUI wallpaper manager for both Wayland and Xorg window managers
+* [Waypaper-Engine](https://github.com/0bCdian/Waypaper-Engine) - A graphical frontend for setting wallpapers and playlists, using [swww](https://github.com/Horus645/swww) under the hood!
 
 ## Bars & panels
 
