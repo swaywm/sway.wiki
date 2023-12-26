@@ -156,7 +156,6 @@ connected outputs based on a set of profiles.
 * [waypaper](https://github.com/anufrievroman/waypaper) - GUI wallpaper manager for both Wayland and Xorg window managers
 * [Waypaper-Engine](https://github.com/0bCdian/Waypaper-Engine) - A graphical frontend for setting wallpapers and playlists, using [swww](https://github.com/Horus645/swww) under the hood!
 * [WAT](https://github.com/faraday22/WAT) - A console based wallpaper changer made in Lua, for sway
-
 ## Bars & panels
 
 * [swaybar](https://github.com/swaywm/sway) - default bar for sway
