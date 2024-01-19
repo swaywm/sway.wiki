@@ -352,8 +352,7 @@ Also, see [[ https://github.com/swaywm/sway/wiki/Useful-add-ons-for-sway ]] for 
 
 Not yet possible with swaywm/wlroots. Please [look / get involved here](https://github.com/swaywm/sway/issues/2781).
 
-
-### Setting Environmental Variables
+## Setting environmental variables
 
 How you set variables will depend on how sway was started.
 
@@ -791,7 +790,7 @@ bindsym --locked XF86AudioLowerVolume exec wpctl set-volume @DEFAULT_AUDIO_SINK@
 bindsym --locked XF86AudioRaiseVolume exec wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%+ -l 1.2
 ```
 
-[SetEnvPage]: https://github.com/swaywm/sway/wiki/Setting-Environmental-Variables
+[SetEnvPage]: https://github.com/swaywm/sway/wiki/Setting-environmental-variables
 
 ### My screen isn't detected when plugged in
 
