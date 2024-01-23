@@ -290,7 +290,7 @@ See also: [Screencast-Compatibility](https://github.com/emersion/xdg-desktop-por
 
 ## Misc. Scripts
 
-* [i3-fit-floats](https://gitlab.com/wef/dotfiles/-/blob/master/bin/i3-fit-floats) - fits floating windows into workspace (was 'i3-fit-floats' but now also runs on i3wm)
+* [i3-fit-floats](https://gitlab.com/wef/dotfiles/-/blob/master/bin/i3-fit-floats) - fits floating windows into workspace (was 'sway-fit-floats' but now also runs on i3wm)
 * [i3-focus](https://gitlab.com/wef/dotfiles/-/blob/master/bin/i3-focus) - focus an app by name (sway app_id or X11 class) (was 'sway-focus' but now also runs on i3wm)
 * [sway-prep-xwayland]( https://gitlab.com/wef/dotfiles/-/blob/master/bin/sway-prep-xwayland) - prepare for Xwayland
 * [i3-prop](https://gitlab.com/wef/dotfiles/-/blob/master/bin/i3-prop) - show apps properties (similar to xprop) (was 'sway-prop' but now also runs on i3wm)
