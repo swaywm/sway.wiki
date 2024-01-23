@@ -242,6 +242,7 @@ connected outputs based on a set of profiles.
 * [mylock](https://gitlab.com/wef/dotfiles/-/blob/master/bin/mylock) - configure swaylock for various use-cases - safe, at-home, movie modes plus auto downloading of images
 * [chayang](https://git.sr.ht/~emersion/chayang) - gradually dim the screen
 * [swaylock-plugin](https://github.com/mstoeckl/swaylock-plugin) - a fork of swaylock which can use existing wallpaper programs to draw the lockscreen background
+* [gtklock](https://github.com/jovanlanik/gtklock) - screen locker with modules for userinfo (incl. photo), powerbar, mpris media controls, others
 
 ## Terminals
 
