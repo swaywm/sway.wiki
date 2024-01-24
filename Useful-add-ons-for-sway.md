@@ -213,6 +213,7 @@ connected outputs based on a set of profiles.
 * [waynergy](https://github.com/r-c-f/waynergy) - [WIP] implementation of a synergy client for wlroots compositors
 * [swayr](https://sr.ht/~tsdh/swayr/) - A urgent-first/LRU window and workspace switcher usable with launcher/menu programs such as wofi.
 * [wl-clip-persist](https://github.com/Linus789/wl-clip-persist) - Keep Wayland clipboard even after programs close
+* [sway-input-config](https://github.com/Sunderland93/sway-input-config) - Input device configurator for Sway, written on Qt/Python
 
 ## Input Method Editors
 
