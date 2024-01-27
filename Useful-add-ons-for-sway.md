@@ -39,7 +39,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [onagre](https://github.com/oknozor/onagre) - A [pop-launcher](https://github.com/pop-os/launcher) based application launcher for wayland and X.
 
 ## Menus
-* [wofi](https://hg.sr.ht/~scoopta/wofi) - A rofi inspired menu and launcher for wlroots compositors
+* ~[wofi](https://hg.sr.ht/~scoopta/wofi) - A rofi inspired menu and launcher for wlroots compositors~ (unmaintained)
 * [bemenu](https://github.com/Cloudef/bemenu) - dmenu replacement with Wayland support
 * [tofi](https://github.com/philj56/tofi) - Tiny dynamic menu for Wayland
 * [wlogout](https://github.com/ArtsyMacaw/wlogout) - A wayland based logout menu wlogout
