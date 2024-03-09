@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/swaywm/sway/2e951163c5a5f24fe9cf7ee348e56b09719a99a9/assets/Sway_Tree.svg" width="60pt" align="center"/>
+<img src="https://raw.githubusercontent.com/swaywm/sway/2e951163c5a5f24fe9cf7ee348e56b09719a99a9/assets/Sway_Logo%2BText_Ver4.svg" width="60pt" align="center"/>
 
 <h3 align="center">
   <a href="https://github.com/swaywm/sway/wiki">FAQ</a>
