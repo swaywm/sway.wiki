@@ -1,4 +1,4 @@
-<h3 align="center"><a href="https://sway.org"><img alt="swaywm logo (a vector graphic of a bonsai tree with shades of green, brown and red)"  src="https://raw.githubusercontent.com/swaywm/sway/2e951163c5a5f24fe9cf7ee348e56b09719a99a9/assets/Sway_Logo%2BText_Ver4.svg" width="60pt" align="center"/> </a>
+<h3 align="center"><a href="https://swaywm.org"><img alt="swaywm logo (a vector graphic of a bonsai tree with shades of green, brown and red)"  src="https://raw.githubusercontent.com/swaywm/sway/2e951163c5a5f24fe9cf7ee348e56b09719a99a9/assets/Sway_Logo%2BText_Ver4.svg" width="60pt"/> </a>
 </h3>
 
 <h3 align="center">
