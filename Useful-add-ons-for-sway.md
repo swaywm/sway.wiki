@@ -307,6 +307,7 @@ See also: [Screencast-Compatibility](https://github.com/emersion/xdg-desktop-por
 * [swaycons](https://github.com/ActuallyAllie/swaycons) - display window icons with font icons
 * [sway-font-awesome](https://github.com/iguanajuice/sway-font-awesome) - Font Awesome icons in sway's title bars.
 * [i3-toolwait](https://gitlab.com/wef/dotfiles/-/blob/master/bin/i3-toolwait) - serialise apps - similar to the ancient SunOS command toolwait (was 'sway-toolwait' but now also runs on i3wm)
+* [vim-sway-nav](https://jasoncarloscox.com/creations/vim-sway-nav/) - Seamless navigation between Sway windows and (Neo)Vim splits with the same key bindings
 
 ## Development
 * [gtk-layer-shell](https://github.com/wmww/gtk-layer-shell) - A library to write GTK applications that use Layer Shell.
