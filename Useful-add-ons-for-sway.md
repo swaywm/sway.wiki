@@ -48,7 +48,6 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [sway-launcher-desktop](https://github.com/Biont/sway-launcher-desktop) - a TUI-based launcher menu made with bash and the amazing fzf
 * [i3-menu](https://gitlab.com/wef/dotfiles/-/blob/master/bin/i3-menu) - menu generated from bindsym for learning sway keystrokes and remembering obscure ones (was 'sway-menu' but now also runs on i3wm)
 * [sway-mode](https://gitlab.com/wef/dotfiles/-/blob/master/bin/sway-mode) - Head-up-display (HUD) help while running 'modes' such as 'move-mode'
-* [wlogoutbar](https://github.com/ftphikari/wlogoutbar) - Minimal logout menu for wlroots-based compositors
 * [sway-fzfify](https://github.com/ldelossa/sway-fzfify) - a series of scripts which FZFify your sway desktop.
 * [waylogout](https://github.com/loserMcloser/waylogout) - a graphical logout/suspend/reboot/shutdown dialog inspired by oblogout and based on code from swaylock-effects.
 * [wlr-which-key](https://github.com/MaxVerevkin/wlr-which-key) - Keymap manager for wlroots-based compositors in Rust.
