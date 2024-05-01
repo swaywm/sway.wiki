@@ -96,6 +96,7 @@ connected outputs based on a set of profiles.
 * [sworkstyle](https://github.com/Lyr-7D1h/swayest_workstyle) - The main difference between this and workstyle is that this supports exact app names instead of only generic titles.
 * [wsdnames.py](https://github.com/nwg-piotr/swayinfo/blob/master/wsdnames.py) - automatically renames workspace title
 * [swaysome](https://gitlab.com/hyask/swaysome) - manage workspaces namespaced on a per-screen basis, like awesome wm.
+* [swaywsr](https://github.com/pedroscaff/swaywsr) - sway workspace renamer, a port of i3wsr for Sway written in Rust.
 
 ## Overview
 * [sov](https://github.com/milgra/sov) - Similar to [i3-overview](https://github.com/milgra/i3-overview): An overlay that shows schemas for all workspaces to make navigation in sway easier. 
