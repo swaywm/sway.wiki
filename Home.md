@@ -471,6 +471,13 @@ bindsym --to-code {
 }
 ```
 
+### Windows/KDE/gnome launcher shortcut
+
+This will toggle the launcher on a single keypress, but not if a keybind was triggered with that key.
+```
+bindsym --no-repeat --release Super_L exec pkill $launcher || $launcher
+```
+
 ### Memorize and switch target windows
 
 Configuration example:
