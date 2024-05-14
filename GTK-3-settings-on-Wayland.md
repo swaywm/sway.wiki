@@ -70,7 +70,7 @@ window {
 	box-shadow: none;
 }
 
-/** also remove shaddows */
+/** also remove shadows */
 decoration {
 	box-shadow: none;
 }
