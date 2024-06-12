@@ -646,7 +646,7 @@ For network-manager-applet, see https://wiki.archlinux.org/index.php/NetworkMana
 
 See [here](https://github.com/swaywm/sway/wiki/Running-Sway-without-systemd).
 
-### I have a multi-gpu setup (like intel+nvidia or intel+amd) and sway does not start
+### I have a multi-gpu setup (like intel+nvidia or intel+amd) and sway does not start / Some video cards cannot display / Full screen images, etc. will be corrupted
 
 Unless specified otherwise, `wlroots` will choose a card for you and you could have a similar message in sway's log:
 
