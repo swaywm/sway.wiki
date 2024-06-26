@@ -27,6 +27,7 @@ To add an entry:
 | LG 27GL83A-B | AMD RX 480 | 48-144 Hz | Very occasional horizontal black bar while typing
 | LG 27GL83A-B | AMD RX 580 | 48-144 Hz | Very occasional horizontal black bar while typing
 | LG 27GL83A-B | AMD RX 5700 XT | 48-144 Hz | No flickering
+| LG 27GL850-B | AMD RX 6600 | 48-144 Hz | 2560x1440, no issues
 | LG 27GN800-B | AMD Vega 56 | 48-144 Hz | Occasional horizontal black bar
 | LG 34GN850-B | AMD RX 5700 XT | 48-160 Hz | No flickering
 | LG 34UC88 | AMD Vega 64 | 55-75 Hz | Flickering when typing or when moving the mouse 
