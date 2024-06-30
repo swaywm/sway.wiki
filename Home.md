@@ -644,7 +644,7 @@ For network-manager-applet, see https://wiki.archlinux.org/index.php/NetworkMana
 
 ### I run a Linux distribution without systemd and sway does not start.
 
-See [here](https://github.com/swaywm/sway/wiki/Running-Sway-without-systemd).
+See [here](https://github.com/swaywm/sway/wiki/Running-Sway-with-seatd,-elogind-or-systemd%E2%80%90logind).
 
 ### I have a multi-gpu setup (like intel+nvidia or intel+amd) and sway does not start / Some video cards cannot display / Full screen images, etc. will be corrupted
 
