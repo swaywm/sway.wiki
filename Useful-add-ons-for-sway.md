@@ -191,6 +191,10 @@ connected outputs based on a set of profiles.
 * [wlclock](https://git.sr.ht/~leon_plickat/wlclock) - a digital analog clock for Wayland desktops.
 * [wlr-sunclock](https://github.com/sentriz/wlr-sunclock) - a desktop widget to show to the sun's shadows on earth.
 
+## Other shell components
+
+* [wlhc](https://git.sr.ht/~whynothugo/wlhc) (Wayland hot corners) - execute a command when the pointer touches a corner of the screen.
+
 ## Keyboard/Input
 * [swhkd](https://github.com/waycrate/swhkd) - sxhkd clone for Wayland (works on TTY and X11 too)
 * [wev](https://git.sr.ht/~sircmpwn/wev) - event debugging similar to xev for X11
