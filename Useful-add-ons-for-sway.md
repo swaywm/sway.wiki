@@ -238,6 +238,7 @@ connected outputs based on a set of profiles.
 
 ## Idle timeout
 
+* [inhibridge](https://codeberg.org/Scrumplex/inhibridge) - Maps `org.freedesktop.ScreenSaver` to logind sleep inhibition
 * [swayidle](https://github.com/swaywm/swayidle) - An idle daemon for wayland compositors
 * [wayidle](https://git.sr.ht/~whynothugo/wayidle) - Wait for a single idle timeout
 
