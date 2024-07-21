@@ -336,7 +336,7 @@ X11 tools like `scrot` do not work. Try [grim](https://sr.ht/~emersion/grim/).
 
 [Grimshot](https://github.com/OctopusET/sway-contrib) provides a simpler command line interface if you're looking for something more high level (and relies on grim and slurp internally).
 
-[shotman](https://git.sr.ht/~whynothugo/shotman) is a simple, light, modern UI for screenshooting, and also relies on the former.
+[shotman](https://git.sr.ht/~whynothugo/shotman) is a simple, light, modern UI for screenshooting, also relies on slurp for region selection, and taking screenshot of current active window only works in sway for now.
 
 [flameshot](https://flameshot.org) has a simple and inituitive GUI with various editing tools.
 
