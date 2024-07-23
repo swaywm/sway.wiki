@@ -35,3 +35,5 @@ To add an entry:
 | MSI MAG274QRF-QD | AMD RX 6750 XT | 48-165 Hz | 2560x1440 -- occasional intense flickering episodes when outside of games and not moving the mouse
 | Samsung LC49RG94 | AMD RX 580 | 48-120 Hz | 5120x1440, Flickering when moving the mouse. |
 | Samsung C27HG70 | AMD RX 6700 XT | 48-144 Hz | Flickers a lot in the monitor's "ultimate" mode (48-144 Hz), no issues in standard mode (120-144 Hz). |
+| Samsung LS49CG934SUXEN | AMD RX 6800 XT | 48-240 Hz | 5120x1440, no issues |
+| Samsung LS49CG934SUXEN | Intel A770 OC 16GB | 48-240 Hz | 5120x1440, no issues |
