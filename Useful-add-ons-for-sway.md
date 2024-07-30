@@ -51,6 +51,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [sway-fzfify](https://github.com/ldelossa/sway-fzfify) - a series of scripts which FZFify your sway desktop.
 * [waylogout](https://github.com/loserMcloser/waylogout) - a graphical logout/suspend/reboot/shutdown dialog inspired by oblogout and based on code from swaylock-effects.
 * [wlr-which-key](https://github.com/MaxVerevkin/wlr-which-key) - Keymap manager for wlroots-based compositors in Rust.
+* [sway-yasm](https://github.com/pancsta/sway-yasm) - Manage windows, workspaces, outputs, clipboard and PATH using FZF.
 
 ## Display/outputs
 
