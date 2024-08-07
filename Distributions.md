@@ -5,5 +5,5 @@ If you'd prefer Sway to come pre-installed with a more complete default configur
 - [Manjaro Sway Edition](https://github.com/manjaro-sway/manjaro-sway)
 - [openSUSEway](https://github.com/openSUSE/openSUSEway)
 - [Regolith DE](https://regolith-desktop.com/)
-- [Ubuntu Sway Remix](https://ubuntusway.com/)
 - [Sxmo](https://sxmo.org/)
+- [Ubuntu Sway Remix](https://ubuntusway.com/)
