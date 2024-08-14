@@ -15,6 +15,7 @@ To add an entry:
 | Acer XV273K | AMD RX 6700 XT | 48-120 Hz | No flickering
 | AOC Q27G2U | AMD Vega 64 | 48-144 Hz | Flickering on transitions between 48-75 Hz
 | ASUS VP28U | AMD RX 550 | 40-60 Hz | Flickering when only terminal open and typing intermittently
+| ASUS VG249 | AMD RX 6700 | 40-165 Hz | 1920x1080, no issues found
 | BenQ EL2870U | AMD RX 580 | 40-60 Hz | No flickering
 | Dell AW3423DWF | AMD RX 6800XT | 48-165 Hz | 3440x1440, Flickers on the desktop without any input, between 48-74Hz. When moving the mouse/using the keyboard, flickers much more as it transitions from a base of 48Hz to 165Hz on every input. Does not happen on Windows
 | Dell S2719DGF | AMD RX 5700XT | 40-144 Hz | 2560x1440, Flickering, especially noticeable when moving the mouse. Does not happen on a Windows boot
