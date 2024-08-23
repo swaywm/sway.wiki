@@ -221,6 +221,7 @@ connected outputs based on a set of profiles.
 * [swayr](https://sr.ht/~tsdh/swayr/) - A urgent-first/LRU window and workspace switcher usable with launcher/menu programs such as wofi.
 * [wl-clip-persist](https://github.com/Linus789/wl-clip-persist) - Keep Wayland clipboard even after programs close
 * [sway-input-config](https://github.com/Sunderland93/sway-input-config) - Input device configurator for Sway, written on Qt/Python
+* [sway-overfocus](https://github.com/korreman/sway-overfocus) - Customizable basic focus commands, so you can navigate between splits while skipping past tabs and stacks.
 
 ## Input Method Editors
 
