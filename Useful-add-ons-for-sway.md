@@ -91,6 +91,7 @@ connected outputs based on a set of profiles.
 * [wayherb](https://github.com/muevoid/Wayherb) - Wayland notifcation port of herbe - daemon-less notifications without D-Bus. Minimal and lightweight.
 * [swaync](https://github.com/ErikReider/SwayNotificationCenter) - A simple notification daemon with a notification center built with GTK
 * [salut](https://gitlab.com/snakedye/salut) - Animated mouse centric notification daemon
+* [SwayNotificationCenter](https://github.com/ErikReider/SwayNotificationCenter) - Complete notification center
 
 ## Workspaces
 * [workstyle](https://github.com/pierrechevalier83/workstyle) - dynamically rename your workspaces to indicate which programs are running in each one.
