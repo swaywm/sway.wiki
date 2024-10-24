@@ -20,7 +20,7 @@ Sway does not support X logical font description (XLFD) configuration strings. I
 
  * xbacklight (backlight management) → [brightnessctl](https://github.com/Hummer12007/brightnessctl/)
  * dunst (notification daemon) → [dunst (supports wayland)](https://github.com/dunst-project/dunst#make-parameters) / [mako](https://github.com/emersion/mako) / [fnott](https://codeberg.org/dnkl/fnott) / [swaync](https://github.com/ErikReider/SwayNotificationCenter)
- * feh (wallpaper setting) → sway output configuration, see `man 5 sway-output` (or ~[oguri](https://github.com/vilhalmer/oguri)~ [swww](https://github.com/Horus645/swww), which supports animated wallpapers)
+ * feh (wallpaper setting) → sway output configuration, see `man 5 sway-output` (or ~[oguri](https://github.com/vilhalmer/oguri)~ [swww](https://github.com/Horus645/swww), which supports animated wallpapers), [wbg](https://codeberg.org/dnkl/wbg)
  * scrot (screenshot) → [grim](https://github.com/emersion/grim) + [slurp](https://github.com/emersion/slurp) (or [grimshot](https://github.com/OctopusET/sway-contrib), which wraps around both).
  * picom / compton / xcompmgr (compositor) → built in
  * unclutter (hiding cursor after some time) → `seat <name> hide_cursor <timeout>`
