@@ -38,3 +38,4 @@ To add an entry:
 | Samsung C27HG70 | AMD RX 6700 XT | 48-144 Hz | Flickers a lot in the monitor's "ultimate" mode (48-144 Hz), no issues in standard mode (120-144 Hz). |
 | Samsung LS49CG934SUXEN | AMD RX 6800 XT | 48-240 Hz | 5120x1440, no issues |
 | Samsung LS49CG934SUXEN | Intel A770 OC 16GB | 48-240 Hz | 5120x1440, no issues |
+| Samsung G80SD | AMD RX 7800XT | 48-240 Hz | 3840x2160, Only able to select up to 120hz, heavy flickering unless gpu power mode is set to high |
