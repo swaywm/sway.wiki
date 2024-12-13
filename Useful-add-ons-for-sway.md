@@ -135,6 +135,7 @@ connected outputs based on a set of profiles.
 * ~[wlr-brightness](https://github.com/mherzberg/wlr-brightness) - adjust the brightness of your screen~ (unmaintained) (archived)
 * [wl-gammarelay](https://github.com/jeremija/wl-gammarelay) - a daemon with D-Bus interface to control display color temperature and brightness
 * [wl-gammarelay-rs](https://github.com/MaxVerevkin/wl-gammarelay-rs) - a daemon with D-Bus interface to control display color temperature and brightness written in Rust
+* [lumactl](https://github.com/danyspin97/lumactl) - control backlight and external monitor brightness (via DDC)
 
 ## Gamma
 * [wl-gammactl](https://github.com/mischw/wl-gammactl) - Small GTK GUI application to set contrast, brightness and gamma
