@@ -132,7 +132,7 @@ connected outputs based on a set of profiles.
 * [clight](https://github.com/FedeDP/Clight) - a C user daemon utility that aims to fully manage your display (And a GUI for it [clight-gui](https://github.com/nullobsi/clight-gui) )
 * [wluma](https://github.com/maximbaz/wluma) - automatically adjusts screen brightness based on the screen contents and amount of ambient light around you
 * [brillo](https://github.com/CameronNemo/brillo) - controls the brightness of backlight and LED devices on Linux.
-* [wlr-brightness](https://github.com/mherzberg/wlr-brightness) - adjust the brightness of your screen
+* ~[wlr-brightness](https://github.com/mherzberg/wlr-brightness) - adjust the brightness of your screen~ (unmaintained) (archived)
 * [wl-gammarelay](https://github.com/jeremija/wl-gammarelay) - a daemon with D-Bus interface to control display color temperature and brightness
 * [wl-gammarelay-rs](https://github.com/MaxVerevkin/wl-gammarelay-rs) - a daemon with D-Bus interface to control display color temperature and brightness written in Rust
 
