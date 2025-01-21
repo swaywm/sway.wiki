@@ -73,12 +73,12 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 connected outputs based on a set of profiles.
 
 ## Image viewers
-* [pqiv](https://github.com/phillipberndt/pqiv) - A powerful GTK 3 based command-line image viewer with a minimal UI.
-* [imv](https://sr.ht/~exec64/imv/) - command line image viewer intended for use with tiling window managers. It currently [does not support fractional scaling](https://todo.sr.ht/~exec64/imv/70).
-* [mvi](https://github.com/occivink/mpv-image-viewer) - A command line image viewer utilizing mpv
-* [ucollage](https://github.com/ckardaris/ucollage) - An extensible command line image viewer inspired by vim.
-* [swayimg](https://github.com/artemsen/swayimg) - image viewer for Sway/Wayland
-* [vimiv](https://github.com/karlch/vimiv) - An image viewer with vim-like keybindings.
+* [pqiv](https://github.com/phillipberndt/pqiv) - Powerful GTK 3 based command-line image viewer with a minimal UI.
+* [imv](https://sr.ht/~exec64/imv/) - Command line image viewer intended for use with tiling window managers. Currently [does not support fractional scaling](https://todo.sr.ht/~exec64/imv/70).
+* [mvi](https://github.com/occivink/mpv-image-viewer) - Command line image viewer utilizing mpv
+* [ucollage](https://github.com/ckardaris/ucollage) - Extensible command line image viewer inspired by vim.
+* [swayimg](https://github.com/artemsen/swayimg) - Image viewer for Sway/Wayland
+* [vimiv](https://github.com/karlch/vimiv) - Image viewer with vim-like keybindings.
 
 > TIP: The `kitty` [terminal](#terminals) emulator has a built-in image viewer, [icat](https://sw.kovidgoyal.net/kitty/kittens/icat/).
 
