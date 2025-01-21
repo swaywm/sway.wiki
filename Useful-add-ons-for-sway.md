@@ -74,7 +74,7 @@ connected outputs based on a set of profiles.
 
 ## Image viewers
 * [pqiv](https://github.com/phillipberndt/pqiv) - A powerful GTK 3 based command-line image viewer with a minimal UI.
-* [imv](https://sr.ht/~exec64/imv/) - imv is a command line image viewer intended for use with tiling window managers.
+* [imv](https://sr.ht/~exec64/imv/) - command line image viewer intended for use with tiling window managers. It currently [does not support fractional scaling](https://todo.sr.ht/~exec64/imv/70).
 * [mvi](https://github.com/occivink/mpv-image-viewer) - A command line image viewer utilizing mpv
 * [ucollage](https://github.com/ckardaris/ucollage) - An extensible command line image viewer inspired by vim.
 * [swayimg](https://github.com/artemsen/swayimg) - image viewer for Sway/Wayland
