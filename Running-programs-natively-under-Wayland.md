@@ -78,7 +78,7 @@ flatpak [--user] override --socket=wayland [your-app]
 
 Wayland needs to be selected at compile-time. Arch users can install `glfw-wayland`.
 
-GLFW >= 3.4 (not released yet) adds the ability to support both x11 and wayland and automatically detect & select one at run-time.
+GLFW >= 3.4 adds the ability to support both x11 and wayland and automatically detect & select one at run-time.
 
 ## Java under Xwayland
 
