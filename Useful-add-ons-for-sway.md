@@ -109,8 +109,9 @@ connected outputs based on a set of profiles.
 
 ## Layouts
 * [autotiling](https://github.com/nwg-piotr/autotiling) - switch the layout splith/splitv depending on the currently focused window dimensions.
+* [autotiling-rs](https://github.com/ammgws/autotiling-rs) - Same idea as autotiling but implemented as a single binary instead of a python script.
 * [swaymonad](https://github.com/nicolasavru/swaymonad) - an auto-tiler that implements Xmonad-like layouts.
-* [papersway](https://spwhitton.name/tech/code/papersway/) - PaperWM-style scrollable window management for Sway/i3wm
+* [papersway](https://spwhitton.name/tech/code/papersway/) - PaperWM-style scrollable window management for sway/i3wm.
 
 ## Screenshot
 * [grim](https://git.sr.ht/~emersion/grim/) - grab images from a Wayland compositor
