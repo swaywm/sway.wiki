@@ -16,7 +16,7 @@ LibreOffice should select Wayland by default. (If not, try `SAL_USE_VCLPLUGIN=gt
 
 ## Qt5
 
-Wayland is used by default if `XDG_SESSION_TYPE=wayland` is set (i.e. if you use a display manager). If not:
+Wayland is used by default if `XDG_SESSION_TYPE=wayland` is set, which sway does automatically (via [wlroots session.c](https://gitlab.freedesktop.org/wlroots/wlroots/-/blob/master/backend/session/session.c?ref_type=heads)). If not:
 
 ```shell
 QT_QPA_PLATFORM=wayland-egl
