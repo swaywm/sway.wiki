@@ -452,7 +452,7 @@ Because French number keys only produce numbers when Shift is pressed (or Caps L
     bindsym $mod+quotedbl workspace number 3
     bindsym $mod+apostrophe workspace number 4
     bindsym $mod+parenleft workspace number 5
-    bindsym $mod+6 workspace number 6
+    bindsym $mod+minus workspace number 6
     bindsym $mod+egrave workspace number 7
     bindsym $mod+underscore workspace number 8
     bindsym $mod+ccedilla workspace number 9
@@ -464,7 +464,7 @@ Because French number keys only produce numbers when Shift is pressed (or Caps L
     bindsym $mod+Shift+quotedbl move container to workspace number 3
     bindsym $mod+Shift+apostrophe move container to workspace number 4
     bindsym $mod+Shift+parenleft move container to workspace number 5
-    bindsym $mod+Shift+6 move container to workspace number 6
+    bindsym $mod+Shift+minus move container to workspace number 6
     bindsym $mod+Shift+egrave move container to workspace number 7
     bindsym $mod+Shift+underscore move container to workspace number 8
     bindsym $mod+Shift+ccedilla move container to workspace number 9
