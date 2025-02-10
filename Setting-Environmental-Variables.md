@@ -25,13 +25,13 @@ Example for `/etc/environment` consisting of the same variable/value:
 QT_QPA_PLATFORMTHEME=qt5ct
 ```
 
-You could also edit `~/.pam_environment` the same way you would with `/etc/environment`, however that is deprecated since PAM 1.5.0 and will likely be removed at some point in the future. Therefore, this method is discouraged. See [their changelog][webref3].
+~You could also edit `~/.pam_environment` the same way you would with `/etc/environment`~, however that is deprecated since PAM 1.5.0 and has been removed. Therefore, this method is discouraged. See [their changelog][webref3].
 
 For more information about this approach, see [this ArchWiki page][webref4].
 
 ### Set the Sway Config
 Technically, you could set them in your sway config.
-<!-- er... mind explaining how, or giving an example? -AtlasC0R3 -->
+<!-- er... mind explaining how, or giving an example? -AtlasC0R3 -dongdigua -->
 
 ## Login Shell
 If you launch sway from your login shell, your ~/.zprofile or ~/.profile should work.
@@ -42,7 +42,7 @@ This will not work with some login managers.
 
 For more info: ```man environment.d```  
 
-[Example with sddm as login manager][webref2]
+[Example with sddm as login manager][webref2], GDM also support environment.d
 
 
 [webref1]: https://www.reddit.com/r/swaywm/comments/eewutx/how_to_set_environment_variables_before_starting/
