@@ -310,3 +310,17 @@ i3.on('window::focus', on_window_focus)
 i3.main()
 ```
 
+# Use a Trackball to Scroll
+
+If you use a trackball as the pointer device, it is often tempting to use it also for scrolling. This can be achieved via a combination of 3 input options: `scroll_method`, `scroll_button`, and `scroll_button_lock`. Below is an example for the Elecom Deft Pro Trackball:
+
+```
+input "1390:306:ELECOM_TrackBall_Mouse_DEFT_Pro_TrackBall" {
+  # Pressing BTN_TASK (the button above the Bluetooth/wireless switch, behind the left-click button) toggles scrolling with the trackball.
+  scroll_method on_button_down
+  # To use another button, use `libinput debug-events` to find out the key code and replace BTN_TASK with it.
+  scroll_button BTN_TASK
+  # Comment out the following line if you prefer using the trackball to scroll when holding down BTN_TASK
+  scroll_button_lock enabled
+}
+```
