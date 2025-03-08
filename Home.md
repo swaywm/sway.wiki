@@ -18,7 +18,7 @@ All proprietary graphics drivers are not officially supported, including the Nvi
 
 Some login managers support Wayland, and others don't. If you have issues starting sway and you use a login manager, your first step should be disabling the login manager and running sway as described by `man 1 sway`. If it does not work, report the bug to your login manager, not to sway.
 
-- For a small list of compatible login managers, see the [login manager list on the useful addons page](https://github.com/swaywm/sway/wiki/Useful-add-ons-for-sway#login-managers).
+For a small list of compatible login managers, see the [login manager list on the useful addons page](https://github.com/swaywm/sway/wiki/Useful-add-ons-for-sway#login-managers).
 
 You can start sway automatically without a login manager, for example, by adding this to your `.bash_profile` (`.zlogin` or `.zprofile` for Zsh):
 
