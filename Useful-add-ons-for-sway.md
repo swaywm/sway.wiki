@@ -10,8 +10,6 @@ An extensible `Guile` scheme bindings for sway with easy to configure modules to
 
 ## Login managers
 
-:warning: Notice: login managers are not officially supported by the Sway developers.
-
 * [greetd](https://git.sr.ht/~kennylevinsen/greetd) - a minimal and flexible login manager daemon
   * [gtkgreet](https://git.sr.ht/~kennylevinsen/gtkgreet) - a minimal gtk based login manager
   * [qtgreet](https://gitlab.com/marcusbritanicus/QtGreet) - a fancy qt based login manager
