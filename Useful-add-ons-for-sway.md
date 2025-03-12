@@ -337,7 +337,7 @@ See also: [Screencast-Compatibility](https://github.com/emersion/xdg-desktop-por
 * https://github.com/ammgws/letssway
 * https://wiki.archlinux.org/index.php/Sway
 * https://gitlab.freedesktop.org/wlroots/wlr-protocols/-/wikis/home
-* https://github.com/natpen/awesome-wayland
+* https://github.com/rcalixte/awesome-wayland
 
 ## Contributing
 
