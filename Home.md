@@ -381,7 +381,7 @@ More details [here.][SetEnvPage]
 
 ### Before asking questions...
 
-Update both sway and wlroots and then try again. Look through [known issues](https://github.com/swaywm/sway/issues) in sway and [known issues](https://github.com/swaywm/wlroots/issues) in wlroots. Did you read the man pages? Start with `man sway`. Read your config file, too. And read the log.
+Update both sway and wlroots and then try again. Look through [known issues](https://github.com/swaywm/sway/issues) in sway and [known issues](https://gitlab.freedesktop.org/wlroots/wlroots/-/issues) in wlroots. Did you read the man pages? Start with `man sway`. Read your config file, too. And read the log.
 
 ### How do I get rid of title bars on applications?
 
