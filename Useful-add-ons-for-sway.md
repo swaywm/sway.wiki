@@ -273,6 +273,7 @@ connected outputs based on a set of profiles.
 * [Ate](https://github.com/andir/ate) - Awesome terminal emulator
 * [Germinal](https://github.com/Keruspe/Germinal) - Minimalist vte-based terminal emulator
 * [Havoc](https://github.com/ii8/havoc) - A minimal terminal emulator for Wayland
+* [wraith](https://github.com/gabydd/wraith) — Wayland runtime for ghosttty
 * [wterm](https://github.com/majestrate/wterm) - An st fork for wayland
 
 ## VNC/RDP/SPICE
