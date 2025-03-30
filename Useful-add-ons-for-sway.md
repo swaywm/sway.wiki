@@ -195,6 +195,7 @@ connected outputs based on a set of profiles.
 * [Eww](https://github.com/elkowar/eww) - standalone widget system made in Rust that allows you to implement your own, custom widgets
 * [Gsimplecal](https://github.com/dmedvinsky/gsimplecal) - lightweight calendar applet written in C++ using GTK.
 * [wlclock](https://git.sr.ht/~leon_plickat/wlclock) - digital analog clock for Wayland desktops.
+* [wl-binclock](https://github.com/dongdigua/wl-binclock) -  colorful binary clock for wayland.
 * [wlr-sunclock](https://github.com/sentriz/wlr-sunclock) - desktop widget to show to the sun's shadows on earth.
 
 ## Other shell components
