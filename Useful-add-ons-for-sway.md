@@ -189,6 +189,7 @@ connected outputs based on a set of profiles.
 * [gopsuinfo](https://github.com/nwg-piotr/gopsuinfo) - prints system usage information as text for Waybar custom modules or icon/text for nwg-panel executors
 * [statusbar](https://gobytes.dev/statusbar) - fully-featured, customizable, extensible, and well-documented content generator for swaybar/i3bar. It offers a variety of widgets, allows for integration with other generators (listed above), and makes it easy to implement your own widgets using Go.
 * [swaybar-commander](https://jasoncarloscox.com/creations/swaybar-commander/) - status command for swaybar that uses the swaybar-protocol to independently update user-defined content blocks
+* [ipc_bar](https://github.com/flowthentic/ipc_bar) - IPC bar BASH content generator
 
 ## Widgets
 * [AGS](https://github.com/Aylur/ags) (Aylur's Gtk Shell) - Library built for [GJS](https://gitlab.gnome.org/GNOME/gjs) (Gnome JavaScript) to allow defining GTK widgets in a declarative way.
