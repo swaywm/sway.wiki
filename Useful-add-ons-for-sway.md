@@ -126,6 +126,9 @@ connected outputs based on a set of profiles.
 * [sway-screenshot](https://github.com/Gustash/sway-screenshot) - Utility to easily take screenshot in swaywm using your mouse
 * [hyprpicker](https://github.com/hyprwm/hyprpicker) - wlroots-compatible Wayland color picker
 
+## Screen magnifiers/zoomer
+* [woomer](https://github.com/coffeeispower/woomer) - Zoomer application for Wayland inspired by tsoding's boomer
+
 ## Brightness
 * [brightnessctl](https://github.com/Hummer12007/brightnessctl/) - control device brightness
 * ~[light](https://github.com/haikarainen/light) - control backlights~ (unmaintained) (archived)
