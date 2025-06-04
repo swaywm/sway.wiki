@@ -142,6 +142,8 @@ output eDP1 pos 1600 0 res 1920x1080
 
 Note that the x-pos of eDP1 is 1600 = 3200/2.
 
+XWayland application may appear blurry on scaled outputs (see [#2966](https://github.com/swaywm/sway/issues/2966)). One workaround for that is to disable built-in XWayland (with `xwayland disabled`) and use [xwayland-satellite](https://github.com/Supreeeme/xwayland-satellite) that effectively disables scaling for XWayland applications starting from [v0.6](https://github.com/Supreeeme/xwayland-satellite/releases/tag/v0.6).
+
 **Fractional scaling**
 
 Fractional scaling is supported but is not recommended. Your display does not have fractional pixels - and if you enable fractional scaling we cannot display your windows faithfully and your image quality will be degraded, for clients that do not report HiDPI surfaces (including all XWayland clients, but usually does not include modern versions of Wayland-native GUI toolkits). If you use many such programs, you should instead choose the integer scale factor appropriate for your display and configure your software's font size as necessary. If you still want to use fractional scaling, it is as simple as e.g. `output <name> scale 1.5`.
