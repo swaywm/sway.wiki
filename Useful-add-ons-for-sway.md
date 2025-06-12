@@ -17,7 +17,7 @@ An extensible `Guile` scheme bindings for sway with easy to configure modules to
   * [wlgreet](https://git.sr.ht/~kennylevinsen/wlgreet) - wayland login manager
   * [regreet](https://github.com/rharish101/ReGreet) - Clean and customizable greeter for greetd
 * [emptty](https://github.com/tvrzna/emptty/) - dead simple CLI Display Manager on TTY
-* [Ly](https://github.com/nullgemm/ly) - lightweight TUI (ncurses-like) display manager
+* [Ly](https://codeberg.org/AnErrupTion/ly) - lightweight TUI (ncurses-like) display manager
 * [autologin](https://git.sr.ht/~kennylevinsen/autologin) - automatically logs into the configured user; perfect for computers with a single user and another method of startup authentication (like encrypted hard-drive)
 * [uwsm](https://github.com/Vladimir-csp/uwsm) - Universal Wayland Session Manager that wraps sway (or other compositors) into systemd units. Supports integrating into login shell, XDG autostart, environment management, launching applications in units. Extendable with plugins.
 
