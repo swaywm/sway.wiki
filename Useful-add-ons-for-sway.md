@@ -128,6 +128,7 @@ connected outputs based on a set of profiles.
 
 ## Screen magnifiers/zoomer
 * [woomer](https://github.com/coffeeispower/woomer) - Zoomer application for Wayland inspired by tsoding's boomer
+* [hyprmag](https://github.com/SIMULATAN/hyprmag) - A wlroots-compatible Wayland screen magnifier with basic customization options.
 
 ## Brightness
 * [brightnessctl](https://github.com/Hummer12007/brightnessctl/) - control device brightness
