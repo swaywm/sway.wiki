@@ -56,6 +56,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 
 ## Display/outputs
 
+* [qkdisplays](https://github.com/tamirzb/qkdisplays) - A helper tool for quickly configuring a multi-monitor setup, built with tiled window managers in mind
 * [wob](https://github.com/francma/wob) - lightweight overlay volume/backlight/progress/anything bar for Wayland.
 * [mywob](https://gitlab.com/wef/dotfiles/-/blob/master/bin/mywob) - autostarts wob(1)
 * [wdisplays](https://github.com/artizirk/wdisplays) - GUI display configurator for wlroots compositors [like arandr(1)] (Mirror since the [upstream](https://github.com/cyclopsian/wdisplays) has been deleted)
