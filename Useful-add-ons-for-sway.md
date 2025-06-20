@@ -76,7 +76,8 @@ connected outputs based on a set of profiles.
 * [mvi](https://github.com/occivink/mpv-image-viewer) - Command line image viewer utilizing mpv
 * [ucollage](https://github.com/ckardaris/ucollage) - Extensible command line image viewer inspired by vim.
 * [swayimg](https://github.com/artemsen/swayimg) - Image viewer for Sway/Wayland
-* [vimiv](https://github.com/karlch/vimiv) - Image viewer with vim-like keybindings.
+* ~[vimiv](https://github.com/karlch/vimiv) - Image viewer with vim-like keybindings. (deprecated)~
+* [vimiv-qt](https://github.com/karlch/vimiv-qt) - Image viewer with vim-like keybindings using Qt. (Future of vimiv)
 
 > TIP: The `kitty` [terminal](#terminals) emulator has a built-in image viewer, [icat](https://sw.kovidgoyal.net/kitty/kittens/icat/).
 
