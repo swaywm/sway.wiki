@@ -14,8 +14,6 @@
 </h3>
 
 <h3 align="center">
-
-Test
   <a href="https://github.com/swaywm/sway/wiki/Development-Setup">Development setup</a>
 </h3>
 
