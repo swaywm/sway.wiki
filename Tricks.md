@@ -278,6 +278,12 @@ bindsym $mod+Mod1+y      exec clipman clear --tool rofi
 bindsym $mod+Ctrl+y      exec : | wl-copy -p
 ```
 
+References:
+* https://github.com/bugaevc/wl-clipboard (for `wl-paste` / `wl-copy`)
+* https://github.com/chmouel/clipman (for `clipman`)
+
+
+
 # Increase scroll speed on some apps
 
 This script set 6x scroll speed only if app like chromium is focused, require https://github.com/acrisci/i3ipc-python.
