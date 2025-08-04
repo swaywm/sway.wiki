@@ -71,6 +71,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 connected outputs based on a set of profiles.
 
 ## Image viewers
+* [Oculante](https://github.com/woelper/oculante) - Hardware accelerated image viewer with broad format support and basic editing features.
 * [pqiv](https://github.com/phillipberndt/pqiv) - Powerful GTK 3 based command-line image viewer with a minimal UI.
 * [imv](https://sr.ht/~exec64/imv/) - Command line image viewer intended for use with tiling window managers. Currently [does not support fractional scaling](https://todo.sr.ht/~exec64/imv/70).
 * [mvi](https://github.com/occivink/mpv-image-viewer) - Command line image viewer utilizing mpv
