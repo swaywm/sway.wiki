@@ -156,6 +156,7 @@ connected outputs based on a set of profiles.
 
 ## Wallpaper
 * [swaybg](https://github.com/swaywm/swaybg) - Wallpaper tool
+* [sw_swaybg](https://github.com/pd2s/sw/tree/master/examples/sw_swaybg) - Feature-compatible with original swaybg. Supports more image formats, has fewer dependencies, more cpu-efficient.
 * [azote](https://github.com/nwg-piotr/azote) - Wallpaper and colour manager for Sway, i3 and some other WMs
 * [wallutils](https://github.com/xyproto/wallutils) - wallpaper manager
 * [glpaper](https://hg.sr.ht/~scoopta/glpaper) - wallpaper program that allows you to render glsl shaders as your wallpaper
@@ -173,6 +174,7 @@ connected outputs based on a set of profiles.
 ## Bars & panels
 
 * [swaybar](https://github.com/swaywm/sway) - default bar for sway
+* [sw_swaybar](https://github.com/pd2s/sw/tree/master/examples/sw_swaybar) - Almost feature-compatible with original swaybar. Supports tray dbusmenu. Has fewer dependencies, more cpu-efficient.
 * [waybar](https://github.com/Alexays/Waybar) - Highly customizable Wayland bar for Sway
 * [yambar](https://codeberg.org/dnkl/yambar) - lightweight and configurable status panel
 * [rootbar](https://hg.sr.ht/~scoopta/rootbar) - bar for wlroots based wayland compositors such as sway
