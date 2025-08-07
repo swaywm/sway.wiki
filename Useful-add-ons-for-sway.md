@@ -176,7 +176,7 @@ connected outputs based on a set of profiles.
 * [swaybar](https://github.com/swaywm/sway) - default bar for sway
 * [sw_swaybar](https://github.com/pd2s/sw/tree/master/examples/sw_swaybar) - Almost feature-compatible with original swaybar. Supports tray dbusmenu. Has fewer dependencies, more cpu-efficient.
 * [waybar](https://github.com/Alexays/Waybar) - Highly customizable Wayland bar for Sway
-* [yambar](https://codeberg.org/dnkl/yambar) - lightweight and configurable status panel
+* ~~[yambar](https://codeberg.org/dnkl/yambar) - lightweight and configurable status panel~~ (archived)
 * [rootbar](https://hg.sr.ht/~scoopta/rootbar) - bar for wlroots based wayland compositors such as sway
 * [rwaybar](https://github.com/danieldg/rwaybar)  - bar with configurable widgets and transparent overlay support
 * [wapanel](https://github.com/Firstbober/wapanel) - Simple panel for Wayland with decent XFCE-like applets
