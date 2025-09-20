@@ -323,7 +323,6 @@ See also: [Screencast-Compatibility](https://github.com/emersion/xdg-desktop-por
 * [i3-focus](https://gitlab.com/wef/dotfiles/-/blob/master/bin/i3-focus) - focus an app by name (sway app_id or X11 class) (was 'sway-focus' but now also runs on i3wm)
 * [sway-prep-xwayland]( https://gitlab.com/wef/dotfiles/-/blob/master/bin/sway-prep-xwayland) - prepare for Xwayland
 * [i3-prop](https://gitlab.com/wef/dotfiles/-/blob/master/bin/i3-prop) - show apps properties (similar to xprop) (was 'sway-prop' but now also runs on i3wm)
-* [i3-run-or-raise](https://gitlab.com/wef/dotfiles/-/blob/master/bin/i3-run-or-raise) - focus an existing app or run it otherwise (was 'sway-run-or-raise' but now also runs on i3wm)
 * [sway-select-window](https://gitlab.com/wef/dotfiles/-/blob/master/bin/sway-select-window) - use bemenu/rofi/wofi to go to a running app
 * [sway-start](https://gitlab.com/wef/dotfiles/-/blob/master/bin/sway-start) - startup sway from the console
 * [i3-track-firefox](https://gitlab.com/wef/dotfiles/-/blob/master/bin/i3-track-firefox) - watch firefox (and other apps) and bind Shift-Insert to paste PRIMARY selection (was 'i3-track-firefox' but now also runs on i3wm)
