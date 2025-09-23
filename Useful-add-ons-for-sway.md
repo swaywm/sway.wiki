@@ -106,6 +106,7 @@ connected outputs based on a set of profiles.
 
 ## Overview
 * [sov](https://github.com/milgra/sov) - Similar to [i3-overview](https://github.com/milgra/i3-overview): An overlay that shows schemas for all workspaces to make navigation in sway easier. 
+* [exposway](https://github.com/RadioNoiseE/exposway) - Similar to MacOS X Exposé. Provides an overview of all windows.
 
 ## Layouts
 * [autotiling](https://github.com/nwg-piotr/autotiling) - switch the layout splith/splitv depending on the currently focused window dimensions.
