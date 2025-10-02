@@ -65,7 +65,7 @@ cd sway
 git clone https://gitlab.freedesktop.org/wlroots/wlroots.git subprojects/wlroots
 
 # Build sway and wlroots
-meson build/
+meson setup build/
 ninja -C build/
 
 # Start sway
@@ -132,14 +132,14 @@ Execute `source ~/.profile` to update the variables for your current terminal se
 
 You're now ready to compile wlroots, which is the Wayland compositor library used by sway. 
 * Clone the [`wlroots`](https://gitlab.freedesktop.org/wlroots/wlroots/) repository with git
-* Execute `meson build`, which will create the `build` directory
+* Execute `meson setup build`, which will create the `build` directory
 * Execute `ninja -C build` to build
 * Execute `sudo ninja -C build install` to install
 * Verify that either `/usr/local/lib` or `/usr/local/lib64` contain `libwlroots.so`
 
 Now that wlroots is built and installed, you can build sway.
 * Clone the [`sway`](https://github.com/swaywm/sway) repository with git
-* Execute `meson build`, which will create the `build` directory
+* Execute `meson setup build`, which will create the `build` directory
 * Execute `ninja -C build` to build 
 * Execute `sudo ninja -C build install` to install 
 * Verify that `/usr/local/bin` contains the `sway`, `swaybar`, `swaylock`, etc. binaries
