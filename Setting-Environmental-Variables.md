@@ -16,7 +16,7 @@ Environment variables are inherited from the process that starts sway. You need 
 
 ## Display Manager
 
-It depends. In addition to the other mechanisms described below, which your Display manager (GDM/SDDM/LightDM/etc') may or may not support, it may also source environment files from other locations, like your `.profile`, `.xprofile` or `.zprofile` files. It depends on the manager, and quite possibly on the whims of the packager who maintains its package in your distro.
+Solution depends on both your DM and distro. In addition to the other mechanisms described below, which your Display manager (GDM/SDDM/LightDM/etc') may or may not support, it may also source environment files from other locations, like your `.profile`, `.xprofile` or `.zprofile` files. It depends on the manager, and quite possibly on the whims of the packager who maintains its package in your distro.
 
 ## Systemd / environment.d
 
