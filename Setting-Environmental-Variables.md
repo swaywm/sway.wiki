@@ -25,7 +25,7 @@ Example for `/etc/environment` consisting of the same variable/value:
 QT_QPA_PLATFORMTHEME=qt5ct
 ```
 
-~You could also edit `~/.pam_environment` the same way you would with `/etc/environment`~, however that is deprecated since PAM 1.5.0 and has been removed. Therefore, this method is discouraged. See [their changelog][webref3].
+~You could also edit `~/.pam_environment` the same way you would with `/etc/environment`~, however this is disabled by default since [PAM 1.4.0][webref3a], and slated for removal since [PAM 1.5.0][webref3b] (2020). It is recommended that you do not rely on it.
 
 For more information about this approach, see [this ArchWiki page][webref4].
 
@@ -47,5 +47,6 @@ For more info: ```man environment.d```
 
 [webref1]: https://www.reddit.com/r/swaywm/comments/eewutx/how_to_set_environment_variables_before_starting/
 [webref2]: https://github.com/gdamjan/sway-setup
-[webref3]: https://github.com/linux-pam/linux-pam/releases/tag/v1.5.0
+[webref3a]: https://github.com/linux-pam/linux-pam/releases/tag/v1.4.0
+[webref3b]: https://github.com/linux-pam/linux-pam/releases/tag/v1.5.0
 [webref4]: https://wiki.archlinux.org/title/Environment_variables#Using_pam_env
