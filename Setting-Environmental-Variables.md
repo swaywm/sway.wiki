@@ -1,6 +1,6 @@
 
 How you set variables will depend on how sway was started. 
-The explanation below was based on these [sources][webref1]
+The explanation below was based in part on these [sources][webref1], with further details added by contributors to this wiki page.
 
 Environment variables are inherited from the process that starts sway. You need to set variables there.
 
