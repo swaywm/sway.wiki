@@ -10,9 +10,11 @@ Environment variables are inherited from the process that starts sway. You need 
 - systemd user service: use the EnvironmentFile= key and an environment file.
 - Distro-specific mechanisms.
 
-## Login Manager
+## Display/Login Manager
 
-### PAM
+It depends. In addition to the other mechanisms described below, which your Display/Login manager (GDM/SDDM/LightDM/etc') may or may not support, it may also source environment files from other locations, like your `.profile`, `.xprofile` or `.zprofile` files. It depends on the manager, and quite possibly on the whims of the packager who maintains its package in your distro.
+
+## PAM
 You can set environment variables through `pam_env`, however they will be set system-wide, including across different sessions and users.  
 There are two ways you can configure PAM to load environment variables, by editing `/etc/security/pam_env.conf` or `/etc/environment`.
 
