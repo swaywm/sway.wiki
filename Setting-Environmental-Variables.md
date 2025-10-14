@@ -86,10 +86,9 @@ Tested on: FC42 (vanilla desktop, not a spin), using LightDM. (Oct 2025)
 
 ## Setting Variables in the Sway Config does NOT work
 
-Variables defines in the sway config file via `set $foo bar`, are unrelated to environment variables. 
-You cannot define env variables this way.
+Variables defines in the sway config file via `set $foo bar` have nothing to do with process environment variables. You **cannot** define env variables this way.
 
-Calling `exec sh -c 'export FOO=bar'` only defines an env var in a sub-shell that immediately exits. This has no effect on any processes launched later.
+Also, calling `exec sh -c 'export FOO=bar'` only defines an environment variable in a sub-shell that immediately exits. This has no effect on anything.
 
 
 [webref1]: https://www.reddit.com/r/swaywm/comments/eewutx/how_to_set_environment_variables_before_starting/
