@@ -57,9 +57,10 @@ Certain session scripts may also read these files, but it varies.
 
 ## Setting Variables in the Sway Config does NOT work
 
-Note: Using `set $foo bar` in the sway config does not define environment variables.
+Variables defines in the sway config file via `set $foo bar`, are unrelated to environment variables. 
+You cannot define env variables this way.
 
-Note: Calling `exec sh -c 'export FOO=bar'` only defines an env var in a subshell the immediately returns. This has no effect on processes that launched subsequently.
+Calling `exec sh -c 'export FOO=bar'` only defines an env var in a sub-shell that immediately exits. This has no effect on any processes launched later.
 
 
 [webref1]: https://www.reddit.com/r/swaywm/comments/eewutx/how_to_set_environment_variables_before_starting/
