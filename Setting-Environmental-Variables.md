@@ -9,7 +9,8 @@ Environment variables are inherited from the process that starts sway. You need 
 - systemd / environment.d: use the EnvironmentFile= key and an environment file.
 - PAM
 - login shell: export them there before launching sway.
-- Distro-specific solutions.
+- Distro-specific solutions:
+    - Fedora
 
 ## Display/Login Manager
 
