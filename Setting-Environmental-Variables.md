@@ -34,10 +34,13 @@ For more information about this approach, see [this ArchWiki page][webref4].
 
 ## Systemd / environment.d
 
-systemd provides the [environment.d][webref-envd] mechanism, which allows you to set both system-wide, and per-user environment variables. However, these variables may or may not visible by processes launched inside sway, depending on several factors:
+systemd provides the [environment.d][webref-envd] mechanism, which lets you set both system-wide, and per-user environment variables through config files. This is a systemd specific mechanism, so whether or not these variables propegate to sway depends on the setup. There are a couple of possible alternatives:
 
-- If Sway is launched as a systemd user service - then the sway will have these environment.d variables in it's environment, so every process you launch within sway will inherit that environment and so will see variables defined in environment.d.
-- if Sway is launched via a display/login manager (like GDM/SDDM/LightDM), systemd env variables are not initially present in the sway process. However, the session script(s) invoked by the display/login manager when you login, may (or may not) explicitly import the systemd environment before launching the sway process. If it does, sway and the processes it launches will have environment.d variables defined in their process environment.  Users report that GDM/SDDM do import environment.d, and it appears that, at least on fedora, LightDM does not, but the session script included in the `sway-config-fedora` package does. On other setups, you'll just have to test.
+1. If Sway is launched as a systemd user service - then sway will have these environment.d variables in its environment. Therefore, every process you launch within sway will also inherit this environment, and so environment.d variables will be visible to them.
+2. if Sway is launched via a Display/Login manager (like GDM/SDDM/LightDM), then sway is not technically managed by systemd, and environment.d variables will not automatically appear in its environment. However, the session script(s) invoked by the display/login manager when you login, **may** (or may not) explicitly import the systemd environment before launching the sway process. If it does, sway and the processes it launches will have environment.d variables defined in their process environment.  
+
+**TL;DR** Users report that GDM/SDDM do import environment.d and, at least on fedora+LightDM, the session script provided by the `sway-config-fedora` package also import them. 
+On other setups, you'll just have to test.
 
 For more info: ```man environment.d```  
 
@@ -59,7 +62,7 @@ Then, you must log out and back into sway.
 ### Fedora
 
 Starting with Fedora 38, the `sway-config-fedora` package is available. Which provides a desktop session file `/usr/share/wayland-sessions/sway.desktop` for Display Managers, that invokes the session script `/usr/bin/start-sway`, also included in the package. This session script sources both the system-global `/etc/sway/environment` and the user-specific `$HOME/.config/sway/environment` files, if it exists. Any env variables defined there will be visible by every program launched by sway.
-The session script also claims to import the environment maintained by systemd, but I have not tested this.
+The session script also imports systemd environment.d (see section above) variables.
 
 **Note**: Fedora also ships the `sway-config-upstream` package, which does not provide support for defining env variables. I believe `sway-config-fedora` is installed by default only with the sway spin. I had to manually install it.
 
