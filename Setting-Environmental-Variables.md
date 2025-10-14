@@ -5,7 +5,7 @@ The explanation below was based on these [sources][webref1]
 Environment variables are inherited from the process that starts sway. You need to set variables there.
 
 **Some of the possible options are:** 
-- login manager: check the documentation.
+- display/login manager: check the documentation.
 - login shell: export them there before launching sway.
 - systemd user service: use the EnvironmentFile= key and an environment file.
 - Distro-specific mechanisms.
