@@ -71,12 +71,18 @@ Certain session scripts may also read these files, it depends. See section on Di
 
 ### Fedora
 
-Starting with Fedora 38, the `sway-config-fedora` package is available. Which provides a desktop session file `/usr/share/wayland-sessions/sway.desktop` for Display Managers, that invokes the session script `/usr/bin/start-sway`, also included in the package. This session script sources both the system-global `/etc/sway/environment` and the user-specific `$HOME/.config/sway/environment` files, if it exists. Any env variables defined there will be visible by every program launched by sway.
-The session script also imports systemd environment.d (see section above) variables.
+The `sway-config-fedora` package (available since FC38) supports multiple ways of defining environment variables. 
 
-**Note**: Fedora also ships the `sway-config-upstream` package, which does not provide support for defining env variables. I believe `sway-config-fedora` is installed by default only with the sway spin. I had to manually install it.
+**How it works**: The package provides a desktop session file `/usr/share/wayland-sessions/sway.desktop` for Display Managers, that invokes the session script `/usr/bin/start-sway`, also included in the package. 
 
-Tested on: FC42 (vanilla desktop, not a spin), with LightDM.
+- The session script import variables defined via systemd/environment.d (see section above).
+- The session script also sources the system-global `/etc/sway/environment` file, and the user-specific `$HOME/.config/sway/environment` file, if they exist. 
+
+Any variables defined by either of these mechanisms, will be visible to sway and any processes launched from it.
+
+Tested on: FC42 (vanilla desktop, not a spin), using LightDM. (Oct 2025)
+
+**Note**: Fedora also ships an alternative `sway-config-upstream` package, which does not provide support for defining env variables. I believe `sway-config-fedora` is installed by default only with the sway spin. I had to manually install it.
 
 ## Setting Variables in the Sway Config does NOT work
 
