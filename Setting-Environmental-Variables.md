@@ -5,23 +5,25 @@ The explanation below was based in part on these [sources][webref1], with furthe
 Environment variables are inherited from the process that starts sway. You need to set variables there.
 
 **We will discuss the following solutions:** 
-- display/login manager: check the documentation.
-- systemd / environment.d: use the EnvironmentFile= key and an environment file.
+- Display Manager
+- systemd / environment.d: use the EnvironmentFile= key and an environment file
 - PAM
-- login shell: export them there before launching sway.
+- login shell: export them there before launching sway
 - Distro-Specific solutions
     - Fedora
 
-## Display/Login Manager
+**Note**: The display manager and the login manager are usually the same program on modern distros (GDM/SDDM/LightDM). We will use Display Manager to refer to these programs, even though it's the login manager component they implement that actually responsible for launching the sway session.
 
-It depends. In addition to the other mechanisms described below, which your Display/Login manager (GDM/SDDM/LightDM/etc') may or may not support, it may also source environment files from other locations, like your `.profile`, `.xprofile` or `.zprofile` files. It depends on the manager, and quite possibly on the whims of the packager who maintains its package in your distro.
+## Display Manager
+
+It depends. In addition to the other mechanisms described below, which your Display manager (GDM/SDDM/LightDM/etc') may or may not support, it may also source environment files from other locations, like your `.profile`, `.xprofile` or `.zprofile` files. It depends on the manager, and quite possibly on the whims of the packager who maintains its package in your distro.
 
 ## Systemd / environment.d
 
 systemd provides the [environment.d][webref-envd] mechanism, which lets you set both system-wide, and per-user environment variables through config files. This is a systemd specific mechanism, so whether or not these variables propegate to sway depends on the setup. There are a couple of possible alternatives:
 
 1. If Sway is launched as a systemd user service, then sway will have these environment.d variables in its environment. Therefore, every process you launch within sway will also inherit this environment, and so environment.d variables will be visible to them.
-2. if Sway is launched via a Display/Login manager (like GDM/SDDM/LightDM), then sway is not technically managed by systemd, and environment.d variables will not automatically appear in its environment. However, the session script(s) invoked by the display/login manager when you login, **may** (or may not) explicitly import the systemd environment before launching the sway process. If it does, sway and the processes it launches will have environment.d variables defined in their process environment.  
+2. if Sway is launched via a display manager (like GDM/SDDM/LightDM), then sway is not technically managed by systemd, and environment.d variables will not automatically appear in its environment. However, the session script(s) invoked by the display manager when you login, **may** (or may not) explicitly import the systemd environment before launching the sway process. If it does, sway and the processes it launches will have environment.d variables defined in their process environment.  
 
 **TL;DR** Users report that GDM/SDDM do import environment.d and, at least on fedora+LightDM, the session script provided by the `sway-config-fedora` package also import them. 
 On other setups, you'll just have to test.
@@ -37,9 +39,9 @@ systemctl --user import-environment
 ```
 Then, you must log out and back into sway.
 
-**Note**: if you rely on the Display/Login Manager to import environment.d variables, they will only be read if you actually log in using the Display/Login Manager. If, for example, you start a headless wayvnc session in order to connect to sway from a remote machine, you've bypassed The Display/Login manager, and environment.d variables will not be read.
+**Note**: if you rely on the display manager to import environment.d variables, they will only be read if you actually log in using the display manager. If, for example, you start a headless wayvnc session in order to connect to sway from a remote machine, you've bypassed The display manager, and environment.d variables will not be read.
 
-[Example with sddm as login manager][webref2], GDM also supports environment.d
+[Example with the SDDM Display manager][webref2], GDM also supports environment.d
 
 
 ## PAM
@@ -65,7 +67,7 @@ For more information about this approach, see [this ArchWiki page][webref4].
 If you launch sway from your login shell, whatever is in your environment gets passed on to sway.
 In particular, you can export variables in your ~/.zprofile or ~/.profile to make them available to sway and processes it launches.
 
-Certain session scripts may also read these files, it depends. See section on Display/Login Managers.
+Certain session scripts may also read these files, it depends. See section on the display manager.
 
 ## Distro-Specific solutions
 
