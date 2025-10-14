@@ -8,6 +8,7 @@ Environment variables are inherited from the process that starts sway. You need 
 - login manager: check the documentation.
 - login shell: export them there before launching sway.
 - systemd user service: use the EnvironmentFile= key and an environment file.
+- Distro-specific mechanisms.
 
 ## Login Manager
 
@@ -32,7 +33,7 @@ For more information about this approach, see [this ArchWiki page][webref4].
 ### Set the Sway Config
 Technically, you could set them in your sway config.
 <!-- er... mind explaining how, or giving an example? -AtlasC0R3 -dongdigua -->
-
+ 
 ## Login Shell
 If you launch sway from your login shell, your ~/.zprofile or ~/.profile should work.
 
@@ -45,6 +46,16 @@ For more info: ```man environment.d```
 
 [Example with sddm as login manager][webref2], GDM also support environment.d
 
+## Distro-Specific Solutions
+
+### Fedora
+
+Starting with Fedora 38, the `sway-config-fedora` package is available. Which provides a desktop session file `/usr/share/wayland-sessions/sway.desktop` for Display Managers, that invokes the session script `/usr/bin/start-sway`, also included in the package. This session script sources both the system-global `/etc/sway/environment` and the user-specific `$HOME/.config/sway/environment` files, if it exists. Any env variables defined there will be visible by every program launched by sway.
+The session script also claims to import the environment maintained by systemd, but I have not tested this.
+
+Note: Fedora also ships the `sway-config-upstream` package, which does not provide support for defining env variables. I believe `sway-config-fedora` is installed by default only with the sway spin. I had to manually install it.
+
+Tested on: FC42 (vanilla desktop, not a spin), with LightDM.
 
 [webref1]: https://www.reddit.com/r/swaywm/comments/eewutx/how_to_set_environment_variables_before_starting/
 [webref2]: https://github.com/gdamjan/sway-setup
