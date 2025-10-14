@@ -4,12 +4,12 @@ The explanation below was based in part on these [sources][webref1], with furthe
 
 Environment variables are inherited from the process that starts sway. You need to set variables there.
 
-**Some of the possible options are:** 
+**We will discuss the following solutions:** 
 - display/login manager: check the documentation.
 - systemd / environment.d: use the EnvironmentFile= key and an environment file.
 - PAM
 - login shell: export them there before launching sway.
-- Distro-specific solutions:
+- Distro-Specific solutions
     - Fedora
 
 ## Display/Login Manager
@@ -67,7 +67,7 @@ In particular, you can export variables in your ~/.zprofile or ~/.profile to mak
 
 Certain session scripts may also read these files, it depends. See section on Display/Login Managers.
 
-## Distro-Specific Solutions
+## Distro-Specific solutions
 
 ### Fedora
 
