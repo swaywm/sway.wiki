@@ -36,8 +36,9 @@ Technically, you could set them in your sway config.
 ## Login Shell
 If you launch sway from your login shell, your ~/.zprofile or ~/.profile should work.
 
-## User Service
-You can set variables using the environment.d. Environment variables set there will be read by the --user systemd, and since everything is started in its hierarchy variables will properly propagate.
+## Systemd User Service
+
+If sway is launched as systemd user service, You can set variables using the [environment.d][webref-envd] mechanism. Environment variables set there will be read by the --user systemd, and since everything is started in its hierarchy variables will properly propagate.
 This will not work with some login managers.
 
 For more info: ```man environment.d```  
@@ -50,3 +51,4 @@ For more info: ```man environment.d```
 [webref3a]: https://github.com/linux-pam/linux-pam/releases/tag/v1.4.0
 [webref3b]: https://github.com/linux-pam/linux-pam/releases/tag/v1.5.0
 [webref4]: https://wiki.archlinux.org/title/Environment_variables#Using_pam_env
+[webref-envd]: https://man.archlinux.org/man/environment.d.5
