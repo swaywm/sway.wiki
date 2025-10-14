@@ -56,7 +56,7 @@ Example for `/etc/environment` consisting of the same variable/value:
 QT_QPA_PLATFORMTHEME=qt5ct
 ```
 
-~You could also edit `~/.pam_environment` the same way you would with `/etc/environment`~, however this is disabled by default since [PAM 1.4.0][webref3a], and slated for removal since [PAM 1.5.0][webref3b] (2020). It is recommended that you do not rely on it.
+~You could also edit `~/.pam_environment` the same way you would with `/etc/environment`~, however this is disabled by default since [PAM 1.4.0][webref3a], and slated for removal since [PAM 1.5.0][webref3b] (2020). It is recommended that you do not rely on it for setting per-user environment variables.
 
 For more information about this approach, see [this ArchWiki page][webref4].
 
