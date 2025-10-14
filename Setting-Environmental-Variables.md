@@ -30,13 +30,6 @@ QT_QPA_PLATFORMTHEME=qt5ct
 
 For more information about this approach, see [this ArchWiki page][webref4].
 
-### Set the Sway Config
-Technically, you could set them in your sway config.
-<!-- er... mind explaining how, or giving an example? -AtlasC0R3 -dongdigua -->
- 
-## Login Shell
-If you launch sway from your login shell, your ~/.zprofile or ~/.profile should work.
-
 ## Systemd User Service
 
 If sway is launched as systemd user service, You can set variables using the [environment.d][webref-envd] mechanism. Environment variables set there will be read by the --user systemd, and since everything is started in its hierarchy variables will properly propagate.
@@ -56,6 +49,18 @@ The session script also claims to import the environment maintained by systemd, 
 Note: Fedora also ships the `sway-config-upstream` package, which does not provide support for defining env variables. I believe `sway-config-fedora` is installed by default only with the sway spin. I had to manually install it.
 
 Tested on: FC42 (vanilla desktop, not a spin), with LightDM.
+
+## Login Shell
+If you launch sway from your login shell, your ~/.zprofile or ~/.profile should work.
+
+Certain session scripts may also read these files, but it varies. 
+
+## Setting Variables in the Sway Config does NOT work
+
+Note: Using `set $foo bar` in the sway config does not define environment variables.
+
+Note: Calling `exec sh -c 'export FOO=bar'` only defines an env var in a subshell the immediately returns. This has no effect on processes that launched subsequently.
+
 
 [webref1]: https://www.reddit.com/r/swaywm/comments/eewutx/how_to_set_environment_variables_before_starting/
 [webref2]: https://github.com/gdamjan/sway-setup
