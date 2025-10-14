@@ -6,31 +6,14 @@ Environment variables are inherited from the process that starts sway. You need 
 
 **Some of the possible options are:** 
 - display/login manager: check the documentation.
+- systemd / environment.d: use the EnvironmentFile= key and an environment file.
+- PAM
 - login shell: export them there before launching sway.
-- systemd user service: use the EnvironmentFile= key and an environment file.
-- Distro-specific mechanisms.
+- Distro-specific solutions.
 
 ## Display/Login Manager
 
 It depends. In addition to the other mechanisms described below, which your Display/Login manager (GDM/SDDM/LightDM/etc') may or may not support, it may also source environment files from other locations, like your `.profile`, `.xprofile` or `.zprofile` files. It depends on the manager, and quite possibly on the whims of the packager who maintains its package in your distro.
-
-## PAM
-You can set environment variables through `pam_env`, however they will be set system-wide, including across different sessions and users.  
-There are two ways you can configure PAM to load environment variables, by editing `/etc/security/pam_env.conf` or `/etc/environment`.
-
-Example for `/etc/security/pam_env.conf` (`QT_QPA_PLATFORMTHEME` being the variable we want to edit, `qt5ct` being the value we want to set): 
-```
-QT_QPA_PLATFORMTHEME DEFAULT=qt5ct
-```
-
-Example for `/etc/environment` consisting of the same variable/value:
-```
-QT_QPA_PLATFORMTHEME=qt5ct
-```
-
-~You could also edit `~/.pam_environment` the same way you would with `/etc/environment`~, however this is disabled by default since [PAM 1.4.0][webref3a], and slated for removal since [PAM 1.5.0][webref3b] (2020). It is recommended that you do not rely on it.
-
-For more information about this approach, see [this ArchWiki page][webref4].
 
 ## Systemd / environment.d
 
@@ -57,6 +40,32 @@ Then, you must log out and back into sway.
 
 [Example with sddm as login manager][webref2], GDM also supports environment.d
 
+
+## PAM
+You can set environment variables through `pam_env`, however they will be set system-wide, including across different sessions and users.  
+There are two ways you can configure PAM to load environment variables, by editing `/etc/security/pam_env.conf` or `/etc/environment`.
+
+Example for `/etc/security/pam_env.conf` (`QT_QPA_PLATFORMTHEME` being the variable we want to edit, `qt5ct` being the value we want to set): 
+```
+QT_QPA_PLATFORMTHEME DEFAULT=qt5ct
+```
+
+Example for `/etc/environment` consisting of the same variable/value:
+```
+QT_QPA_PLATFORMTHEME=qt5ct
+```
+
+~You could also edit `~/.pam_environment` the same way you would with `/etc/environment`~, however this is disabled by default since [PAM 1.4.0][webref3a], and slated for removal since [PAM 1.5.0][webref3b] (2020). It is recommended that you do not rely on it.
+
+For more information about this approach, see [this ArchWiki page][webref4].
+
+## Login Shell
+
+If you launch sway from your login shell, whatever is in your environment gets passed on to sway.
+In particular, you can export variables in your ~/.zprofile or ~/.profile to make them available to sway and processes it launches.
+
+Certain session scripts may also read these files, it depends. See section on Display/Login Managers.
+
 ## Distro-Specific Solutions
 
 ### Fedora
@@ -67,11 +76,6 @@ The session script also imports systemd environment.d (see section above) variab
 **Note**: Fedora also ships the `sway-config-upstream` package, which does not provide support for defining env variables. I believe `sway-config-fedora` is installed by default only with the sway spin. I had to manually install it.
 
 Tested on: FC42 (vanilla desktop, not a spin), with LightDM.
-
-## Login Shell
-If you launch sway from your login shell, your ~/.zprofile or ~/.profile should work.
-
-Certain session scripts may also read these files, but it varies. 
 
 ## Setting Variables in the Sway Config does NOT work
 
