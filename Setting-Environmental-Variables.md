@@ -20,7 +20,7 @@ It depends. In addition to the other mechanisms described below, which your Disp
 
 systemd provides the [environment.d][webref-envd] mechanism, which lets you set both system-wide, and per-user environment variables through config files. This is a systemd specific mechanism, so whether or not these variables propegate to sway depends on the setup. There are a couple of possible alternatives:
 
-1. If Sway is launched as a systemd user service - then sway will have these environment.d variables in its environment. Therefore, every process you launch within sway will also inherit this environment, and so environment.d variables will be visible to them.
+1. If Sway is launched as a systemd user service, then sway will have these environment.d variables in its environment. Therefore, every process you launch within sway will also inherit this environment, and so environment.d variables will be visible to them.
 2. if Sway is launched via a Display/Login manager (like GDM/SDDM/LightDM), then sway is not technically managed by systemd, and environment.d variables will not automatically appear in its environment. However, the session script(s) invoked by the display/login manager when you login, **may** (or may not) explicitly import the systemd environment before launching the sway process. If it does, sway and the processes it launches will have environment.d variables defined in their process environment.  
 
 **TL;DR** Users report that GDM/SDDM do import environment.d and, at least on fedora+LightDM, the session script provided by the `sway-config-fedora` package also import them. 
