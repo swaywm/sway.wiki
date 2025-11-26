@@ -116,7 +116,7 @@ connected outputs based on a set of profiles.
 * [papersway](https://spwhitton.name/tech/code/papersway/) - PaperWM-style scrollable window management for sway/i3wm.
 
 ## Screenshot
-* [grim](https://git.sr.ht/~emersion/grim/) - grab images from a Wayland compositor
+* [grim](https://gitlab.freedesktop.org/emersion/grim) - grab images from a Wayland compositor
 * [grimshot](https://github.com/OctopusET/sway-contrib/blob/master/grimshot) - script to grab regions from the window. (doesn't take screenshots by itself).
 * [slurp](https://github.com/emersion/slurp) - select a region in a Wayland compositor
 * [screenshot-bash](https://gitlab.com/Scrumplex/screenshot-bash) - screenshot - upload - copy-url pipeline
