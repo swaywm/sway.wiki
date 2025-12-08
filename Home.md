@@ -393,6 +393,12 @@ Use the `default_border` command in your config. `default_border normal` shows t
 
 Note that `default_border` only affects new windows. Even after reloading sway, you will need to close and re-open any windows you do not wish to see the title bar on.
 
+When hiding the title bar in a tab or stack container, also check the following.
+
+```
+hide_edge_borders --i3 none|vertical|horizontal|both|smart|smart_no_gaps
+```
+
 ### Where are my tray icons?
 
 Initial tray icon support for swaybar was merged with [#3249](https://github.com/swaywm/sway/pull/3249) pull request. Missing features are tracked in [#3799](https://github.com/swaywm/sway/issues/3799).
