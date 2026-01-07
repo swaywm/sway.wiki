@@ -20,6 +20,7 @@ An extensible `Guile` scheme bindings for sway with easy to configure modules to
 * [Ly](https://codeberg.org/AnErrupTion/ly) - lightweight TUI (ncurses-like) display manager
 * [autologin](https://git.sr.ht/~kennylevinsen/autologin) - automatically logs into the configured user; perfect for computers with a single user and another method of startup authentication (like encrypted hard-drive)
 * [uwsm](https://github.com/Vladimir-csp/uwsm) - Universal Wayland Session Manager that wraps sway (or other compositors) into systemd units. Supports integrating into login shell, XDG autostart, environment management, launching applications in units. Extendable with plugins.
+* [gdm3](https://gitlab.gnome.org/GNOME/gdm) - Supports starting sway/wayland, comes with a bunch of features out of the box
 
 ## Launchers
 
@@ -189,6 +190,7 @@ connected outputs based on a set of profiles.
 * [nwg-drawer](https://github.com/nwg-piotr/nwg-drawer) - launcher for nwg-shell
 * [nwg-bar](https://github.com/nwg-piotr/nwg-bar) - simple button bar for nwg-shell
 * [nwg-wrapper](https://github.com/nwg-piotr/nwg-wrapper) - display text or images on any layer (eg root)
+* [ironbar](https://github.com/JakeStanger/ironbar) - feature-rich bar/panel that is compatible with sway and hyprland and can be customized quite well
 
 ### Bar content generators
 * [swayrbar](https://sr.ht/~tsdh/swayr/#swayrbar) - swayrbar is a status command for sway's swaybar implementing the [swaybar-protocol](https://man.archlinux.org/man/swaybar-protocol.7)
