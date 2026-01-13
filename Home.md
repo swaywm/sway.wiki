@@ -14,6 +14,7 @@
 <details>
 <summary>Click here to learn more about Sway</summary>
 
+<br>
 
 Sway is a modern Wayland compositor and tiling window manager built on wlroots. It's designed as a drop-in replacement for i3, bringing keyboard-driven efficiency and tile-based window management to Wayland. It's lightweight and highly configurable.
 
