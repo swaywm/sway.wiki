@@ -15,7 +15,7 @@
 
 ### Nvidia users
 
-All proprietary graphics drivers are not officially supported, including the Nvidia proprietary driver. The open source [Nouveau](https://nouveau.freedesktop.org/) driver can be used instead. Do not ask questions regarding the Nvidia proprietary driver here. If you have a choice of hardware, keep open source support in mind!
+Sway works best with open-source graphics drivers. The Nvidia proprietary driver isn't officially supported here—but the open-source [Nouveau](https://nouveau.freedesktop.org/) driver is a solid alternative if you're team Nvidia! Please don't ask questions about the Nvidia proprietary driver in this space. If you have a choice of hardware, keep open source support in mind. 
 
 ### Login managers
 
