@@ -14,11 +14,7 @@
 
 <br>
 
-Sway is also a modern tiling window manager designed as a drop-in replacement for i3. It brings keyboard-driven efficiency and tile-based window management to Wayland with a lightweight, highly configurable interface.
-
-<br>
-
-Sway prioritizes minimalism and user control, making it ideal for developers and power users who value performance and intentional desktop management.
+Sway is also a modern tiling window manager designed as a drop-in replacement for i3. It brings keyboard-driven efficiency and tile-based window management to Wayland with a lightweight, highly configurable interface. It prioritizes minimalism and user control, making it ideal for developers and power users who value performance and intentional desktop management.
 
 </details>
 
