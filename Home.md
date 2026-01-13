@@ -7,7 +7,7 @@
 
 **Community Wiki.** Maintained by users like you. Please coordinate significant changes on IRC with the community.
 
-**Sway Essentials: Wayland-First Design.** Sway is a Wayland compositor built on wlroots—not an X11 window manager. Understanding this architecture is essential before configuration. 🚀
+**Sway Essentials: Wayland-First Design.** Built on wlroots, Sway is a Wayland-native environment—not an X11 window manager. Please read this wiki first—it's essential to configure and use Sway effectively.
 
 <details>
 <summary>Click here to learn more about Sway</summary>
