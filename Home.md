@@ -1,4 +1,4 @@
-<h1 align="center">Welcome To The Sway WIKI 🙏</h1>
+<h1 align="center">Welcome To The Sway WIKI</h1>
 <p align="center">
 <a href="#configuration">Configuration</a> &mdash;
 <a href="#faq">FAQ</a> &mdash;
