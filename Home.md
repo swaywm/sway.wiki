@@ -9,9 +9,11 @@
 <a href="#troubleshooting">Troubleshooting</a>
 </p>
 
-**This wiki is not maintained by the Sway developers, it's user-contributed.** Feel free to edit it. Please discuss on IRC with the rest of the users before making big intrusive changes. 
+**This wiki is not maintained by the Sway developers, it's user-contributed.** Feel free to edit it. Please discuss on IRC with the rest of the users before making big intrusive changes.
 
-**Sway is NOT an X11 window manager! It does not work like one. Please read the documentation carefully when configuring it.**
+**Sway is NOT an X11 window manager! It's a Wayland compositor that plays by completely different rules. If you treat it like X11, you're gonna have a bad time. 🚀
+
+Before you configure: Read the docs. Seriously. Sway does things its own way, and that's what makes it awesome—but only if you understand how it actually works.**
 
 ## Before installing
 
