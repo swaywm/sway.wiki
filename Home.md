@@ -1,5 +1,5 @@
 <h1 align="center">WELCOME TO THE SWAY WIKI!</h1>
-<h3 align="center">Enjoy your Stay!</h3>
+<h3 align="center">Lightweight. Tiling. Wayland. Productive.</h3>
 
 ***
 
