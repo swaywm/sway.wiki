@@ -1,5 +1,5 @@
 <h2 align="center">WELCOME TO THE SWAY WIKI!</h2>
-<h4 align="center">Lightweight tiling compositor for Wayland productivity.</h4>
+<h3 align="center">Lightweight tiling compositor for Wayland productivity.</h3>
 
 ***
 
