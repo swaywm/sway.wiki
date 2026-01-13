@@ -11,6 +11,14 @@
 
 **Before you configure: Read the docs. Seriously. Sway does things its own way, and that's what makes it awesome—but only if you understand how it actually works.**
 
+<details>
+<summary>Click here to learn more about Sway</summary>
+Sway is a modern Wayland compositor and tiling window manager built on wlroots. It's designed as a drop-in replacement for i3, bringing keyboard-driven efficiency and tile-based window management to Wayland. It's lightweight and highly configurable.
+
+Sway prioritizes minimalism and user control—perfect for developers, power users, and anyone who wants a fast, no-nonsense desktop environment without the bloat.
+</details>
+
+
 ## Before installing
 
 ### Nvidia users
