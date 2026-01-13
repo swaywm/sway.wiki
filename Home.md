@@ -1,4 +1,4 @@
-<h1 align="center">WELCOME TO THE SWAYWM WIKI!</h1>
+<h1 align="center">WELCOME TO THE SWAY WIKI!</h1>
 <h3 align="center">Lightweight tiling compositor for Wayland productivity.</h3>
 
 ***
