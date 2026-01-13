@@ -1,5 +1,6 @@
 <h1 align="center">WELCOME TO THE SWAY WIKI!</h1>
 <h4 align="center">Enjoy your Stay</h4>
+---
 <p align="center">
 <a href="#configuration">Configuration</a> &mdash;
 <a href="#faq">FAQ</a> &mdash;
