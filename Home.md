@@ -5,16 +5,24 @@
 <a href="#troubleshooting">Troubleshooting</a>
 </p>
 
-**Community Wiki.** Maintained by users like you. Please coordinate significant changes on IRC with the community.
+**Community-maintained.** Anyone can contribute. If you're planning significant changes, please coordinate with the community on IRC first.
 
-**Sway Essentials: Wayland-First Design.** Built on wlroots, Sway is a Wayland-native environment—not an X11 window manager. Please read this wiki first—it's essential to configure and use Sway effectively.
+<h2>Getting Started with Sway</h2>
+New to Sway? Start here.
+
+Sway is a Wayland-native tiling window manager built on wlroots. Unlike older X11-based tools, it's designed from the ground up for modern Wayland. **Please read this wiki first**—it covers the essential knowledge you'll need to configure and use Sway effectively.
 
 <details>
-<summary>Click here to learn more about Sway</summary>
+<summary>Learn more about Sway</summary>
 
 <br>
 
-Sway is both a Wayland compositor and a tiling window manager. Designed as a drop-in replacement for i3, it brings keyboard-driven efficiency and tile-based window management to Wayland. With a lightweight, highly configurable interface, Sway prioritizes minimalism and user control—making it ideal for developers and power users who value performance and intentional desktop management.
+Sway combines two powerful concepts:
+
+    - Tiling window manager: Automatically arranges your windows in efficient, non-overlapping tiles
+    - Keyboard-driven workflow: Control your desktop entirely through keyboard shortcuts
+
+Originally designed as a drop-in replacement for i3, Sway brings that proven philosophy to Wayland. It's lightweight, highly configurable, and built for users who value performance and intentional control over their desktop—especially developers and power users.
 
 </details>
 
