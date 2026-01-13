@@ -1,10 +1,11 @@
+<h1>WELCOME TO THE SWAY WIKI</h1>
 <p align="center">
 <a href="#configuration">Configuration</a> &mdash;
 <a href="#faq">FAQ</a> &mdash;
 <a href="#troubleshooting">Troubleshooting</a>
 </p>
 
-**This wiki is not maintained by the Sway developers, it's user-contributed.** Feel free to edit it. Please discuss on IRC with the rest of the users before making big intrusive changes.
+**This wiki is not maintained by the Sway developers, it's user-contributed.** Feel free to edit it. Please discuss on IRC with the rest of the users before making big intrusive changes. 
 
 **Sway is NOT an X11 window manager!** It does not work like one.  Please read the documentation carefully when configuring it.
 
