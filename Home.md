@@ -5,11 +5,9 @@
 <a href="#troubleshooting">Troubleshooting</a>
 </p>
 
-**This wiki is not maintained by the Sway developers, it's user-contributed.** Feel free to edit it. Please discuss on IRC with the rest of the users before making big intrusive changes.
+**Community Wiki.** Maintained by users like you. Please coordinate significant changes on IRC with the community.
 
-**Sway is NOT an X11 window manager! It's a Wayland compositor built on wlroots that plays by completely different rules. If you treat it like X11, you're gonna have a bad time.** 🚀
-
-**Before you configure: Read the docs. Seriously. Sway does things its own way, and that's what makes it awesome—but only if you understand how it actually works.**
+**Sway Essentials: Wayland-First Design.** Sway is a Wayland compositor built on wlroots—not an X11 window manager. It operates by different rules entirely. Read the docs first. Understanding Sway's design is the key to unlocking its potential. 🚀
 
 <details>
 <summary>Click here to learn more about Sway</summary>
