@@ -30,7 +30,7 @@ Sway brings the simplicity and efficiency of i3 to modern desktop environments. 
 
 ## Before installing
 
-### Nvidia users
+### NVIDIA users
 
 Sway works best with open-source graphics drivers. The Nvidia proprietary driver isn't officially supported here—but the open-source [Nouveau](https://nouveau.freedesktop.org/) driver is a solid alternative if you're team Nvidia! Please don't ask questions about the Nvidia proprietary driver in this space. If you have a choice of hardware, keep open source support in mind. 
 
