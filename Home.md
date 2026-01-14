@@ -23,7 +23,7 @@ Sway combines two powerful concepts:
 - Tiling window manager: Automatically arranges your windows in efficient, non-overlapping tiles
 - Keyboard-driven workflow: Control your desktop entirely through keyboard shortcuts
 
-Originally designed as a drop-in replacement for i3, Sway brings that proven philosophy to Wayland. It's lightweight, highly configurable, and built for users who value performance and intentional control over their desktop—especially developers and power users.
+Sway brings the simplicity and efficiency of i3 to modern desktop environments. It's lightweight, fully customizable, and designed for anyone who prefers a keyboard-driven, no-nonsense desktop experience.
 
 </details>
 
