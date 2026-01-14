@@ -11,7 +11,7 @@
 
 New to Sway? Start here.
 
-Sway is a Wayland-native tiling window manager built on wlroots. Unlike older X11-based tools, it's designed from the ground up for modern Wayland. **Please read this wiki first**—it covers the essential knowledge you'll need to configure and use Sway effectively.
+Sway is a Wayland-native tiling window manager built on wlroots. Unlike older X11-based tools, it's designed from the ground up for modern Wayland. **Please read this wiki**—it covers the essential knowledge you'll need to configure and use Sway effectively.
 
 <details>
 <summary>Learn more about Sway</summary>
