@@ -47,12 +47,16 @@ for hardware acceleration and GPU optimization:
 | **intel-gpu-tools** | Debugging and monitoring tools for Intel GPUs |
 
 Why These Packages Are Required
+
+
 Without these packages, you may experience:
 - ❌ No hardware video acceleration (high CPU usage during video playback)
 - ❌ Poor performance in games and graphics-intensive applications
 - ❌ Laggy browser experience with modern web content
 - ❌ Inability to use Vulkan-based applications
 - ❌ Inability to monitor or debug GPU issues
+
+
 Installing these packages ensures:
 - ✅ Hardware-accelerated video playback
 - ✅ Optimal graphics performance in games and applications
