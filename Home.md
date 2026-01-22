@@ -35,11 +35,10 @@ Sway brings the simplicity and efficiency of i3 to modern desktop environments. 
 Sway works best with open-source graphics drivers. The Nvidia proprietary driver isn't officially supported here—but the open-source [Nouveau](https://nouveau.freedesktop.org/) driver is a solid alternative if you're team Nvidia! Please don't ask questions about the Nvidia proprietary driver in this space. If you have a choice of hardware, keep open source support in mind. 
 
 ### Intel Users
-Want Sway to run like a dream on your Intel system? 🚀 Install these **5 essential packages** 
-for hardware acceleration and peak performance. **These are required for Sway to behave as expected.**
 
 
-What Do These Do?
+For Intel users, it is **recommended to install these packages** if you want Sway WM to behave as expected. 🚀 
+These **5 essential packages** provide hardware acceleration and peak performance for an optimal experience.
 
 
 | Package | What It Does |
@@ -49,6 +48,7 @@ What Do These Do?
 | **intel-media-driver** | Super-fast video playback |
 | **libva-intel-driver** | GPU-powered video acceleration |
 | **intel-gpu-tools** | GPU monitoring & troubleshooting |
+
 
 ### Login managers
 
