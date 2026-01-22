@@ -35,34 +35,20 @@ Sway brings the simplicity and efficiency of i3 to modern desktop environments. 
 Sway works best with open-source graphics drivers. The Nvidia proprietary driver isn't officially supported here—but the open-source [Nouveau](https://nouveau.freedesktop.org/) driver is a solid alternative if you're team Nvidia! Please don't ask questions about the Nvidia proprietary driver in this space. If you have a choice of hardware, keep open source support in mind. 
 
 ### Intel Users
-For the best experience with Sway on Intel systems, install the following packages 
-for hardware acceleration and GPU optimization:
-
-| Package | Purpose |
-|---------|---------|
-| **intel-ucode** | CPU microcode updates for stability and security |
-| **vulkan-intel** | Vulkan graphics API support for modern applications |
-| **intel-media-driver** | Hardware video encoding/decoding acceleration |
-| **libva-intel-driver** | VA-API (Video Acceleration API) support for Intel GPUs |
-| **intel-gpu-tools** | Debugging and monitoring tools for Intel GPUs |
-
-Why These Packages Are Required
+Want Sway to run like a dream on your Intel system? 🚀 Install these **5 essential packages** 
+for hardware acceleration and peak performance. **These are required for Sway to behave as expected.**
 
 
-Without these packages, you may experience:
-- ❌ No hardware video acceleration (high CPU usage during video playback)
-- ❌ Poor performance in games and graphics-intensive applications
-- ❌ Laggy browser experience with modern web content
-- ❌ Inability to use Vulkan-based applications
-- ❌ Inability to monitor or debug GPU issues
+What Do These Do?
 
 
-Installing these packages ensures:
-- ✅ Hardware-accelerated video playback
-- ✅ Optimal graphics performance in games and applications
-- ✅ Reduced CPU usage and better power efficiency
-- ✅ Full Vulkan support for modern software
-- ✅ Microcode security updates for your CPU
+| Package | What It Does |
+|---------|--------------|
+| **intel-ucode** | CPU security & stability patches |
+| **vulkan-intel** | Modern 3D graphics support |
+| **intel-media-driver** | Super-fast video playback |
+| **libva-intel-driver** | GPU-powered video acceleration |
+| **intel-gpu-tools** | GPU monitoring & troubleshooting |
 
 ### Login managers
 
