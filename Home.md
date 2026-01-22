@@ -34,6 +34,19 @@ Sway brings the simplicity and efficiency of i3 to modern desktop environments. 
 
 Sway works best with open-source graphics drivers. The Nvidia proprietary driver isn't officially supported here—but the open-source [Nouveau](https://nouveau.freedesktop.org/) driver is a solid alternative if you're team Nvidia! Please don't ask questions about the Nvidia proprietary driver in this space. If you have a choice of hardware, keep open source support in mind. 
 
+### Intel GPU Users
+
+For optimal performance and hardware acceleration with Sway on Intel systems, 
+install the following packages:
+| Package | Purpose |
+|---------|---------|
+| **intel-ucode** | CPU microcode updates for stability and security |
+| **vulkan-intel** | Vulkan graphics API support for modern applications |
+| **intel-media-driver** | Hardware video encoding/decoding acceleration |
+| **libva-intel-driver** | VA-API (Video Acceleration API) support for Intel GPUs |
+| **intel-gpu-tools** | Debugging and monitoring tools for Intel GPUs |
+
+
 ### Login managers
 
 Some login managers support Wayland, and others don't. If you have issues starting sway and you use a login manager, your first step should be disabling the login manager and running sway as described by `man 1 sway`. If this works, report the bug to your login manager, not to sway.
