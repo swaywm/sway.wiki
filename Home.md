@@ -110,8 +110,8 @@ Managing multiple monitors is simple through the use of multiple `output` comman
 e.g., if we want to have a monitor with \<name\> HDMI1 and a resolution of 1920x1080, and to the right of it a laptop monitor with \<name\> eDP1 and a resolution of 1600x900; the following two commands can be placed in your config file:
 
 ```
-output HDMI1 pos 0 0 res 1920x1080
-output eDP1 pos 1920 0 res 1600x900
+output HDMI1 resolution 1920x1080 position 0 0 
+output eDP1 resolution 1600x900 position 1920 0 
 ```
 
 Take a note that you might want to change the focus of monitor on sway launch. Add this to your sway config:
