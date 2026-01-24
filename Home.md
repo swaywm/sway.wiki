@@ -63,6 +63,18 @@ You can start sway automatically without a login manager, for example, by adding
 [ "$(tty)" = "/dev/tty1" ] && exec sway
 ```
 
+With confirmation:
+```bash
+# Auto-launch Sway on TTY1 login
+if [ "$(tty)" = "/dev/tty1" ]; then
+    read -p "Start Sway? [y]es or [n]o: " -n 1 -r
+    echo
+    if [[ $REPLY =~ ^[Yy]$ ]]; then
+        exec uwsm start sway
+    fi
+fi
+```
+
 For Fish, create the file ``~/.config/fish/conf.d/sway.fish``
 ```fish
 # If running from tty1 start sway
