@@ -169,6 +169,7 @@ connected outputs based on a set of profiles.
 * [sunpaper](https://github.com/hexive/sunpaper) - linux utility to change wallpaper based on local sunrise and sunset times.
 * [wpaperd](https://github.com/danyspin97/wpaperd) - Wallpaper daemon for Wayland that can change the wallpaper after a fixed time.
 * [swww](https://github.com/Horus645/swww) - Solution to your Wayland Wallpaper Woes.
+* [awww](https://codeberg.org/LGFae/awww) -  An Answer to your Wayland Wallpaper Woes.
 * [wsbg](https://github.com/saibier/wsbg) - Wallpaper tool with per-workspace configuration
 * [wbg](https://codeberg.org/dnkl/wbg) - Super simple wallpaper application for Wayland compositors implementing the layer-shell protocol
 * [waypaper](https://github.com/anufrievroman/waypaper) - GUI wallpaper manager for both Wayland and Xorg window managers
