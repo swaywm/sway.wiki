@@ -49,6 +49,48 @@ Sway does not support X logical font description (XLFD) configuration strings. I
  * [synergy](https://github.com/symless/synergy-core) (client) → [waynergy](https://github.com/r-c-f/waynergy)
  * [(n)sxiv](https://codeberg.org/nsxiv/nsxiv) (image viewer) → [imv](https://sr.ht/~exec64/imv/)
 
+## X11 Input configuration alternatives
+
+### `xset s off; xset dpms 0 0 0`
+
+Aren't needed because sway doesn't put your monitor into standby by default. But `swayidle` can be used if you want to.
+
+### `xset m 0 0`
+
+Replace with:
+
+```
+input "type:pointer" {
+  accel_profile flat
+  pointer_accel 0
+}
+```
+
+### `xset r rate 300 50`
+
+Replace with:
+
+```
+input "type:keyboard" {
+  repeat_delay 300
+  repeat_rate  50
+}
+```
+
+### `xset b off` 
+
+Not supported by sway.
+
+### `setxkbmap -option terminate:ctrl_alt_bksp,caps:super,altwin:menu_win`
+
+Replace with:
+
+```
+input "type:keyboard" {
+  xkb_options terminate:ctrl_alt_bksp,caps:super,altwin:menu_win
+}
+```
+
 ## See Also
 
  * [FAQ](https://github.com/swaywm/sway/wiki)
