@@ -91,6 +91,24 @@ input "type:keyboard" {
 }
 ```
 
+### Caps Lock as $mod
+
+Some i3 users use `xcape -e 'Super_L=Escape'` so that when Caps Lock is pressed by itself, it acts as Escape. They then remap Caps Lock to Super with `setxkbmap -option caps:super` and use `set $mod Mod4` in i3's config file to set Super as the main modifier.
+
+The idea is that when Caps Lock is pressed by itself, it acts as Escape, which is handy in programs like Vim for returning from Insert mode to Normal mode. When Caps Lock is pressed with another key, it acts like the Super key, so you can switch between desktops by pressing Caps+1, Caps+2, Caps+3, and so on. It's more convenient than pressing Super + number keys because you can do it with one hand. 
+
+To replicate this setup, add the following to `~/.config/sway/config`:
+
+```
+set $mod Escape # main modifier variable used in bindsym commands
+floating_modifier Mod4 # to avoid config parse error
+…
+input "type:keyboard" {
+    …
+    xkb_options caps:escape,…
+}
+```
+
 ## See Also
 
  * [FAQ](https://github.com/swaywm/sway/wiki)
