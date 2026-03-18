@@ -61,9 +61,9 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [wob](https://github.com/francma/wob) - lightweight overlay volume/backlight/progress/anything bar for Wayland.
 * [mywob](https://gitlab.com/wef/dotfiles/-/blob/master/bin/mywob) - autostarts wob(1)
 * [wdisplays](https://github.com/artizirk/wdisplays) - GUI display configurator for wlroots compositors [like arandr(1)] (Mirror since the [upstream](https://github.com/cyclopsian/wdisplays) has been deleted)
-* [wlr-randr](https://sr.ht/~emersion/wlr-randr/) - manage outputs of a Wayland compositor.
+* [wlr-randr](https://gitlab.freedesktop.org/emersion/wlr-randr) - manage outputs of a Wayland compositor.
 * [wlay](https://github.com/atx/wlay) - Graphical output management for Wayland
-* [kanshi](https://sr.ht/~emersion/kanshi/) - define output profiles that are automatically enabled and disabled on hotplug. eg, this can be used to turn a laptop's internal screen off when docked.
+* [kanshi](https://gitlab.freedesktop.org/emersion/kanshi) - define output profiles that are automatically enabled and disabled on hotplug. eg, this can be used to turn a laptop's internal screen off when docked.
 * [swayrst](https://github.com/Nama/swayrst) - Save and restore your outputs, workspaces and windows
 * [fade](https://github.com/user18130814200115-2/swayscrips/tree/main/fade) - Have new windows fade in gradually. This script is alpha (get it;)) at best, you may encounter issues.
 * [way-displays](https://github.com/alex-courtis/way-displays) - Manage Your Wayland Displays
@@ -251,7 +251,7 @@ connected outputs based on a set of profiles.
 * [kime](https://github.com/Riey/kime) - [WIP] Korean IME
 * [wlanthy](https://github.com/st3r4g/wlanthy) - [WIP] simple Wayland-native Japanese input method based on anthy
 * [anthywl](https://github.com/tadeokondrak/anthywl) - [WIP] Japanese input method for sway based on anthy
-* [wlhangul](https://github.com/emersion/wlhangul) - [WIP] Hangul input method for Wayland.
+* [wlhangul](https://gitlab.freedesktop.org/emersion/wlhangul) - [WIP] Hangul input method for Wayland.
 * [wlpinyin](https://github.com/xhebox/wlpinyin) - [WIP] experimental minimal wayland IME for Chinese
 * [wlchewing](https://github.com/xdavidwu/wlchewing) - [WIP] Wayland Chinese zhuyin input method with libchewing
 * [fcitx5](https://github.com/fcitx/fcitx5) - generic input method framework released under LGPL-2.1+
@@ -273,7 +273,7 @@ connected outputs based on a set of profiles.
 * [Waylock](https://github.com/ifreund/waylock) - simple screenlocker for wayland compositors.
 * [swaylock-effects](https://github.com/mortie/swaylock-effects) - fork of swaylock which adds built-in screenshots and image manipulation effects like blurring
 * [mylock](https://gitlab.com/wef/dotfiles/-/blob/master/bin/mylock) - configure swaylock for various use-cases - safe, at-home, movie modes plus auto downloading of images
-* [chayang](https://git.sr.ht/~emersion/chayang) - gradually dim the screen
+* [chayang](https://gitlab.freedesktop.org/emersion/chayang) - gradually dim the screen
 * [swaydim](https://codeberg.org/achill/swaydim) - Dims your display using brightnessctl
 * [swaylock-plugin](https://github.com/mstoeckl/swaylock-plugin) - fork of swaylock which can use existing wallpaper programs to draw the lockscreen background
 * [gtklock](https://github.com/jovanlanik/gtklock) - screen locker with modules for userinfo (incl. photo), powerbar, mpris media controls, others
