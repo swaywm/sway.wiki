@@ -38,6 +38,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [term-dmenu](https://github.com/Seirdy/term-dmenu) - Replace dmenu with a floating terminal and FZF
 * [sirula](https://github.com/DorianRudolph/sirula) - Simple app launcher for Wayland written in Rust
 * [onagre](https://github.com/oknozor/onagre) - [pop-launcher](https://github.com/pop-os/launcher) based application launcher for wayland and X.
+* [raffi](https://github.com/chmouel/raffi) - application launcher designed to sit on top of Fuzzel, or, if preferred, operate using its own built‑in interface. 
 
 ## Menus
 * [wmenu](https://codeberg.org/adnano/wmenu) - is an efficient dynamic menu for Sway and wlroots based Wayland compositors.
