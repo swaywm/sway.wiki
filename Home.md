@@ -407,6 +407,7 @@ Also, see [[ https://github.com/swaywm/sway/wiki/Useful-add-ons-for-sway ]] for 
 - [wofi](https://hg.sr.ht/~scoopta/wofi) is a rofi-like launcher.
 - [yofi](https://github.com/l4l/yofi) is a minimalistic menu for wayland.
 - [tofi](https://github.com/philj56/tofi) is an extremely performant wlroots-specific launcher.
+- [raffi](https://github.com/chmouel/raffi) - fuzzel/iced launcher based on yaml configuration.
 
 Also, see [[ https://github.com/swaywm/sway/wiki/Useful-add-ons-for-sway ]] for more ideas.
 
