@@ -39,6 +39,7 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 * [sirula](https://github.com/DorianRudolph/sirula) - Simple app launcher for Wayland written in Rust
 * [onagre](https://github.com/oknozor/onagre) - [pop-launcher](https://github.com/pop-os/launcher) based application launcher for wayland and X.
 * [raffi](https://github.com/chmouel/raffi) - application launcher designed to sit on top of Fuzzel, or, if preferred, operate using its own built‑in interface. 
+* [zofi](https://github.com/emskin/zskins/tree/master/crates/zofi) - — a fast Wayland application launcher powered by Zed's GPU rendering engine. Search, select, and launch apps instantly. 
 
 ## Menus
 * [wmenu](https://codeberg.org/adnano/wmenu) - is an efficient dynamic menu for Sway and wlroots based Wayland compositors.
