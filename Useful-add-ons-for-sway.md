@@ -234,7 +234,7 @@ connected outputs based on a set of profiles.
 * [wtype](https://github.com/atx/wtype) - xdotool type for wayland
 * [clipman](https://github.com/chmouel/clipman) - basic clipboard manager for Wayland, with support for persisting copy buffers after an application exits.
 * [copyq](https://hluk.github.io/CopyQ/) - full function clipboard manager (but requires the full KDE/Qt stack)
-* [cliphist](https://github.com/sentriz/cliphist) - clipboard history “manager” for wayland (including images) - requires golang-1.16 to build
+* [cliphist](https://github.com/sentriz/cliphist) - clipboard history manager for wayland (including images)
 * [lisgd](https://git.sr.ht/~mil/lisgd) - bind gestures on touchscreens, and unsupported gesture devices via libinput touch events
 * [wl-clipboard](https://github.com/bugaevc/wl-clipboard) - Wayland clipboard utilities, wl-copy and wl-paste, to copy data between the clipboard and Unix pipes, sockets, files etc
 * [wl-clipboard-history](https://github.com/janza/wl-clipboard-history) - Wayland clipboard history tracker
