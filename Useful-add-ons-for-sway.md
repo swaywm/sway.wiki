@@ -127,7 +127,7 @@ connected outputs based on a set of profiles.
 * [screenshot-bash](https://gitlab.com/Scrumplex/screenshot-bash) - screenshot - upload - copy-url pipeline
 * [snag](https://github.com/b0o/snag) - snag screenshots and screencasts with Rofi 
 * [swappy](https://github.com/jtheoof/swappy) - screen snapshot & editor
-* [swayshot](https://gitlab.com/radio_rogal/swayshot) - Print screen helper for sway adds keyboard shortcuts for screenshots
+* [swayshot](https://gitlab.com/vitalijr2/swayshot) - Print screen helper for sway adds keyboard shortcuts for screenshots
 * [shotman](https://git.sr.ht/~whynothugo/shotman) - takes a screenshot and shows a small thumbnail with basic actions.
 * [taiga](https://hg.sr.ht/~scoopta/taiga) - an animated screenshot program
 * [wayshot](https://git.sr.ht/~shinyzenith/wayshot) - native screenshot tool for wlroots based compositors such as sway and river written in Rust.
