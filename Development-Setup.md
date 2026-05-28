@@ -54,49 +54,6 @@ A simple way to get all the needed packages is to use `nix-shell`. Note that pac
 nix-shell -p cairo cmake gdk-pixbuf glslang hwdata json_c lcms libGL libcap libdisplay-info libdrm libevdev libgbm libinput libliftoff libxkbcommon mesa meson ninja pango pcre2 pixman pkg-config scdoc seatd tree vulkan-loader wayland wayland-protocols wayland-scanner xorg.xcbutilerrors xorg.xcbutilrenderutil xorg.xcbutilwm xwayland -I nixpkgs=http://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.xz --command "export NIX_HARDENING_ENABLE=; return"
 ```
 
-# Compiling as a subproject
-
-You can build and run sway directly without installing it. A subproject allows to easily work on wlroots and sway at the same time.
-
-```sh
-# Clone repositories
-git clone https://github.com/swaywm/sway.git
-cd sway
-git clone https://gitlab.freedesktop.org/wlroots/wlroots.git subprojects/wlroots
-
-# Build sway and wlroots
-meson setup build/
-ninja -C build/
-
-# Start sway
-build/sway/sway
-```
-
-To enable the address sanitizer (ASan) and the undefined behavior sanitizer (UBSan), add `-Db_sanitize=address,undefined` to the `meson` command.
-
-In order to be able to collect core dumps on ASan failures (to inspect variable state at the point of failure, for instance), you must specify `ASAN_OPTIONS=abort_on_error=1:disable_coredump=0:unmap_shadow_on_exit=1` in the environment that you launch `sway` in.
-
-When pulling from the Sway repo, remember to also pull from the wlroots repo.
-
-The wlroots CI ensures it always builds on Arch Linux, Alpine edge and FreeBSD. If you're using another distribution which doesn't ship new enough dependencies, it's possible to build them as subprojects, for instance:
-
-```sh
-git clone https://gitlab.freedesktop.org/wayland/wayland.git subprojects/wayland
-git clone https://gitlab.freedesktop.org/wayland/wayland-protocols.git subprojects/wayland-protocols
-git clone https://gitlab.freedesktop.org/emersion/libdisplay-info.git subprojects/libdisplay-info
-git clone https://gitlab.freedesktop.org/emersion/libliftoff.git subprojects/libliftoff
-git clone https://gitlab.freedesktop.org/mesa/drm.git subprojects/libdrm
-git clone https://git.sr.ht/~kennylevinsen/seatd subprojects/seatd
-```
-
-If you don't have Sway installed on your system or if you want to test swaybar/swaymsg/swaynag changes, you can populate your `PATH` like so:
-
-```sh
-export PATH=build/swaybar:build/swaymsg:build/swaynag:$PATH
-```
-
-Alternatively, you can also add `swaybar_command`/`swaynag_command`/`swaybar_command` to your config with custom executable paths.
-
 # System-wide installation
 
 This section is relevant if you want to install both wlroots and sway system-wide (not using a subproject).
@@ -145,3 +102,47 @@ Now that wlroots is built and installed, you can build sway.
 * Verify that `/usr/local/bin` contains the `sway`, `swaybar`, `swaylock`, etc. binaries
 
 Since sway and wlroots development moves fast, it's common to have issues compiling sway if your installed version of wlroots is behind. As a first step of compile error troubleshooting, pull, build, and reinstall wlroots.
+
+
+# Compiling as a subproject
+
+You can build and run sway directly without installing it. A subproject allows to easily work on wlroots and sway at the same time.
+
+```sh
+# Clone repositories
+git clone https://github.com/swaywm/sway.git
+cd sway
+git clone https://gitlab.freedesktop.org/wlroots/wlroots.git subprojects/wlroots
+
+# Build sway and wlroots
+meson setup build/
+ninja -C build/
+
+# Start sway
+build/sway/sway
+```
+
+To enable the address sanitizer (ASan) and the undefined behavior sanitizer (UBSan), add `-Db_sanitize=address,undefined` to the `meson` command.
+
+In order to be able to collect core dumps on ASan failures (to inspect variable state at the point of failure, for instance), you must specify `ASAN_OPTIONS=abort_on_error=1:disable_coredump=0:unmap_shadow_on_exit=1` in the environment that you launch `sway` in.
+
+When pulling from the Sway repo, remember to also pull from the wlroots repo.
+
+The wlroots CI ensures it always builds on Arch Linux, Alpine edge and FreeBSD. If you're using another distribution which doesn't ship new enough dependencies, it's possible to build them as subprojects, for instance:
+
+```sh
+git clone https://gitlab.freedesktop.org/wayland/wayland.git subprojects/wayland
+git clone https://gitlab.freedesktop.org/wayland/wayland-protocols.git subprojects/wayland-protocols
+git clone https://gitlab.freedesktop.org/emersion/libdisplay-info.git subprojects/libdisplay-info
+git clone https://gitlab.freedesktop.org/emersion/libliftoff.git subprojects/libliftoff
+git clone https://gitlab.freedesktop.org/mesa/drm.git subprojects/libdrm
+git clone https://git.sr.ht/~kennylevinsen/seatd subprojects/seatd
+```
+
+If you don't have Sway installed on your system or if you want to test swaybar/swaymsg/swaynag changes, you can populate your `PATH` like so:
+
+```sh
+export PATH=build/swaybar:build/swaymsg:build/swaynag:$PATH
+```
+
+Alternatively, you can also add `swaybar_command`/`swaynag_command`/`swaybar_command` to your config with custom executable paths.
