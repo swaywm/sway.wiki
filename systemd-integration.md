@@ -49,11 +49,16 @@ journalctl --user --identifier sway
 Using `--follow` and `--boot` might be handy. [`journalctl(1)`](https://www.freedesktop.org/software/systemd/man/journalctl.html) for details.
 
 ## Running sway itself as a --user service
-> # :warning:  Unsupported instructions
->
+> [!WARNING]
 > **Running Sway as a systemd service is not supported**, nor recommended, nor required for anything. It may break your setup if you're not familiar enough with systemd.
 >
 > See [#5160](https://github.com/swaywm/sway/issues/5160) for finer details on some discussion around this.
+
+> [!CAUTION]
+>
+> The following setup will cause the `graphical-session`-bound services to be started *before* Sway itself! They will thus **fail to start at least once**, creating noise in the logs (and possibly not be restarted at all, leading to a flaky setup).
+>
+> Adding `Before=graphical-session.target` does not fix the issue, as `BindsTo=` forces the listed units to be started before the calling one anyway.
 
 Place the following unit file either at `~/.config/systemd/user/sway.service` or `/etc/systemd/user/sway.service`:
 
