@@ -259,6 +259,7 @@ connected outputs based on a set of profiles.
 * [wlhangul](https://gitlab.freedesktop.org/emersion/wlhangul) - [WIP] Hangul input method for Wayland.
 * [wlpinyin](https://github.com/xhebox/wlpinyin) - [WIP] experimental minimal wayland IME for Chinese
 * [wlchewing](https://github.com/xdavidwu/wlchewing) - [WIP] Wayland Chinese zhuyin input method with libchewing
+* [zako](https://github.com/RadioNoiseE/zako) - Minimal and performant Cangjie input method (library) implementation.
 * [fcitx5](https://github.com/fcitx/fcitx5) - generic input method framework released under LGPL-2.1+
 
 ## On-screen keyboards
