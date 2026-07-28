@@ -61,17 +61,16 @@ Generic launchers for GTK or KDE such as [xfce4-appfinder](https://docs.xfce.org
 
 * [qkdisplays](https://github.com/tamirzb/qkdisplays) - A helper tool for quickly configuring a multi-monitor setup, built with tiled window managers in mind
 * [wob](https://github.com/francma/wob) - lightweight overlay volume/backlight/progress/anything bar for Wayland.
-* [mywob](https://gitlab.com/wef/dotfiles/-/blob/master/bin/mywob) - autostarts wob(1)
 * [wdisplays](https://github.com/artizirk/wdisplays) - GUI display configurator for wlroots compositors [like arandr(1)] (Mirror since the [upstream](https://github.com/cyclopsian/wdisplays) has been deleted)
 * [wlr-randr](https://gitlab.freedesktop.org/emersion/wlr-randr) - manage outputs of a Wayland compositor.
 * [wlay](https://github.com/atx/wlay) - Graphical output management for Wayland
 * [kanshi](https://gitlab.freedesktop.org/emersion/kanshi) - define output profiles that are automatically enabled and disabled on hotplug. eg, this can be used to turn a laptop's internal screen off when docked.
 * [swayrst](https://github.com/Nama/swayrst) - Save and restore your outputs, workspaces and windows
-* [fade](https://github.com/user18130814200115-2/swayscrips/tree/main/fade) - Have new windows fade in gradually. This script is alpha (get it;)) at best, you may encounter issues.
 * [way-displays](https://github.com/alex-courtis/way-displays) - Manage Your Wayland Displays
 * [nwg-displays](https://github.com/nwg-piotr/nwg-displays) - Output management utility for sway Wayland compositor, inspired by wdisplays and wlay.
 * [shikane](https://gitlab.com/w0lff/shikane) - dynamic output configuration tool that automatically detects and configures
 connected outputs based on a set of profiles.
+* ~~[fade](https://github.com/user18130814200115-2/swayscrips/tree/main/fade) - Have new windows fade in gradually. This script is alpha (get it;)) at best, you may encounter issues.~~ (archived)
 
 ## Image viewers
 * [Oculante](https://github.com/woelper/oculante) - Hardware accelerated image viewer with broad format support and basic editing features.
