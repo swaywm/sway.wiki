@@ -282,6 +282,7 @@ connected outputs based on a set of profiles.
 * [swaydim](https://codeberg.org/achill/swaydim) - Dims your display using brightnessctl
 * [swaylock-plugin](https://github.com/mstoeckl/swaylock-plugin) - fork of swaylock which can use existing wallpaper programs to draw the lockscreen background
 * [gtklock](https://github.com/jovanlanik/gtklock) - screen locker with modules for userinfo (incl. photo), powerbar, mpris media controls, others
+* [ulock](https://git.sr.ht/~whynothugo/ulock/) - minimal screen locker. Relies on a TCB-like shadow setup. Requires neither PAM nor SUID.
 
 ## Terminals
 
