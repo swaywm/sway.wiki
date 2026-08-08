@@ -274,15 +274,15 @@ connected outputs based on a set of profiles.
 
 ## Locking
 
-* [swaylock](https://github.com/swaywm/swaylock) - screen locking utility for Wayland compositors
-* [Waylock](https://github.com/ifreund/waylock) - simple screenlocker for wayland compositors.
-* [swaylock-effects](https://github.com/mortie/swaylock-effects) - fork of swaylock which adds built-in screenshots and image manipulation effects like blurring
-* [mylock](https://gitlab.com/wef/dotfiles/-/blob/master/bin/mylock) - configure swaylock for various use-cases - safe, at-home, movie modes plus auto downloading of images
 * [chayang](https://gitlab.freedesktop.org/emersion/chayang) - gradually dim the screen
-* [swaydim](https://codeberg.org/achill/swaydim) - Dims your display using brightnessctl
-* [swaylock-plugin](https://github.com/mstoeckl/swaylock-plugin) - fork of swaylock which can use existing wallpaper programs to draw the lockscreen background
 * [gtklock](https://github.com/jovanlanik/gtklock) - screen locker with modules for userinfo (incl. photo), powerbar, mpris media controls, others
+* [mylock](https://gitlab.com/wef/dotfiles/-/blob/master/bin/mylock) - configure swaylock for various use-cases - safe, at-home, movie modes plus auto downloading of images
+* [swaydim](https://codeberg.org/achill/swaydim) - Dims your display using brightnessctl
+* [**swaylock**](https://github.com/swaywm/swaylock) - screen locking utility for Wayland compositors
+* [swaylock-effects](https://github.com/mortie/swaylock-effects) - fork of swaylock which adds built-in screenshots and image manipulation effects like blurring
+* [swaylock-plugin](https://github.com/mstoeckl/swaylock-plugin) - fork of swaylock which can use existing wallpaper programs to draw the lockscreen background
 * [ulock](https://git.sr.ht/~whynothugo/ulock/) - minimal screen locker. Relies on a TCB-like shadow setup. Requires neither PAM nor SUID.
+* [Waylock](https://github.com/ifreund/waylock) - simple screenlocker for wayland compositors.
 
 ## Terminals
 
