@@ -783,6 +783,16 @@ and set the variable as following:
 WLR_DRM_DEVICES=/dev/dri/by-name/egpu:/dev/dri/by-name/igpu
 ```
 
+### System freezes when powering outputs off/on with NVIDIA in a hybrid setup
+
+If an external monitor is connected to the NVIDIA GPU, calling `swaymsg "output * power off"` (e.g. via `swayidle`) can deadlock the compositor on `nvidia-modeset`, freezing the whole desktop. Confirm with `journalctl -b -1 -g "blocked for more than"`: a `task sway state:D ... blocked on a semaphore likely last held by task nvidia-modeset` line confirms this.
+
+Workaround: avoid powering off NVIDIA-attached outputs. Target only the integrated GPU's output, or suspend the system instead:
+
+timeout 600 'swaymsg "output eDP-1 power off"' resume 'swaymsg "output eDP-1 power on"'
+
+See [wlroots#2474](https://github.com/swaywm/wlroots/issues/2474) (archived tracker) for background on the underlying force-probe issue.
+
 ### My GTK+3 theme isn't working
 
 See [GTK 3 settings on Wayland](./GTK-3-settings-on-Wayland).
