@@ -648,6 +648,28 @@ If classic `dbus` implementation is used, it requires updating its own separate 
 exec dbus-update-activation-environment WAYLAND_DISPLAY DISPLAY XDG_CURRENT_DESKTOP SWAYSOCK I3SOCK XCURSOR_SIZE XCURSOR_THEME
 ```
 
+### Chromium / Vivaldi window geometry / edge resize issues on Wayland
+
+Some Chromium-based browsers (including Vivaldi) running under native Wayland can report incorrect window geometry. This commonly results in:
+
+- The window not filling the entire output (tiny gap around the edges)
+- Resize cursor appearing when the pointer is at the extreme screen edges
+- Inability to scroll or interact with UI elements (tabs, scrollbars) from the very edge of the screen
+- Maximized state not sticking after workspace switches
+
+**Workaround that often helps:**
+
+```bash
+vivaldi --disable-features=WaylandPerSurfaceScale
+```
+
+(or the equivalent for Chromium / other Chromium-based browsers)
+
+This disables Chromium’s experimental per-surface / per-window scaling path, which is a frequent source of the geometry mismatch under tiling compositors such as Sway.
+
+- Forcing XWayland (`--ozone-platform=x11`) is another reliable workaround.
+
+
 ## Troubleshooting
 
 ### How do I report issues?
