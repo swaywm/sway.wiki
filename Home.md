@@ -657,18 +657,11 @@ Some Chromium-based browsers (including Vivaldi) running under native Wayland ca
 - Inability to scroll or interact with UI elements (tabs, scrollbars) from the very edge of the screen
 - Maximized state not sticking after workspace switches
 
-**Workaround that often helps:**
+**Workaround is to force XWayland:**
 
 ```bash
-vivaldi --disable-features=WaylandPerSurfaceScale
+vivaldi --ozone-platform=x11
 ```
-
-(or the equivalent for Chromium / other Chromium-based browsers)
-
-This disables Chromium’s experimental per-surface / per-window scaling path, which is a frequent source of the geometry mismatch under tiling compositors such as Sway.
-
-- Forcing XWayland (`--ozone-platform=x11`) is another reliable workaround.
-
 
 ## Troubleshooting
 
