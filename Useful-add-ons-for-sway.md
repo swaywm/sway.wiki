@@ -347,7 +347,7 @@ See also: [Screencast-Compatibility](https://github.com/emersion/xdg-desktop-por
 * [i3-toolwait](https://gitlab.com/wef/dotfiles/-/blob/master/bin/i3-toolwait) - serialise apps - similar to the ancient SunOS command toolwait (was 'sway-toolwait' but now also runs on i3wm)
 * [vim-sway-nav](https://jasoncarloscox.com/creations/vim-sway-nav/) - Seamless navigation between Sway windows and (Neo)Vim splits with the same key bindings
 * [swaycycle](https://github.com/TLINDEN/swaycycle) - Cycle focus through all visible windows on a sway workspace (floating or not) like you do on traditional window managers or desktop environments
-* [sway-descratch](https://github.com/TLINDEN/sway-descratch) - Move windows from scratchpad to current workspace, works interactively with rofi.
+* [sway-descratch](https://codeberg.org/scip/sway-descratch) - Move windows from scratchpad to current workspace, works interactively with rofi.
 * [swayipc](https://github.com/TLINDEN/swayipc) - Golang bindings to sway via IPC communication
 
 ## Development
