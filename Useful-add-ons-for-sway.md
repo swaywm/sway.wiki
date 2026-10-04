@@ -217,6 +217,7 @@ connected outputs based on a set of profiles.
 * [wl-binclock](https://github.com/dongdigua/wl-binclock) -  colorful binary clock for wayland.
 * [wlr-sunclock](https://github.com/sentriz/wlr-sunclock) - desktop widget to show to the sun's shadows on earth.
 * [quickshell](https://github.com/quickshell-mirror/quickshell) - Flexible toolkit for making desktop shells with QtQuick, for Wayland and X11.
+* [swaytime](https://github.com/roastercode/swaytime) - show the date and time in a screen corner for a few seconds, like ratpoison's `C-t a`.
 
 ## Other shell components
 
