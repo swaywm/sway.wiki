@@ -118,6 +118,7 @@ connected outputs based on a set of profiles.
 * [swaymonad](https://github.com/nicolasavru/swaymonad) - an auto-tiler that implements Xmonad-like layouts.
 * [papersway](https://spwhitton.name/tech/code/papersway/) - PaperWM-style scrollable window management for sway/i3wm.
 * [i3-set-layout](https://gitlab.com/wef/dotfiles/-/blob/master/bin/i3-set-layout?ref_type=heads) - simple bash script for various layouts eg horiz, vert, monocle, spiral, vmv (works on sway and i3)
+* [swaytiles](https://github.com/sertacartun/swaytiles) - automatic per-workspace tiling with master-stack, centered master, dwindle, spiral, grid, tabs and floating layouts. Respects manual window arrangements.
 
 ## Screenshot
 * [grim](https://gitlab.freedesktop.org/emersion/grim) - grab images from a Wayland compositor
