@@ -244,6 +244,7 @@ connected outputs based on a set of profiles.
 * [clipmon](https://git.sr.ht/~whynothugo/clipmon) - preserves the clipboard and notifies when an application pastes (for security)
 * [swaykbdd](https://github.com/artemsen/swaykbdd) - per-window keyboard layout for Sway
 * [i3keys](https://github.com/RasmusLindroth/i3keys) - lists all the keys that are bound to some action in i3 or sway
+* [keybind-find](https://github.com/Benjmhart/keybind-find) - one hotkey for a searchable list of the bindings that work in the focused window: sway's `bindsym` lines plus the app's (nvim, tmux, terminals, ...); picking one sends its keys
 * [swaynagmode](https://github.com/b0o/swaynagmode) - programmatic control over swaynag, intended for use with keyboard bindings
 * [sway-alttab](https://github.com/reisub0/sway-alttab) - simple daemon that keeps track of your last focused window and switches to it on receiving a SIGUSR1. Automatically binds Alt-Tab to the same action.
 * [wlrctl](https://git.sr.ht/~brocellous/wlrctl) - command line utility for miscellaneous wlroots Wayland extensions (similar to xdotool). WARNING: requires sway-1.6+
