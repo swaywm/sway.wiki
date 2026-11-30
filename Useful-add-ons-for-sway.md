@@ -124,6 +124,7 @@ connected outputs based on a set of profiles.
 ## Screenshot
 * [grim](https://gitlab.freedesktop.org/emersion/grim) - grab images from a Wayland compositor
 * [grimshot](https://github.com/OctopusET/sway-contrib/blob/master/grimshot) - script to grab regions from the window. (doesn't take screenshots by itself).
+* [freezeshot2](https://github.com/jtagcat/jtagcat/blob/448bac0412a35f738b57dc497b68c2a54315be05/scripts/sway/freezeshot2) - script to grab a region while preserving dropdowns. †
 * [slurp](https://github.com/emersion/slurp) - select a region in a Wayland compositor
 * [screenshot-bash](https://gitlab.com/Scrumplex/screenshot-bash) - screenshot - upload - copy-url pipeline
 * [snag](https://github.com/b0o/snag) - snag screenshots and screencasts with Rofi 
@@ -132,9 +133,12 @@ connected outputs based on a set of profiles.
 * [shotman](https://git.sr.ht/~whynothugo/shotman) - takes a screenshot and shows a small thumbnail with basic actions.
 * [taiga](https://hg.sr.ht/~scoopta/taiga) - an animated screenshot program
 * [wayshot](https://git.sr.ht/~shinyzenith/wayshot) - native screenshot tool for wlroots based compositors such as sway and river written in Rust.
-* [flameshot](https://github.com/flameshot-org/flameshot) - Powerful yet simple to use screenshot software
+* [flameshot](https://github.com/flameshot-org/flameshot) - Powerful yet simple to use screenshot software †
 * [sway-screenshot](https://github.com/Gustash/sway-screenshot) - Utility to easily take screenshot in swaywm using your mouse
 * [hyprpicker](https://github.com/hyprwm/hyprpicker) - wlroots-compatible Wayland color picker
+* [dulcepan](https://codeberg.org/vyivel/dulcepan) - A screenshot tool for Wayland compositors. †
+
+†: Preserves focus, dropdowns and other ephemeral objects on screenshots.
 
 ## Screen magnifiers/zoomer
 * [woomer](https://github.com/coffeeispower/woomer) - Zoomer application for Wayland inspired by tsoding's boomer
