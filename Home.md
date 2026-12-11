@@ -88,6 +88,21 @@ Might help with dbus(missing $DBUS_SESSION_BUS_ADDRESS)
 [ "$(tty)" = "/dev/tty1" ] && exec dbus-run-session sway
 ```
 
+When sway is started this way, two things that a login manager would otherwise take care of are missing:
+
+- **`XDG_CURRENT_DESKTOP` is not set.** xdg-desktop-portal needs it to pick the right backend (screen sharing, file pickers). Export it before starting sway, see [XDG_CURRENT_DESKTOP environment variable is not being set](#xdg_current_desktop-environment-variable-is-not-being-set). For Fish, use `set -gx XDG_CURRENT_DESKTOP sway:wlroots`.
+- **Logs are lost.** Sway's output, and that of every program it starts, goes to the TTY. To keep it in the journal, see [Sway logging and journalctl](https://github.com/swaywm/sway/wiki/systemd-integration#sway-logging-and-journalctl).
+
+For example:
+
+```bash
+# If running from tty1 start sway, logging to the journal
+if [ "$(tty)" = "/dev/tty1" ]; then
+    export XDG_CURRENT_DESKTOP=sway:wlroots
+    exec systemd-cat --identifier=sway sway
+fi
+```
+
 ## Configuration
 
 The suggested location for the sway configuration file is `~/.config/sway/config`. To begin configuring sway, create this directory and copy the default config.
